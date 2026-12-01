@@ -1,5 +1,5 @@
 {
-    "version": "11282026.01.49",
+    "version": "12012026.09.28",
     "productos": [
         {
             "nombre": "AW191NXT06 - Patch panel para rack Cat.6 Pre-con gurado, sin blindaje, tipo 110 • Pares: 4P • Blindaje: U/UTP • Configuración: Pre configurado • Puertos: 24 - Iniciar sesión",
@@ -492,6 +492,46 @@
             "categoria": "NOVEDADES"
         },
         {
+            "nombre": "F06226-GCT - MOTOR PIVOTANTE PIVO DUO DOBLE MOTOR: 1/4HP 220V 50HZ *BRAZO DE 0.50 MTS *1 CENTRAL *2 CONTROLES REMOTOS 433 MHZ. - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/F06226-GCT_917660.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "F06226-GCT - MOTOR PIVOTANTE PIVO DUO DOBLE MOTOR: 1/4HP 220V 50HZ *BRAZO DE 0.50 MTS *1 CENTRAL *2 CONTROLES REMOTOS 433 MHZ.",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/garen.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "F06224-GCT - MOTOR PIVOTANTE PIVO DUO DOBLE *MOTOR: 1/2HP 220V 50HZ BRAZO DE 1.00 MTS 1 CENTRAL *´PASO30 *2 CONTROLES REMOTOS 433 MHZ. - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/F06224-GCT_209647.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "F06224-GCT - MOTOR PIVOTANTE PIVO DUO DOBLE *MOTOR: 1/2HP 220V 50HZ BRAZO DE 1.00 MTS 1 CENTRAL *´PASO30 *2 CONTROLES REMOTOS 433 MHZ.",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/garen.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "F12832-GCT - MOTOR DESLIZANTE KDZ TSI FIT *MOTOR 1/3 HP 220VAC 50HZ *CENTRAL TSI FIT *2 CONTROLES REMOTOS 433MHZ - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/F12832-GCT_158232.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "F12832-GCT - MOTOR DESLIZANTE KDZ TSI FIT *MOTOR 1/3 HP 220VAC 50HZ *CENTRAL TSI FIT *2 CONTROLES REMOTOS 433MHZ",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/garen.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "F13207-GCT - MOTOR DESLIZANTE DZMAX RAMP SPEED *MOTOR 1/3 HP *CENTRAL FIT RAMP *ALIMENTACIÓN: 220VAC *INCLUYE 2 CONTROLES - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/F13207-GCT_375281.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "F13207-GCT - MOTOR DESLIZANTE DZMAX RAMP SPEED *MOTOR 1/3 HP *CENTRAL FIT RAMP *ALIMENTACIÓN: 220VAC *INCLUYE 2 CONTROLES",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/garen.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
             "nombre": "A02060 - KIT DE CENTRAL CON WIFI PARA PUERTA ARROLLABLE *COMPATIBLE CON: GA-500, GA-600, GA-800 Y GA-1000 *RECEPTOR PARA CONTROL REMOTO 433MHz - Iniciar sesión",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/A02060_206892.webp",
             "categoria": "NOVEDADES"
@@ -499,16 +539,6 @@
         {
             "nombre": "A02060 - KIT DE CENTRAL CON WIFI PARA PUERTA ARROLLABLE *COMPATIBLE CON: GA-500, GA-600, GA-800 Y GA-1000 *RECEPTOR PARA CONTROL REMOTO 433MHz",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/garen.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "ZKBioCV-TA-P10 - LICENCIA DE CONTROL ASISTENCIA PARA ZKBIO CVSECURITY *PARA 10 PUNTOS DE ASISTENCIA *HASTA 30000 USUARIOS *LICENCIA PERPETUA - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/ZKBIOCVTAP10-image-1-15-58-37.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "ZKBioCV-TA-P10 - LICENCIA DE CONTROL ASISTENCIA PARA ZKBIO CVSECURITY *PARA 10 PUNTOS DE ASISTENCIA *HASTA 30000 USUARIOS *LICENCIA PERPETUA",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/zkteco.webp",
             "categoria": "NOVEDADES"
         },
         {
@@ -889,36 +919,6 @@
         {
             "nombre": "IPC-HFW1230S1-A-28-S6-QH - CAMARA IP BALA 2MP CON AUDIO *METAL/PLASTICA *SENSOR 1/2.9\" CMOS *LENTE 2.8MM *IR MAX 30M * DWDR, 3D NR, HLC, BLC *12 VDC/PoE *IP67 *SMD PLUS",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dahua.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "JAM66D45630WPLB - PANEL SOLAR BIFACIAL 630 Wp MARCA: JA SOLAR, CONECTOR QC-4 - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/JAM66D45630WPLB_628506.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "JAM66D45630WPLB - PANEL SOLAR BIFACIAL 630 Wp MARCA: JA SOLAR, CONECTOR QC-4",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/ja.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "PS-MA500 - FUENTE DE ALIMENTACIÓN ZKTECO *EQUIPOS DE CONTROL DE ACCESO/ASISTENCIA - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/PS-MA500_414066.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "PS-MA500 - FUENTE DE ALIMENTACIÓN ZKTECO *EQUIPOS DE CONTROL DE ACCESO/ASISTENCIA",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/zkteco.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "E78T24-GRAPHITE - AMAZON ECHO SHOW 11 GRAFITO - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/E78T24-GRAPHITE_918998.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "E78T24-GRAPHITE - AMAZON ECHO SHOW 11 GRAFITO",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/amazon.webp",
             "categoria": "NOVEDADES"
         },
         {
@@ -1817,12 +1817,12 @@
             "categoria": "Cámaras - Control Remoto - Energía - Cables - Soportes - Conectores"
         },
         {
-            "nombre": "N123 - PANEL SOLAR 250 W MONOCRISTALINO VOC: 42.6 V, Isc: 7.07A. 1550X770X30 MM - Iniciar sesión",
+            "nombre": "N123 - PANEL SOLAR 250 W MONOCRISTALINO VOC: 21.83 V, Isc: 12.85A. 1550X770X30 MM - Iniciar sesión",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/N123-image-0-1754959739630.webp",
             "categoria": "Cámaras - Control Remoto - Energía - Cables - Soportes - Conectores"
         },
         {
-            "nombre": "N123 - PANEL SOLAR 250 W MONOCRISTALINO VOC: 42.6 V, Isc: 7.07A. 1550X770X30 MM",
+            "nombre": "N123 - PANEL SOLAR 250 W MONOCRISTALINO VOC: 21.83 V, Isc: 12.85A. 1550X770X30 MM",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dimax.webp",
             "categoria": "Cámaras - Control Remoto - Energía - Cables - Soportes - Conectores"
         },
@@ -2627,16 +2627,6 @@
             "categoria": "VIDEOVIGILANCIA"
         },
         {
-            "nombre": "F00238-G - MOTOR DESLIZANTE KDZ HASTA 300 Kgs *MOTOR: 220 VAC 1/4 HP 50HZ *1 CENTRAL WAVE *2 CONTROLES REMOTOS 433 MHZ. *2 CREMALLERAS (P00196). - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/F01719240349154.webp",
-            "categoria": "CONTROL DE ACCESO"
-        },
-        {
-            "nombre": "F00238-G - MOTOR DESLIZANTE KDZ HASTA 300 Kgs *MOTOR: 220 VAC 1/4 HP 50HZ *1 CENTRAL WAVE *2 CONTROLES REMOTOS 433 MHZ. *2 CREMALLERAS (P00196).",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/garen.webp",
-            "categoria": "CONTROL DE ACCESO"
-        },
-        {
             "nombre": "F06253 - BRAZO DE ACCIONAMIENTO 5/8\" x 1500MM *PASO 60 *BV DUO TSI *COMPATIBLE CON F01586-G *+ ACCESORIOS DE INSTALACIÓN - Iniciar sesión",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/F06253-im1719239159373.webp",
             "categoria": "CONTROL DE ACCESO"
@@ -2874,16 +2864,6 @@
         {
             "nombre": "ZKB103S - LECTOR DE CÓDIGO DE BARRAS LÁSER INALÁMBRICO 1D *PROFUNDIDAD DECODIFICACIÓN: 3-40 CM (DEPENDE DEL CÓDIGO DE BARRAS) *BATERÍA: 2000 MAH *COM: WIRELESS 2,4 GHZ",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/zkteco.webp",
-            "categoria": "CONTROL DE ACCESO"
-        },
-        {
-            "nombre": "F01840-G - CONJ. AUT. CORREDIZO DURATA TSI CON 2 B. CREMALLERAS INDUSTRIAL, CENTRAL TSI Y 2 TRANSMISORES 433MHz *ALIMENTACIÓN 220VAC - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/F01840G-image-1-17-36-13.webp",
-            "categoria": "CONTROL DE ACCESO"
-        },
-        {
-            "nombre": "F01840-G - CONJ. AUT. CORREDIZO DURATA TSI CON 2 B. CREMALLERAS INDUSTRIAL, CENTRAL TSI Y 2 TRANSMISORES 433MHz *ALIMENTACIÓN 220VAC",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/garen.webp",
             "categoria": "CONTROL DE ACCESO"
         },
         {
@@ -3217,16 +3197,6 @@
             "categoria": "CONTROL DE ACCESO"
         },
         {
-            "nombre": "BARRERA QIK - SISTEMA DE BARRERA AUTOMATICA QIK *BASE METALICA *BRAZO ELIPTICO ALUMINIO 5MTS DE LARGO *BANDA REFLECTIVA *RESORTE PARA BARRERA INCLUIDO - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/BARRERAQIK-image-0-1729026050753.webp",
-            "categoria": "CONTROL DE ACCESO"
-        },
-        {
-            "nombre": "BARRERA QIK - SISTEMA DE BARRERA AUTOMATICA QIK *BASE METALICA *BRAZO ELIPTICO ALUMINIO 5MTS DE LARGO *BANDA REFLECTIVA *RESORTE PARA BARRERA INCLUIDO",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dítec.webp",
-            "categoria": "CONTROL DE ACCESO"
-        },
-        {
             "nombre": "DH-VTH1020J - MONITOR PARA VIDEO PORTERO ANALOGICO *PANTALL 7\" TFT *1024X600 *BOTONES TOUCH *COLOR BLANCO - Iniciar sesión",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/DHVTH1719331145407.webp",
             "categoria": "CONTROL DE ACCESO"
@@ -3377,16 +3347,6 @@
             "categoria": "CONTROL DE ACCESO"
         },
         {
-            "nombre": "G3 Pro/ID/ Backup battery - CONTROL ACCESO & ASISTENCIA FACIAL/HUELLA/PALMA/RFID *CAP ROSTROS 12000 *CAP HUELLAS: 20000 *CAP REGISTROS: 200000 *COM: TCP/IP, USB *12V 3A (SI INCLUYE) - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/G3PROIDBACKUPBATTERY-image-1-1711468445705.webp",
-            "categoria": "CONTROL DE ACCESO"
-        },
-        {
-            "nombre": "G3 Pro/ID/ Backup battery - CONTROL ACCESO & ASISTENCIA FACIAL/HUELLA/PALMA/RFID *CAP ROSTROS 12000 *CAP HUELLAS: 20000 *CAP REGISTROS: 200000 *COM: TCP/IP, USB *12V 3A (SI INCLUYE)",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/zkteco.webp",
-            "categoria": "CONTROL DE ACCESO"
-        },
-        {
             "nombre": "F12753-G - MOTOR DESLIZANTE DZMAX CONNECT SPEED *MOTOR DE 1/3HP *CONEXIÓN 220V CENTRAL FIT CONNECT *INCLUYE 2 CONTROLES 433MHz - Iniciar sesión",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/F12753G-image-0-1760544897007.webp",
             "categoria": "CONTROL DE ACCESO"
@@ -3483,6 +3443,46 @@
         },
         {
             "nombre": "DHI-IPMECD-1061-R - BARRERA VEHICULAR DE DOBLE DIRECCIÓN DER O IZQ *OPCIONAL BRAZO TELESCÓPICO *TIEMPO DE APERTURA SEG. *GABINETE CON LUZ LED INDICADOR DE ESTADO",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dahua.webp",
+            "categoria": "CONTROL DE ACCESO"
+        },
+        {
+            "nombre": "DHI-VTO3311Q-WP - FRENTE DE CALLE IP WIFI 2MP METALICO *1/2.8\" 2-MP HD CMOS *IR Y AUTO WDR *SOPORTA 2 CERRADURAS *IK08, IP65 *POE *INCLUYE COBERTOR DE LLUVIA *MICRO SD MAX 256GB - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/DHIVTO3311QWP-image-0-1725895224669.webp",
+            "categoria": "CONTROL DE ACCESO"
+        },
+        {
+            "nombre": "DHI-VTO3311Q-WP - FRENTE DE CALLE IP WIFI 2MP METALICO *1/2.8\" 2-MP HD CMOS *IR Y AUTO WDR *SOPORTA 2 CERRADURAS *IK08, IP65 *POE *INCLUYE COBERTOR DE LLUVIA *MICRO SD MAX 256GB",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dahua.webp",
+            "categoria": "CONTROL DE ACCESO"
+        },
+        {
+            "nombre": "M2F PRO-UD(white)Face& FP - CONTROL DE ASISTENCIA/CONTROL ACCESO *CAP. ROSTRO: 500 *RFID: 1000 *HUELLA: 1000 *COM: TCP/IP, USB Host *SOFTWARE:BioTime Cloud/ZKBio CVAccess *INCLUYE FUENTE - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/M2FPROUDWHITEFACEFP-image-0-1757680194948.webp",
+            "categoria": "CONTROL DE ACCESO"
+        },
+        {
+            "nombre": "M2F PRO-UD(white)Face& FP - CONTROL DE ASISTENCIA/CONTROL ACCESO *CAP. ROSTRO: 500 *RFID: 1000 *HUELLA: 1000 *COM: TCP/IP, USB Host *SOFTWARE:BioTime Cloud/ZKBio CVAccess *INCLUYE FUENTE",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/zkteco.webp",
+            "categoria": "CONTROL DE ACCESO"
+        },
+        {
+            "nombre": "MF THIN CARD - TARJETA MIFARE ONE DE 13,56 MHZ SIN PERFORAR*DIMENSIONES: 85,6X54X0,86mm *TARJETA CON LOGOTIPO ZKTECO *TIPO: EEPROM ESTÁNDAR MF1 S50 (1 KBYTE) *SIN CÓDIGO - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/MFTHINCARD-image-0-1742850526259.webp",
+            "categoria": "CONTROL DE ACCESO"
+        },
+        {
+            "nombre": "MF THIN CARD - TARJETA MIFARE ONE DE 13,56 MHZ SIN PERFORAR*DIMENSIONES: 85,6X54X0,86mm *TARJETA CON LOGOTIPO ZKTECO *TIPO: EEPROM ESTÁNDAR MF1 S50 (1 KBYTE) *SIN CÓDIGO",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/zkteco.webp",
+            "categoria": "CONTROL DE ACCESO"
+        },
+        {
+            "nombre": "DHI-ASI1212F-D - CONTROL DE ACCESO *3.000 HUELLAS *30.000 TARJETAS *30.000 PASSWORDS *150.000 REGISTROS *APERTURA REMOTA DESDE APP *TCP/IP *E&S DE ALARMA *BOTON DE APERTURA - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/DHIASI11720812518015.webp",
+            "categoria": "CONTROL DE ACCESO"
+        },
+        {
+            "nombre": "DHI-ASI1212F-D - CONTROL DE ACCESO *3.000 HUELLAS *30.000 TARJETAS *30.000 PASSWORDS *150.000 REGISTROS *APERTURA REMOTA DESDE APP *TCP/IP *E&S DE ALARMA *BOTON DE APERTURA",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dahua.webp",
             "categoria": "CONTROL DE ACCESO"
         },
