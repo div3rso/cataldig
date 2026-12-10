@@ -1,6 +1,596 @@
 {
-    "version": "12072026.01.35",
+    "version": "12102026.08.25",
     "productos": [
+        {
+            "nombre": "H2033 Pro-GRBK - AUDIFONOS GAMER MULTIPLATAFORMAS*COLOR VERDE + NEGRO - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/H2033PRO-GRBK_279698.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "H2033 Pro-GRBK - AUDIFONOS GAMER MULTIPLATAFORMAS*COLOR VERDE + NEGRO",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/havit.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "H2033 Pro-WHBK - AUDIFONOS GAMER MULTIPLATAFORMAS*COLOR BLANCO+NEGRO - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/H2033PRO-WHBK_348502.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "H2033 Pro-WHBK - AUDIFONOS GAMER MULTIPLATAFORMAS*COLOR BLANCO+NEGRO",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/havit.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "HC660-BK - AUDIFONO MONOAURAL PARA OFICINA USB - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/HC660-BK_670882.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "HC660-BK - AUDIFONO MONOAURAL PARA OFICINA USB",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/havit.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "Houyi-M4 Pro X-BK - MOUSE GAMER TRI MODO CON ESTACION DE CARGA*NEGRO - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/HOUYI-M4PROX-BK_150505.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "Houyi-M4 Pro X-BK - MOUSE GAMER TRI MODO CON ESTACION DE CARGA*NEGRO",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/havit.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "Houyi-M4 Pro X-WHBK - MOUSE GAMER TRI MODO CON ESTACION DE CARGA*BLANCO - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/HOUYI-M4PROX-WHBK_808927.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "Houyi-M4 Pro X-WHBK - MOUSE GAMER TRI MODO CON ESTACION DE CARGA*BLANCO",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/havit.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "F2064 - SOPORTE DE LAPTOP CON RGB*INCLINACION CON ANGULO DE 13-35 GRADOS - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/F2064_262465.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "F2064 - SOPORTE DE LAPTOP CON RGB*INCLINACION CON ANGULO DE 13-35 GRADOS",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/havit.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "GK71-BK - MICROFONO PARA STREAMING CON RGB - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/GK71-BK_559800.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "GK71-BK - MICROFONO PARA STREAMING CON RGB",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/havit.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "GK74 Pro-BK - MICROFONO GAMER PARA STREAMING CON BRAZO*MUTE TOUCH*RGB LUCES - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/GK74PRO-BK_999418.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "GK74 Pro-BK - MICROFONO GAMER PARA STREAMING CON BRAZO*MUTE TOUCH*RGB LUCES",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/havit.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "PJ209APlus-EU - PROYECTOR HAVIT CON GOOGLE TV - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/PJ209APLUS-EU_544539.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "PJ209APlus-EU - PROYECTOR HAVIT CON GOOGLE TV",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/havit.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "PJ800 Plus-EU - PROYECTOR 600LUM ANSI - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/PJ800PLUS-EU_344968.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "PJ800 Plus-EU - PROYECTOR 600LUM ANSI",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/havit.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "PJ225 PRO-EU - PROYECTOR CON ANDROID TV - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/PJ225PRO-EU_180064.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "PJ225 PRO-EU - PROYECTOR CON ANDROID TV",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/havit.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "PJ226 PRO-EU - PROYECTOR 4K 800LUM ANSI ANDROID 9 - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/PJ226PRO-EU_952905.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "PJ226 PRO-EU - PROYECTOR 4K 800LUM ANSI ANDROID 9",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/havit.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "PA307 - SOPORTE DE 3 PUNTOS PARA PROYECTORES - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/PA307_541361.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "PA307 - SOPORTE DE 3 PUNTOS PARA PROYECTORES",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/havit.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "SG303S - GAFAS DE SOL INTELIGENTES CON BLUETOOTH - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/SG303S_431786.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "SG303S - GAFAS DE SOL INTELIGENTES CON BLUETOOTH",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/havit.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "CB6387-BKGY - CABLE DE CARGA CON SOPORTE PLEGABLE*USB-C A USB-C*PD60W*1,2M DE LONGITUD - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/CB6387-BKGY_541886.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "CB6387-BKGY - CABLE DE CARGA CON SOPORTE PLEGABLE*USB-C A USB-C*PD60W*1,2M DE LONGITUD",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/havit.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "Houyi-M2C-BK - MOUSE GAMER CABLEADO RGB NEGRO - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/HOUYI-M2C-BK_688498.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "Houyi-M2C-BK - MOUSE GAMER CABLEADO RGB NEGRO",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/havit.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "TW982 PRO-PINK - AURICULARES INALAMBRICOS ROSA - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/TW982PRO-PINK_889738.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "TW982 PRO-PINK - AURICULARES INALAMBRICOS ROSA",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/havit.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "SK923BT - PARLANTE PORTATIL CON CLIP IPX7 - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/SK923BT_413956.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "SK923BT - PARLANTE PORTATIL CON CLIP IPX7",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/havit.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "H701BT-BK - AUDIFONOS HAVIT SPACE H1*CANCELACION DE RUIDO ACTIVA - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/H701BT-BK_349139.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "H701BT-BK - AUDIFONOS HAVIT SPACE H1*CANCELACION DE RUIDO ACTIVA",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/havit.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "H701BT-PK - AUDIFONOS HAVIT COLOR ROSA - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/H701BT-PK_571031.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "H701BT-PK - AUDIFONOS HAVIT COLOR ROSA",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/havit.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "Houyi-M2 Pro-BK - MOUSE GAMER TRI MODO NEGRO - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/HOUYI-M2PRO-BK_164669.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "Houyi-M2 Pro-BK - MOUSE GAMER TRI MODO NEGRO",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/havit.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "BV200-SUNGLASSES - GAFAS DE SOL INTELIGENTES - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/BV200-SUNGLASSES_715153.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "BV200-SUNGLASSES - GAFAS DE SOL INTELIGENTES",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/blackview.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "BV200-PHOTOCHROMIC - GAFAS INTELIGENTES FOTOCROMATICAS - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/BV200-PHOTOCHROMIC_845512.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "BV200-PHOTOCHROMIC - GAFAS INTELIGENTES FOTOCROMATICAS",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/blackview.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "WI-IOTBOX02 V3 - GABINETE PARA EXTERIOR* IP55* MATERIAL SPCC 1,2MM GROSOR* INCLUYE KIT DE MONTAJE EN PARED Y POSTE* 2 RIELES DIN 35MM* 4 CONECTORE M25* 600X400X265MM - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/WI-IOTBOX02V3_360197.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "WI-IOTBOX02 V3 - GABINETE PARA EXTERIOR* IP55* MATERIAL SPCC 1,2MM GROSOR* INCLUYE KIT DE MONTAJE EN PARED Y POSTE* 2 RIELES DIN 35MM* 4 CONECTORE M25* 600X400X265MM",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/wi-tek.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "WI-IOTBOX01 V3 - GABINETE PARA EXTERIOR* IP55* MATERIAL SPCC 1,2MM GROSOR* INCLUYE KIT DE MONTAJE EN PARED Y POSTE* 2 RIELES DIN 35MM* 4 CONECTORE M25* 400X300X220MM - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/WI-IOTBOX01V3_384494.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "WI-IOTBOX01 V3 - GABINETE PARA EXTERIOR* IP55* MATERIAL SPCC 1,2MM GROSOR* INCLUYE KIT DE MONTAJE EN PARED Y POSTE* 2 RIELES DIN 35MM* 4 CONECTORE M25* 400X300X220MM",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/wi-tek.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "WI-CPE511H-KIT V2 - CPE INALAMBRICO N300* PTP/PTMP* FREC. 5GHZ* 2 PUERTOS 10/100* DISTANCIA 1 KM PARA CCTV* EMPAREJAMIENTO RAPIDO* IP65* ONVIF* CLOUD MANAGEMENT* 2 UND* - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/WI-CPE511H-KITV2_503926.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "WI-CPE511H-KIT V2 - CPE INALAMBRICO N300* PTP/PTMP* FREC. 5GHZ* 2 PUERTOS 10/100* DISTANCIA 1 KM PARA CCTV* EMPAREJAMIENTO RAPIDO* IP65* ONVIF* CLOUD MANAGEMENT* 2 UND*",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/wi-tek.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "T5-3C-120 - INTERRUPTOR TACTIL INTELIGENTE 3 GANG*BORDE LUMINOSO*TX ULTIMATE*100-240V 5A*WIFI IEEE 802.11 b/g/n 2.4 GHz*MATERIAL PC+CRS*APP EWELINK - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/T5-3C-120_399945.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "T5-3C-120 - INTERRUPTOR TACTIL INTELIGENTE 3 GANG*BORDE LUMINOSO*TX ULTIMATE*100-240V 5A*WIFI IEEE 802.11 b/g/n 2.4 GHz*MATERIAL PC+CRS*APP EWELINK",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/sonoff.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "T5-2C-120 - INTERRUPTOR TACTIL INTELIGENTE 2 GANG*BORDE LUMINOSO*TX ULTIMATE*100-240V 5A*WIFI IEEE 802.11 b/g/n 2.4 GHz*MATERIAL PC+CRS*APP EWELINK - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/T5-2C-120_143117.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "T5-2C-120 - INTERRUPTOR TACTIL INTELIGENTE 2 GANG*BORDE LUMINOSO*TX ULTIMATE*100-240V 5A*WIFI IEEE 802.11 b/g/n 2.4 GHz*MATERIAL PC+CRS*APP EWELINK",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/sonoff.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "T5-1C-120 - INTERRUPTOR TACTIL INTELIGENTE 1 GANG*BORDE LUMINOSO*TX ULTIMATE*100-240V 5A*WIFI IEEE 802.11 b/g/n 2.4 GHz*MATERIAL PC+CRS*APP EWELINK - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/T5-1C-120_881494.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "T5-1C-120 - INTERRUPTOR TACTIL INTELIGENTE 1 GANG*BORDE LUMINOSO*TX ULTIMATE*100-240V 5A*WIFI IEEE 802.11 b/g/n 2.4 GHz*MATERIAL PC+CRS*APP EWELINK",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/sonoff.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "BRIDGE-M - HUB BRIDGE-M WIFI-ZIGBEE-MATTER*VOLTAJE 5V-1A*TIPO C*CONEXION ETHERNET*WIFI IEE 802.11*ZIGBEE IEEE802.15.4*CONEXIÓN EWELIN REMOTE*FUNCIONALIDAD MATTER - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/BRIDGE-M_233134.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "BRIDGE-M - HUB BRIDGE-M WIFI-ZIGBEE-MATTER*VOLTAJE 5V-1A*TIPO C*CONEXION ETHERNET*WIFI IEE 802.11*ZIGBEE IEEE802.15.4*CONEXIÓN EWELIN REMOTE*FUNCIONALIDAD MATTER",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/sonoff.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "BASIC-ZB1GSP - INTERRUPTOR INTELIGENTE DIN ZIGBEE DE 32A*ZIGBEE*VOLTAJE 100-240V 32A MAX*DIMENSION 84x66,5x18 mm*CARRIL DIN*REQUIERE HUB ZIGBEE - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/BASIC-ZB1GSP_680582.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "BASIC-ZB1GSP - INTERRUPTOR INTELIGENTE DIN ZIGBEE DE 32A*ZIGBEE*VOLTAJE 100-240V 32A MAX*DIMENSION 84x66,5x18 mm*CARRIL DIN*REQUIERE HUB ZIGBEE",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/sonoff.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "BASIC-1GSP - INTERRUTOR INTELIGENTE DIN WIFI DE 32A**WIFI-MATTER*VOLTAJE 100-240V 32A MAX*DIMENSION 84x66,5x18 mm*CARRIL DIN*CARGA MAXIMA 7680W* - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/BASIC-1GSP_682332.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "BASIC-1GSP - INTERRUTOR INTELIGENTE DIN WIFI DE 32A**WIFI-MATTER*VOLTAJE 100-240V 32A MAX*DIMENSION 84x66,5x18 mm*CARRIL DIN*CARGA MAXIMA 7680W*",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/sonoff.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "H385 - CERRADURA INTELIGENTE WIFI/BLUETOOTH - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/H385_439564.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "H385 - CERRADURA INTELIGENTE WIFI/BLUETOOTH",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dimax.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "ODA630-33V-MHDRZ - PANEL SOLAR BIFACIL 630W OSDA MC4 - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/ODA630-33V-MHDRZ_728609.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "ODA630-33V-MHDRZ - PANEL SOLAR BIFACIL 630W OSDA MC4",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/osda.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "CBK0004 - PROYECTOR YABER K2S PRO 1000 ANSI LUM - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/CBK0004_395160.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "CBK0004 - PROYECTOR YABER K2S PRO 1000 ANSI LUM",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/yaber.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "CBK01379 - PROYECTOR YABER L2 - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/CBK01379_798517.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "CBK01379 - PROYECTOR YABER L2",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/yaber.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "JBLPBWIRELESSMICAM - JBL Wirelessmic-Partybox acc-Black - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/JBLPBWIRELESSMICAM_520972.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "JBLPBWIRELESSMICAM - JBL Wirelessmic-Partybox acc-Black",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/jbl.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "JBLPARTYBOX520AM - JBL Partybox 520 Party Speaker Black - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/JBLPARTYBOX520AM_375519.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "JBLPARTYBOX520AM - JBL Partybox 520 Party Speaker Black",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/jbl.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "JBLPB330WHTAM - JBL Partybox 330 Party Speaker - White - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/JBLPB330WHTAM_601652.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "JBLPB330WHTAM - JBL Partybox 330 Party Speaker - White",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/jbl.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "HKSOUNDSTK5BAM - HK Sound Stick 5 Home Audio Non-Smart Speaker Black - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/HKSOUNDSTK5BAM_575969.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "HKSOUNDSTK5BAM - HK Sound Stick 5 Home Audio Non-Smart Speaker Black",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/harman.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "JBLPBOTG2PLBAM - JBL Party Speaker Partybox On The Go 2 Plus AI Black - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/JBLPBOTG2PLBAM_541767.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "JBLPBOTG2PLBAM - JBL Party Speaker Partybox On The Go 2 Plus AI Black",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/jbl.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "JBLPB330BLKAM - JBL Partybox 330 Party Speaker - Black - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/JBLPB330BLKAM_951300.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "JBLPB330BLKAM - JBL Partybox 330 Party Speaker - Black",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/jbl.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "JBLPBENCORE2PL2MAM - JBL Partybox Encore 2 AI 2 Party Speaker - Black - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/JBLPBENCORE2PL2MAM_219203.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "JBLPBENCORE2PL2MAM - JBL Partybox Encore 2 AI 2 Party Speaker - Black",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/jbl.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "85892 - UGREEN VERTICAL TRACKBALL MOUSE - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/85892_734533.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "85892 - UGREEN VERTICAL TRACKBALL MOUSE",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/ugreen.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "95670B - UGREEN 165W POWER BANK WITH RETRACTABLE CABLE - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/95670B_359591.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "95670B - UGREEN 165W POWER BANK WITH RETRACTABLE CABLE",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/ugreen.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "95020DE - UGREEN FINETRACK 2-1 PACK - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/95020DE_294145.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "95020DE - UGREEN FINETRACK 2-1 PACK",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/ugreen.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "95020KSA - UGREEN FINETRACK 2 1 PACK - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/95020KSA_540075.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "95020KSA - UGREEN FINETRACK 2 1 PACK",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/ugreen.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "55910B - UGREEN 145W FAST CAR CHARGER WITH RETRACTABLE CABLE - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/55910B_730773.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "55910B - UGREEN 145W FAST CAR CHARGER WITH RETRACTABLE CABLE",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/ugreen.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "65813 - UGREEN BE6500 WIFI 7 USB ADAPTADOR - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/65813_130390.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "65813 - UGREEN BE6500 WIFI 7 USB ADAPTADOR",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/ugreen.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "75121 - UGREEN FINDER SLIM 3 - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/75121_447989.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "75121 - UGREEN FINDER SLIM 3",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/ugreen.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "65840B - UGREEN MAGNETIC WIRELESS POWER BANK - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/65840B_701245.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "65840B - UGREEN MAGNETIC WIRELESS POWER BANK",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/ugreen.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "75120A - UGREEN FINDER SLIM 2 - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/75120A_975565.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "75120A - UGREEN FINDER SLIM 2",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/ugreen.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "30445 - UGREEN Bluetooth Audio Receiver  With 3.5mm And 2RCA Adapter - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/30445_793976.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "30445 - UGREEN Bluetooth Audio Receiver  With 3.5mm And 2RCA Adapter",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/ugreen.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "N136 - MINI UPS POE/DC - CARGA RAPIDA TIPO C *BAT. INTEGRADA 10400mAh *SALIDA USDB 5V *SALIDA CC 5V, 9V, 12V - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/N136_820373.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "N136 - MINI UPS POE/DC - CARGA RAPIDA TIPO C *BAT. INTEGRADA 10400mAh *SALIDA USDB 5V *SALIDA CC 5V, 9V, 12V",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dimax.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "DHI-ASI3223A - CONTROL DE ASISTENCIA C/ REC. FACIAL *PANTALLA TOUCH 4.3\" *ILUMINACION IR/DWDR *METODO DE VERIFICACIÓN FACIAL O CONTRASEÑA *SOPORTA 2K USUARIOS, ROSTROS Y PASS - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/DHI-ASI3223A_666313.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "DHI-ASI3223A - CONTROL DE ASISTENCIA C/ REC. FACIAL *PANTALLA TOUCH 4.3\" *ILUMINACION IR/DWDR *METODO DE VERIFICACIÓN FACIAL O CONTRASEÑA *SOPORTA 2K USUARIOS, ROSTROS Y PASS",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dahua.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "Y036 - JABALINA PARA ATERRAMIENTO 1.2 M Y 1/2'' + CONECTOR, BOLSA DE 10 JABALINAS Y 10 CONECTORES - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/Y036_261162.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "Y036 - JABALINA PARA ATERRAMIENTO 1.2 M Y 1/2'' + CONECTOR, BOLSA DE 10 JABALINAS Y 10 CONECTORES",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dimax.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "Y035 - JABALINA PARA ATERRAMIENTO 2.4 M Y 3/4'' + CONECTOR, BOLSA DE 5 JABALINAS Y 5 CONECTORES - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/Y035_937872.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "Y035 - JABALINA PARA ATERRAMIENTO 2.4 M Y 3/4'' + CONECTOR, BOLSA DE 5 JABALINAS Y 5 CONECTORES",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dimax.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "IPC-HDW1430T1-A-0280B-S7 - CAMARA IP DOMO 4MP CON AUDIO *METAL/PLASTICA *SENSOR 1/3\" CMOS *LENTE 2.8MM *DIST. ILUM. 30M *WDR, 3D NR, HLC, BLC *MIC INTEGRADO *12 VDC/PoE *IP67 - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/IPC-HDW1430T1-A-0280B-S7_728923.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "IPC-HDW1430T1-A-0280B-S7 - CAMARA IP DOMO 4MP CON AUDIO *METAL/PLASTICA *SENSOR 1/3\" CMOS *LENTE 2.8MM *DIST. ILUM. 30M *WDR, 3D NR, HLC, BLC *MIC INTEGRADO *12 VDC/PoE *IP67",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dahua.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "IPC-HFW1230TC1P-0280B-S7 - CAMARA IP BALA 2MP METAL/PLASTICA *SENSOR 1/2.8\" CMOS *DWDR, 3D NR, HLC, BLC *12 VDC/PoE *IP67 *1 RJ-45 (10/100 Base-T) - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/IPC-HFW1230TC1P-0280B-S7_675714.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "IPC-HFW1230TC1P-0280B-S7 - CAMARA IP BALA 2MP METAL/PLASTICA *SENSOR 1/2.8\" CMOS *DWDR, 3D NR, HLC, BLC *12 VDC/PoE *IP67 *1 RJ-45 (10/100 Base-T)",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dahua.webp",
+            "categoria": "NOVEDADES"
+        },
         {
             "nombre": "SDT4E425-4F-MB-AGQ-PV1-LA - CAMARA IP PT 4+4MP AOV TIOC 4G WIZCOLOR *TECNOLOGIA XINGHAN *ZOOM OPTICO 25X *IR Y LUZ CALIDA MAX 100M *ANPR *AUDIO BIDIRECCIONAL *1 RJ45 *IP67 - Iniciar sesión",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/SDT4E425-4F-MB-AGQ-PV1-LA_582038.webp",
@@ -192,26 +782,6 @@
             "categoria": "NOVEDADES"
         },
         {
-            "nombre": "M5S-16GB-256GB - GMKTEC M5S MINI PC AMD RYZEN 3 5400U*16GB RAM/256GB SSD*WIN 11 PRO*BLACK - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/M5S-16GB-256GB_277490.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "M5S-16GB-256GB - GMKTEC M5S MINI PC AMD RYZEN 3 5400U*16GB RAM/256GB SSD*WIN 11 PRO*BLACK",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/gmktec.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "G5S-8GB-128GB - GMKTEC G5S INTEL N5095*8GB RAM DDR4/128GB SSD*WIN 11 PRO*NEGRO - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/G5S-8GB-128GB_591500.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "G5S-8GB-128GB - GMKTEC G5S INTEL N5095*8GB RAM DDR4/128GB SSD*WIN 11 PRO*NEGRO",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/gmktec.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
             "nombre": "EVO-X1 32GB-1TB - GMKTEC EVO-X1 AMD RYZEN AI 9 HX 370*32GB LPDDR5X 7500MHz/1TB SSD*WIN 11 PRO*BLACK - Iniciar sesión",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/EVO-X132GB-1TB_316465.webp",
             "categoria": "NOVEDADES"
@@ -222,12 +792,32 @@
             "categoria": "NOVEDADES"
         },
         {
+            "nombre": "M5S-16GB-256GB - GMKTEC M5S MINI PC AMD RYZEN 3 5400U*16GB RAM/256GB SSD*WIN 11 PRO*BLACK - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/M5S-16GB-256GB_277490.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "M5S-16GB-256GB - GMKTEC M5S MINI PC AMD RYZEN 3 5400U*16GB RAM/256GB SSD*WIN 11 PRO*BLACK",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/gmktec.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
             "nombre": "K11-32GB-1TB - MINI PC GAMER AMD RYZEN 9 8945HS*32GB RAM DDR4/1TB SSD*WIN 11 PRO*SILVER - Iniciar sesión",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/K11-32GB-1TB_855952.webp",
             "categoria": "NOVEDADES"
         },
         {
             "nombre": "K11-32GB-1TB - MINI PC GAMER AMD RYZEN 9 8945HS*32GB RAM DDR4/1TB SSD*WIN 11 PRO*SILVER",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/gmktec.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "G5S-8GB-128GB - GMKTEC G5S INTEL N5095*8GB RAM DDR4/128GB SSD*WIN 11 PRO*NEGRO - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/G5S-8GB-128GB_591500.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "G5S-8GB-128GB - GMKTEC G5S INTEL N5095*8GB RAM DDR4/128GB SSD*WIN 11 PRO*NEGRO",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/gmktec.webp",
             "categoria": "NOVEDADES"
         },
@@ -312,613 +902,23 @@
             "categoria": "NOVEDADES"
         },
         {
-            "nombre": "AB361NXT13 - Pares: 4P • Calibre: 24AWG • Blindaje: U/UTP • Clasificacion de resistencia al fuego: CM • Longitud: 2m • Color azul • Certificación UL - Iniciar sesión",
+            "nombre": "AB361NXT13 - Patch Cord UTP multifilar Categoria 6 • Pares: 4P • Calibre: 24AWG • Blindaje: U/UTP • Longitud: 2m • Color azul • Certificación UL - Iniciar sesión",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/AB361NXT13_662013.webp",
             "categoria": "NOVEDADES"
         },
         {
-            "nombre": "AB361NXT13 - Pares: 4P • Calibre: 24AWG • Blindaje: U/UTP • Clasificacion de resistencia al fuego: CM • Longitud: 2m • Color azul • Certificación UL",
+            "nombre": "AB361NXT13 - Patch Cord UTP multifilar Categoria 6 • Pares: 4P • Calibre: 24AWG • Blindaje: U/UTP • Longitud: 2m • Color azul • Certificación UL",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/nexxt.webp",
             "categoria": "NOVEDADES"
         },
         {
-            "nombre": "AB361NXT02 - Pares: 4P • Calibre: 24AWG • Blindaje: U/UTP • Clasificacion de resistencia al fuego: CM • Longitud: 1m • Color azul • Certificación UL - Iniciar sesión",
+            "nombre": "AB361NXT02 - Patch Cord UTP multifilar Categoria 6 • Pares: 4P • Calibre: 24AWG • Blindaje: U/UTP • Longitud: 1m • Color azul • Certificación UL - Iniciar sesión",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/AB361NXT02_586781.webp",
             "categoria": "NOVEDADES"
         },
         {
-            "nombre": "AB361NXT02 - Pares: 4P • Calibre: 24AWG • Blindaje: U/UTP • Clasificacion de resistencia al fuego: CM • Longitud: 1m • Color azul • Certificación UL",
+            "nombre": "AB361NXT02 - Patch Cord UTP multifilar Categoria 6 • Pares: 4P • Calibre: 24AWG • Blindaje: U/UTP • Longitud: 1m • Color azul • Certificación UL",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/nexxt.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "AB355NXT41 - 100% Cobre • Pares: 4P • Calibre: 25AWG • Blindaje: U/UTP • Clasificacion de resistencia al fuego: CMX • Longitud: 100m/328ft • Color Gris • Certificación UL - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/AB355NXT41_494564.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "AB355NXT41 - 100% Cobre • Pares: 4P • Calibre: 25AWG • Blindaje: U/UTP • Clasificacion de resistencia al fuego: CMX • Longitud: 100m/328ft • Color Gris • Certificación UL",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/nexxt.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "NFC-18URR - Cable FPLR Sistema de alarma 18AWG no blindado • Longitud: 305m • Calibre: 18AWG • Clasificacion de resistencia al fuego: FPLR • Tipo de material: Cobre sólido - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/NFC-18URR_302834.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "NFC-18URR - Cable FPLR Sistema de alarma 18AWG no blindado • Longitud: 305m • Calibre: 18AWG • Clasificacion de resistencia al fuego: FPLR • Tipo de material: Cobre sólido",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/nexxt.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "AW191NXT06 - Patch panel para rack Cat.6 Pre-con gurado, sin blindaje, tipo 110 • Pares: 4P • Blindaje: U/UTP • Configuración: Pre configurado • Puertos: 24 - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/AW191NXT06_851074.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "AW191NXT06 - Patch panel para rack Cat.6 Pre-con gurado, sin blindaje, tipo 110 • Pares: 4P • Blindaje: U/UTP • Configuración: Pre configurado • Puertos: 24",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/nexxt.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "AW160NXT50 - Tapa Ciega - Blanca Presentación: (Bolsa de 100 unidades) • Tamaño: 1 puerto - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/AW160NXT50_603499.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "AW160NXT50 - Tapa Ciega - Blanca Presentación: (Bolsa de 100 unidades) • Tamaño: 1 puerto",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/nexxt.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "NEB-UTP6OUTBK - 100% cobre • Pares: 4P • Calibre: 24AWG • Blindaje: U/UTP • Clasificacion de resistencia al fuego: CMX • Longitud: 305m • Certificación UL - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/NEB-UTP6OUTBK_783617.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "NEB-UTP6OUTBK - 100% cobre • Pares: 4P • Calibre: 24AWG • Blindaje: U/UTP • Clasificacion de resistencia al fuego: CMX • Longitud: 305m • Certificación UL",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/nexxt.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "AB356NXT31 - 100% Cobre • Pares: 4P • Calibre: 24AWG • Blindaje: U/UTP • Clasificacion de resistencia al fuego: CM • Longitud: 305m • Color: Gris • Certifocación UL - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/AB356NXT31_142229.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "AB356NXT31 - 100% Cobre • Pares: 4P • Calibre: 24AWG • Blindaje: U/UTP • Clasificacion de resistencia al fuego: CM • Longitud: 305m • Color: Gris • Certifocación UL",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/nexxt.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "AB356NXT01 - 100% Cobre • Pares: 4P • Calibre: 23AWG • Blindaje: U/UTP • Clasificación de resistencia al fuego: CM • Longitud: 305m • Color: Gris • Certificación UL - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/AB356NXT01_653526.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "AB356NXT01 - 100% Cobre • Pares: 4P • Calibre: 23AWG • Blindaje: U/UTP • Clasificación de resistencia al fuego: CM • Longitud: 305m • Color: Gris • Certificación UL",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/nexxt.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "FPP-TP3002-I - Capacidad de salida: 3000W total (Sobretensión 5000W) • Tipo de batería: 3071,25Wh (48,75V 63Ah) LiMnFePO4 • Método de carga: Toma de pared de CA | MPPT Solar - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/FPP-TP3002-I_649707.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "FPP-TP3002-I - Capacidad de salida: 3000W total (Sobretensión 5000W) • Tipo de batería: 3071,25Wh (48,75V 63Ah) LiMnFePO4 • Método de carga: Toma de pared de CA | MPPT Solar",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/forza.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "FPP-TP2402-I - Capacidad de salida: 2400W total (Sobretensión 4000W) • Tipo de batería: 2047,5Wh (48,75V 42Ah) LiMnFePO4 • Método de carga: Toma de pared de CA | MPPT Solar - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/FPP-TP2402-I_923251.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "FPP-TP2402-I - Capacidad de salida: 2400W total (Sobretensión 4000W) • Tipo de batería: 2047,5Wh (48,75V 42Ah) LiMnFePO4 • Método de carga: Toma de pared de CA | MPPT Solar",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/forza.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "Z069 - UPS ONLINE 3KVA/2400W - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/Z069_900182.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "Z069 - UPS ONLINE 3KVA/2400W",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dimax.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "T024 - CAJA FUERTE DIM: 17ALTx23LARx17PROF Cms*COLOR BLANCO *RANURA SUPERIOR *APERTURA CON LLAVE/CLAVE *ALIMENTACIÓN: BATERIAS AA 4 PIEZAS (NO INCLUYE) - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/T024_398491.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "T024 - CAJA FUERTE DIM: 17ALTx23LARx17PROF Cms*COLOR BLANCO *RANURA SUPERIOR *APERTURA CON LLAVE/CLAVE *ALIMENTACIÓN: BATERIAS AA 4 PIEZAS (NO INCLUYE)",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dimax.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "T023 - CAJA FUERTE DIM: 17ALTx23LARx17PROF Cms*COLOR NEGRO *RANURA SUPERIOR *APERTURA CON LLAVE/CLAVE *ALIMENTACIÓN: BATERIAS AA 4 PIEZAS (NO INCLUYE) - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/T023_877266.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "T023 - CAJA FUERTE DIM: 17ALTx23LARx17PROF Cms*COLOR NEGRO *RANURA SUPERIOR *APERTURA CON LLAVE/CLAVE *ALIMENTACIÓN: BATERIAS AA 4 PIEZAS (NO INCLUYE)",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dimax.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "T022 - CAJA FUERTE DIM: 70ALTx40LARx35PROF Cms *COLOR NEGRO *APERTURA CON LLAVE/CLAVE/HUELLA/APP *ALIMENTACIÓN: BATERIAS AA 4 PIEZAS (NO INCLUYE) - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/T022_610662.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "T022 - CAJA FUERTE DIM: 70ALTx40LARx35PROF Cms *COLOR NEGRO *APERTURA CON LLAVE/CLAVE/HUELLA/APP *ALIMENTACIÓN: BATERIAS AA 4 PIEZAS (NO INCLUYE)",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dimax.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "T021 - CAJA FUERTE DIM: 70ALTx40LARx35PROF Cms *COLOR NEGRO *APERTURA CON LLAVE/CLAVE/HUELLA *ALIMENTACIÓN: BATERIAS AA 4 PIEZAS (NO INCLUYE) - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/T021_936158.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "T021 - CAJA FUERTE DIM: 70ALTx40LARx35PROF Cms *COLOR NEGRO *APERTURA CON LLAVE/CLAVE/HUELLA *ALIMENTACIÓN: BATERIAS AA 4 PIEZAS (NO INCLUYE)",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dimax.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "T020 - CAJA FUERTE DIM: 20ALTx43LARx36PROF Ctms *COLOR NEGRO *APERTURA CON LLAVE/CLAVE/HUELLA *ALIMENTACIÓN: BATERIAS AA 4 PIEZAS (NO INCLUYE) - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/T020_510506.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "T020 - CAJA FUERTE DIM: 20ALTx43LARx36PROF Ctms *COLOR NEGRO *APERTURA CON LLAVE/CLAVE/HUELLA *ALIMENTACIÓN: BATERIAS AA 4 PIEZAS (NO INCLUYE)",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dimax.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "T018 - CAJA FUERTE DIM: 25ALTx35LARx25PROF Cms *COLOR NEGRO *APERTURA CON LLAVE/CLAVE/HUELLA *ALIMENTACIÓN: BATERIAS AA 4 PIEZAS (NO INCLUYE) - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/T018_166880.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "T018 - CAJA FUERTE DIM: 25ALTx35LARx25PROF Cms *COLOR NEGRO *APERTURA CON LLAVE/CLAVE/HUELLA *ALIMENTACIÓN: BATERIAS AA 4 PIEZAS (NO INCLUYE)",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dimax.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "T016 - CAJA FUERTE DIM: 20ALTx31LARx20PROF Cms *COLOR NEGRO *APERTURA CON LLAVE/CLAVE *ALIMENTACIÓN: BATERIAS AA 4 PIEZAS (NO INCLUYE) - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/T016_631087.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "T016 - CAJA FUERTE DIM: 20ALTx31LARx20PROF Cms *COLOR NEGRO *APERTURA CON LLAVE/CLAVE *ALIMENTACIÓN: BATERIAS AA 4 PIEZAS (NO INCLUYE)",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dimax.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "Z070 - CAJA FUERTE DIM: 17ALTx23LARx17PROF Cms *COLOR BLANCO *APERTURA CON LLAVE/CLAVE *ALIMENTACIÓN: BATERIAS AA 4 PIEZAS (NO INCLUYE) - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/Z070_191325.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "Z070 - CAJA FUERTE DIM: 17ALTx23LARx17PROF Cms *COLOR BLANCO *APERTURA CON LLAVE/CLAVE *ALIMENTACIÓN: BATERIAS AA 4 PIEZAS (NO INCLUYE)",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dimax.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "G109 - CAJA FUERTE DIM: 17ALTx23LARx17PROF Cms *COLOR NEGRO *APERTURA CON LLAVE/CLAVE *ALIMENTACIÓN: BATERIAS AA 4 PIEZAS (NO INCLUYE) - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/G109_950217.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "G109 - CAJA FUERTE DIM: 17ALTx23LARx17PROF Cms *COLOR NEGRO *APERTURA CON LLAVE/CLAVE *ALIMENTACIÓN: BATERIAS AA 4 PIEZAS (NO INCLUYE)",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dimax.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "4540088 - SENSOR MOVIMENTO CABLEADO IVP 5000 MW LD*DETECCION POR MICROONDAS POR INFRAROJO*SENSOR PIR QUAD-LENTE DE FRESNEL*RANGO 15 MTS*110°-PET HASTA 15 KG*12VOLT*TAMPER - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/4540088_773467.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "4540088 - SENSOR MOVIMENTO CABLEADO IVP 5000 MW LD*DETECCION POR MICROONDAS POR INFRAROJO*SENSOR PIR QUAD-LENTE DE FRESNEL*RANGO 15 MTS*110°-PET HASTA 15 KG*12VOLT*TAMPER",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/intelbras.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "4541076 - SENSOR DE MOVIMIENTO CABLEADO PARA EXTERIOR IVP7000 EX*LLAVE ANTISABOTAJE*PET HASTA 30 KG*SOPORTE ARTICULADO*DISTANCIA 12 MTS*SALIDA NC*ABS ANTI UV - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/4541076_776016.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "4541076 - SENSOR DE MOVIMIENTO CABLEADO PARA EXTERIOR IVP7000 EX*LLAVE ANTISABOTAJE*PET HASTA 30 KG*SOPORTE ARTICULADO*DISTANCIA 12 MTS*SALIDA NC*ABS ANTI UV",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/intelbras.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "4541053 - FOTOCELULA DE 15MT EXTERNO - 30M INTERNO* 12-24 VDC ALIMENTACIÓN* SALIDA NA/NC* TIEMPO DE RESPUESTA 50 MS* IP55* LED DE DISPARO*TERMINALES TX/RX - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/4541053_637254.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "4541053 - FOTOCELULA DE 15MT EXTERNO - 30M INTERNO* 12-24 VDC ALIMENTACIÓN* SALIDA NA/NC* TIEMPO DE RESPUESTA 50 MS* IP55* LED DE DISPARO*TERMINALES TX/RX",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/intelbras.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "4541015 - SENSOR DE BARRERA IVA 3110 X*DOBLE HAZ INFRARROJO*TAMPER ANTIVIOLACION*HASTA 110 MTS EXTERNO - 310 METROS INTERNO*DC 12-24V - AC 11-18V*IP54*RELE NA/NO - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/4541015_832200.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "4541015 - SENSOR DE BARRERA IVA 3110 X*DOBLE HAZ INFRARROJO*TAMPER ANTIVIOLACION*HASTA 110 MTS EXTERNO - 310 METROS INTERNO*DC 12-24V - AC 11-18V*IP54*RELE NA/NO",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/intelbras.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "4540097 - SENSOR DE MOV. EXTERIOR INALAMBRICO IVP7000 SMART*FRECUENCIA 433 MHZ*PET HASTA 30 KG*SENSIBILIDAD AJUSTABLE*LLAVE ANTISABOTAJE*FSK-OOK*ANGULO 110° - ABS ANTI UV - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/4540097_684058.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "4540097 - SENSOR DE MOV. EXTERIOR INALAMBRICO IVP7000 SMART*FRECUENCIA 433 MHZ*PET HASTA 30 KG*SENSIBILIDAD AJUSTABLE*LLAVE ANTISABOTAJE*FSK-OOK*ANGULO 110° - ABS ANTI UV",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/intelbras.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "4540046 - SENSOR DE MOVIMIENTO CABLEADO PARA TECHO 360°- VOLTAJE DE FUNCIONAMIENTO 12 VDC*PIR*ALTURA DE INSTALACION 4M*DISTANCIA DE DETECCION DIAMETRO 7M*NC*LED ON-OFF* - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/4540046_561833.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "4540046 - SENSOR DE MOVIMIENTO CABLEADO PARA TECHO 360°- VOLTAJE DE FUNCIONAMIENTO 12 VDC*PIR*ALTURA DE INSTALACION 4M*DISTANCIA DE DETECCION DIAMETRO 7M*NC*LED ON-OFF*",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/intelbras.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "4541042 - SENSOR MAGNETICO XAS 401 SMART BLACK*INALAMBRICO*OOK-FSK*FACIL INSTALACION* BATERIA 3 VDC*FREC. 433,92 MHZ* - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/4541042_668592.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "4541042 - SENSOR MAGNETICO XAS 401 SMART BLACK*INALAMBRICO*OOK-FSK*FACIL INSTALACION* BATERIA 3 VDC*FREC. 433,92 MHZ*",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/intelbras.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "4540055 - AMT1000 SMART, PANEL MONITOREABLE Y/O AUTOMONITOREABLE DE 1 PARTICION, 24 ZONAS INALAMBRICAS Y 8 CABLEADAS. - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/4540055_816318.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "4540055 - AMT1000 SMART, PANEL MONITOREABLE Y/O AUTOMONITOREABLE DE 1 PARTICION, 24 ZONAS INALAMBRICAS Y 8 CABLEADAS.",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/intelbras.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "TBM02(BOL) - DISPENSADOR DE TICKET *TOTEM DE SALIDA *PROTOCOLO DE COMUNICACIÓN: TCP/IP WIEGAND *TIPO DE TARJETA SOPORTADA: IC(MIFARE), ID, UHF *NIVEL DE PROTECCIÓN: IP65 - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/TBM02BOL_207990.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "TBM02(BOL) - DISPENSADOR DE TICKET *TOTEM DE SALIDA *PROTOCOLO DE COMUNICACIÓN: TCP/IP WIEGAND *TIPO DE TARJETA SOPORTADA: IC(MIFARE), ID, UHF *NIVEL DE PROTECCIÓN: IP65",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/zkteco.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "006.00505 - ALAMBRE GALVANIZADO*DIMENSION 1.20 MM*CARRETE 100 MTS*ALAMBRE DE ACERO TRADICIONAL CON DOBLE CAPA GALVANIZADO *EVITA FALSAS ALARMAS, RESISTENCIA A LA TRACCIÓN. - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/00600505_141724.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "006.00505 - ALAMBRE GALVANIZADO*DIMENSION 1.20 MM*CARRETE 100 MTS*ALAMBRE DE ACERO TRADICIONAL CON DOBLE CAPA GALVANIZADO *EVITA FALSAS ALARMAS, RESISTENCIA A LA TRACCIÓN.",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/igecast.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "006.00492 - ALAMBRE INOXIDABLE PLUS*DIMENSION 1.20 MM*PRESENTACION CARRETE 100 MTS*ALAMBRE DE ALTA RESISTENCIA A LA CORROSION*EVITA FALSAS ALARMAS NO SE ROMPE NI SE OXIDA. - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/00600492_524349.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "006.00492 - ALAMBRE INOXIDABLE PLUS*DIMENSION 1.20 MM*PRESENTACION CARRETE 100 MTS*ALAMBRE DE ALTA RESISTENCIA A LA CORROSION*EVITA FALSAS ALARMAS NO SE ROMPE NI SE OXIDA.",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/igecast.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "10207 - CARGADOR DE BATERIA INTELIGENTE 35A*VOLTAJE DE ENTRADA 127-220V*CORRIENTE DE SALIDA 12V-35 AMP*POTENCIA 700W*PROTECCION CONTRA POLARIDAD INVERSA - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/10207_163881.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "10207 - CARGADOR DE BATERIA INTELIGENTE 35A*VOLTAJE DE ENTRADA 127-220V*CORRIENTE DE SALIDA 12V-35 AMP*POTENCIA 700W*PROTECCION CONTRA POLARIDAD INVERSA",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/sentinela.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "10204 - CARGADOR DE BATERIA INTELIGENTE 10A*VOLTAJE DE ENTRADA 127-220V*CORRIENTE DE SALIDA 12V-10 AMP*POTENCIA 200W*PROTECCION CONTRA POLARIDAD INVERSA - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/10204_199116.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "10204 - CARGADOR DE BATERIA INTELIGENTE 10A*VOLTAJE DE ENTRADA 127-220V*CORRIENTE DE SALIDA 12V-10 AMP*POTENCIA 200W*PROTECCION CONTRA POLARIDAD INVERSA",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/sentinela.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "10149 - ELECTRIFICADOR CON PLACA SOLAR 50KM 12V*ALCANCE 8.600 MTS*INCLUYE PANEL SOLAR 10W*ENERGIA ALMACENADA 4J*AUTONOMIA DE HASTA 15 DÍAS SIN LUZ SOLAR*INCLUYE BATERIA - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/10149_521347.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "10149 - ELECTRIFICADOR CON PLACA SOLAR 50KM 12V*ALCANCE 8.600 MTS*INCLUYE PANEL SOLAR 10W*ENERGIA ALMACENADA 4J*AUTONOMIA DE HASTA 15 DÍAS SIN LUZ SOLAR*INCLUYE BATERIA",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/sentinela.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "IPC-S7XEN-8M1W-imou - CAMARA CRUISER DUAL 2 IP WIFI 3+5MP *TIPO PT *LENTE FIJO 3MP, LENTE PT 5MP *LUCES DISUASIVAS ROJO/AZUL *SIRENA INTEGRADA *FULL COLOR *AUDIO BIDIRECCIONAL - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/IPC-S7XEN-8M1W-imou_150877.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "IPC-S7XEN-8M1W-imou - CAMARA CRUISER DUAL 2 IP WIFI 3+5MP *TIPO PT *LENTE FIJO 3MP, LENTE PT 5MP *LUCES DISUASIVAS ROJO/AZUL *SIRENA INTEGRADA *FULL COLOR *AUDIO BIDIRECCIONAL",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/imou.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "TBS981GL - MALETIN TARGUS INTELLECT SLIM BRIEF 14\"*ELEGANTE COLOR NEGRO*DISEÑO ESTILIZADO PARA PROFESIONALES*CORREA PARA HOMBRO REGULABLE*PORTA CREDENCIAL*RESITE AL AGUA* - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/TBS981GL_199639.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "TBS981GL - MALETIN TARGUS INTELLECT SLIM BRIEF 14\"*ELEGANTE COLOR NEGRO*DISEÑO ESTILIZADO PARA PROFESIONALES*CORREA PARA HOMBRO REGULABLE*PORTA CREDENCIAL*RESITE AL AGUA*",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/targus.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "TBS98307GL - FUNDA TARGUS CHROMATIC 15-16\" PURPURA*INTERIOR FELPA VELBOA*INTERIOR Y EXTERIOR SUAVE*ESTRUCTURA ESTILIZADA Y LIGERA*ESTETICA QUE DESTACA Y PROTEGE - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/TBS98307GL_470376.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "TBS98307GL - FUNDA TARGUS CHROMATIC 15-16\" PURPURA*INTERIOR FELPA VELBOA*INTERIOR Y EXTERIOR SUAVE*ESTRUCTURA ESTILIZADA Y LIGERA*ESTETICA QUE DESTACA Y PROTEGE",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/targus.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "TBS98305GL - FUNDA TARGUS CHROMATIC 15-16\"\" VERDE*INTERIOR FELPA VELBOA*INTERIOR Y EXTERIOR SUAVE*ESTRUCTURA ESTILIZADA Y LIGERA*ESTETICA QUE DESTACA Y PROTEGE - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/TBS98305GL_133487.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "TBS98305GL - FUNDA TARGUS CHROMATIC 15-16\"\" VERDE*INTERIOR FELPA VELBOA*INTERIOR Y EXTERIOR SUAVE*ESTRUCTURA ESTILIZADA Y LIGERA*ESTETICA QUE DESTACA Y PROTEGE",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/targus.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "TBS98304GL - FUNDA TARGUS CHROMATIC 15-16\"\" GRIS*INTERIOR FELPA VELBOA*INTERIOR Y EXTERIOR SUAVE*ESTRUCTURA ESTILIZADA Y LIGERA*ESTETICA QUE DESTACA Y PROTEGE - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/TBS98304GL_951909.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "TBS98304GL - FUNDA TARGUS CHROMATIC 15-16\"\" GRIS*INTERIOR FELPA VELBOA*INTERIOR Y EXTERIOR SUAVE*ESTRUCTURA ESTILIZADA Y LIGERA*ESTETICA QUE DESTACA Y PROTEGE",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/targus.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "TBS98302GL - FUNDA TARGUS CHROMATIC 15-16\"\" CELESTE*INTERIOR FELPA VELBOA*INTERIOR Y EXTERIOR SUAVE*ESTRUCTURA ESTILIZADA Y LIGERA*ESTETICA QUE DESTACA Y PROTEGE - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/TBS98302GL_899580.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "TBS98302GL - FUNDA TARGUS CHROMATIC 15-16\"\" CELESTE*INTERIOR FELPA VELBOA*INTERIOR Y EXTERIOR SUAVE*ESTRUCTURA ESTILIZADA Y LIGERA*ESTETICA QUE DESTACA Y PROTEGE",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/targus.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "TBS98205GL - FUNDA TARGUS CHROMATIC 13-14\" VERDE*SUAVE Y CONFIABLE*INTERIOR Y EXTERIOR SUAVE*ESTRUCTURA ESTILIZADA Y LIGERA*ESTETICA QUE DESTACA Y PROTEGE - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/TBS98205GL_209741.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "TBS98205GL - FUNDA TARGUS CHROMATIC 13-14\" VERDE*SUAVE Y CONFIABLE*INTERIOR Y EXTERIOR SUAVE*ESTRUCTURA ESTILIZADA Y LIGERA*ESTETICA QUE DESTACA Y PROTEGE",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/targus.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "TBS98204GL - FUNDA TARGUS CHROMATIC 13-14\" GRIS*SUAVE Y CONFIABLE*INTERIOR Y EXTERIOR SUAVE*ESTRUCTURA ESTILIZADA Y LIGERA*ESTETICA QUE DESTACA Y PROTEGE - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/TBS98204GL_768188.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "TBS98204GL - FUNDA TARGUS CHROMATIC 13-14\" GRIS*SUAVE Y CONFIABLE*INTERIOR Y EXTERIOR SUAVE*ESTRUCTURA ESTILIZADA Y LIGERA*ESTETICA QUE DESTACA Y PROTEGE",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/targus.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "TBS98202GL - FUNDA TARGUS CHROMATIC 13-14\" CELESTE*SUAVE Y CONFIABLE*INTERIOR Y EXTERIOR SUAVE*ESTRUCTURA ESTILIZADA Y LIGERA*ESTETICA QUE DESTACA Y PROTEGE - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/TBS98202GL_538287.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "TBS98202GL - FUNDA TARGUS CHROMATIC 13-14\" CELESTE*SUAVE Y CONFIABLE*INTERIOR Y EXTERIOR SUAVE*ESTRUCTURA ESTILIZADA Y LIGERA*ESTETICA QUE DESTACA Y PROTEGE",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/targus.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "TBS97502GL - FUNDA TARGUS PUFFER 15-16\" AZUL NOCHE*LIGERA SUAVE Y ELEGANTE*FORRO AFELPADO ANTIRAYONES*BOLSILLO FRONTAL PARA ACCESORIOS*CIERRES DOBLES - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/TBS97502GL_854569.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "TBS97502GL - FUNDA TARGUS PUFFER 15-16\" AZUL NOCHE*LIGERA SUAVE Y ELEGANTE*FORRO AFELPADO ANTIRAYONES*BOLSILLO FRONTAL PARA ACCESORIOS*CIERRES DOBLES",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/targus.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "TBS975GL - FUNDA TARGUS PUFFER 15-16\" NEGRO*LIGERA SUAVE Y ELEGANTE*FORRO AFELPADO ANTIRAYONES*BOLSILLO FRONTAL PARA ACCESORIOS*CIERRES DOBLES - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/TBS975GL_950658.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "TBS975GL - FUNDA TARGUS PUFFER 15-16\" NEGRO*LIGERA SUAVE Y ELEGANTE*FORRO AFELPADO ANTIRAYONES*BOLSILLO FRONTAL PARA ACCESORIOS*CIERRES DOBLES",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/targus.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "TBS93004GL - FUNDA TARGUS STRATA III 14\" GRIS/MARRON*INTERIOR FORRADO Y ACOLCHADO*BOLSILLO FRONTAL CON CIERRE* - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/TBS93004GL_239546.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "TBS93004GL - FUNDA TARGUS STRATA III 14\" GRIS/MARRON*INTERIOR FORRADO Y ACOLCHADO*BOLSILLO FRONTAL CON CIERRE*",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/targus.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "TBB66807GL - MOCHILA TARGUS SLATE 15,6\" PURPURA*COMPARTIMENTOS PARA LAPTOP Y TABLET*RESISTENTE AL AGUA Y DETALLES REFLECTANTES* - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/TBB66807GL_764490.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "TBB66807GL - MOCHILA TARGUS SLATE 15,6\" PURPURA*COMPARTIMENTOS PARA LAPTOP Y TABLET*RESISTENTE AL AGUA Y DETALLES REFLECTANTES*",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/targus.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "TSB89104US - MOCHILA DEPORTIVA TARGUS 15,6\" NEGRO*CAPACIDAD 20LT*PROTECCION PARA LAPTOP/TABLET*RESISTENTE AL AGUA CON DETALLES REFLECTANTES - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/TSB89104US_507810.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "TSB89104US - MOCHILA DEPORTIVA TARGUS 15,6\" NEGRO*CAPACIDAD 20LT*PROTECCION PARA LAPTOP/TABLET*RESISTENTE AL AGUA CON DETALLES REFLECTANTES",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/targus.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "TSB750US - MOCHILA COMPACTA CON RUEDAS TARGUS 16\"*CAPACIDAD 28LT*RUEDAS SILECIOSAS*DISEÑO CONVERTIBLE EN MOCHILA O CARRY ON*ULTRA RESISTENTE - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/TSB750US_746599.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "TSB750US - MOCHILA COMPACTA CON RUEDAS TARGUS 16\"*CAPACIDAD 28LT*RUEDAS SILECIOSAS*DISEÑO CONVERTIBLE EN MOCHILA O CARRY ON*ULTRA RESISTENTE",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/targus.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "DE7400-I5-8-256-A/RFB - DELL LATITUDE 7400 NOTEBOOK 14\" FHD*WEB CAM*CORE I5-8365U*8GB RAM/256GB SSD*WIN 11 PRO*REFURBISHED GRADO A - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/DE7400-I5-8-256-ARFB_962836.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "DE7400-I5-8-256-A/RFB - DELL LATITUDE 7400 NOTEBOOK 14\" FHD*WEB CAM*CORE I5-8365U*8GB RAM/256GB SSD*WIN 11 PRO*REFURBISHED GRADO A",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dell.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "F12094-GCT - MOTOR DESLIZANTE FIT TURBO 1/3HP *ALIMETNACIÓN 127VAC *CENTRAL FIT TURBO CONNECT *INCLUYE 2 CONTROLES - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/F12094-GCT_972179.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "F12094-GCT - MOTOR DESLIZANTE FIT TURBO 1/3HP *ALIMETNACIÓN 127VAC *CENTRAL FIT TURBO CONNECT *INCLUYE 2 CONTROLES",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/garen.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "F06226-GCT - MOTOR PIVOTANTE PIVO DUO DOBLE MOTOR: 1/4HP 220V 50HZ *BRAZO DE 0.50 MTS *1 CENTRAL *2 CONTROLES REMOTOS 433 MHZ. - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/F06226-GCT_917660.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "F06226-GCT - MOTOR PIVOTANTE PIVO DUO DOBLE MOTOR: 1/4HP 220V 50HZ *BRAZO DE 0.50 MTS *1 CENTRAL *2 CONTROLES REMOTOS 433 MHZ.",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/garen.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "F06224-GCT - MOTOR PIVOTANTE PIVO DUO DOBLE *MOTOR: 1/2HP 220V 50HZ BRAZO DE 1.00 MTS 1 CENTRAL *´PASO30 *2 CONTROLES REMOTOS 433 MHZ. - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/F06224-GCT_209647.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "F06224-GCT - MOTOR PIVOTANTE PIVO DUO DOBLE *MOTOR: 1/2HP 220V 50HZ BRAZO DE 1.00 MTS 1 CENTRAL *´PASO30 *2 CONTROLES REMOTOS 433 MHZ.",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/garen.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "F12832-GCT - MOTOR DESLIZANTE KDZ TSI FIT *MOTOR 1/3 HP 220VAC 50HZ *CENTRAL TSI FIT *2 CONTROLES REMOTOS 433MHZ - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/F12832-GCT_158232.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "F12832-GCT - MOTOR DESLIZANTE KDZ TSI FIT *MOTOR 1/3 HP 220VAC 50HZ *CENTRAL TSI FIT *2 CONTROLES REMOTOS 433MHZ",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/garen.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "F13207-GCT - MOTOR DESLIZANTE DZMAX RAMP SPEED *MOTOR 1/3 HP *CENTRAL FIT RAMP *ALIMENTACIÓN: 220VAC *INCLUYE 2 CONTROLES - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/F13207-GCT_375281.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "F13207-GCT - MOTOR DESLIZANTE DZMAX RAMP SPEED *MOTOR 1/3 HP *CENTRAL FIT RAMP *ALIMENTACIÓN: 220VAC *INCLUYE 2 CONTROLES",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/garen.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "A02060 - KIT DE CENTRAL CON WIFI PARA PUERTA ARROLLABLE *COMPATIBLE CON: GA-500, GA-600, GA-800 Y GA-1000 *RECEPTOR PARA CONTROL REMOTO 433MHz - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/A02060_206892.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "A02060 - KIT DE CENTRAL CON WIFI PARA PUERTA ARROLLABLE *COMPATIBLE CON: GA-500, GA-600, GA-800 Y GA-1000 *RECEPTOR PARA CONTROL REMOTO 433MHz",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/garen.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "SI-31e - SENSOR DE PRESENCIA - ILUMINACION EXTERIOR*ANGULO DE 360° DETECCION*ALCANCE 10 MTS*ALTURA DE INSTALACION DE 1.8 A 4 MTS*CORRIENTE MAXIMA 10AMP - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/SI-31e_763626.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "SI-31e - SENSOR DE PRESENCIA - ILUMINACION EXTERIOR*ANGULO DE 360° DETECCION*ALCANCE 10 MTS*ALTURA DE INSTALACION DE 1.8 A 4 MTS*CORRIENTE MAXIMA 10AMP",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/jfl.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "SI-31i - SENSOR DE PRESENCIA PARA ILUMINACION DE SUPERFICIE*ANGULO DE DETECCION 360° - ALTURA DE DETECCION DE 1.8-4 MTS*INSTALACION EN PARED O TECHO*CORRIENTE MAXIMA 10A - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/SI-31i_877427.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "SI-31i - SENSOR DE PRESENCIA PARA ILUMINACION DE SUPERFICIE*ANGULO DE DETECCION 360° - ALTURA DE DETECCION DE 1.8-4 MTS*INSTALACION EN PARED O TECHO*CORRIENTE MAXIMA 10A",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/jfl.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "SI-51 - SENSOR DE ILUMINACION PARA TECHO*ANGULO DE DETECCION DE 360° - ALCANCE DE HASTA 7 MTS*ALTURA DE INSTALACION DE 2 A 4 MTS*CORRIENTE MAXIMA DE 10 AMP. - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/SI-51_242633.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "SI-51 - SENSOR DE ILUMINACION PARA TECHO*ANGULO DE DETECCION DE 360° - ALCANCE DE HASTA 7 MTS*ALTURA DE INSTALACION DE 2 A 4 MTS*CORRIENTE MAXIMA DE 10 AMP.",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/jfl.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "JFL-SVP1 - VIDEO PORTERO SMART WI-FI*RESOLUCION 2 MP*LENTE 2.4 MM ANGULO 145° - AUDIO FULL DUPLEX*DETECCION DE MOVIMIENTO*VISIBILIDAD NOCTURNA DE 10 MTS*APERTURA DE CHAPA - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/JFL-SVP1_358053.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "JFL-SVP1 - VIDEO PORTERO SMART WI-FI*RESOLUCION 2 MP*LENTE 2.4 MM ANGULO 145° - AUDIO FULL DUPLEX*DETECCION DE MOVIMIENTO*VISIBILIDAD NOCTURNA DE 10 MTS*APERTURA DE CHAPA",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/jfl.webp",
             "categoria": "NOVEDADES"
         },
         {
@@ -1048,7 +1048,7 @@
         },
         {
             "nombre": "A303 - AISLADOR PARA CERCAS ELÉCTRICAS TIPO ROSCA COLOR AMARILLO*AISLACIÓN 12.000 VOLTIOS*PAQUETE DE 50 UNIDADES. - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/1712752978345.webp",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/A303_344833.webp",
             "categoria": "Cámaras - Control Remoto - Energía - Cables - Soportes - Conectores"
         },
         {
@@ -1198,7 +1198,7 @@
         },
         {
             "nombre": "A304 - AISLADOR PARA CERCAS ELÉCTRICAS TIPO ROSCA COLOR NEGRO*AISLACIÓN 12.000 VOLTIOS*PAQUETE DE 50 UNIDADES - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/1712753048562.webp",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/A304_681425.webp",
             "categoria": "Cámaras - Control Remoto - Energía - Cables - Soportes - Conectores"
         },
         {
@@ -1418,7 +1418,7 @@
         },
         {
             "nombre": "N048 - CONECTOR PLUG DC TIPO MACHO *25CM *PARA ALIMENTACION DE LAS CAMARAS ANALOGICAS *BOLSA 10 UND. - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/N048-image-1.webp",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/N048_510219.webp",
             "categoria": "Cámaras - Control Remoto - Energía - Cables - Soportes - Conectores"
         },
         {
@@ -1828,7 +1828,7 @@
         },
         {
             "nombre": "G122 - CÁMARA PT WIFI 4MP PARA EXTERIORES *RASTERO DE MOVIMIENTO *DETEC. PERSONAS *FULL COLOR *IP65 *AUDIO BIDIRECCIONAL *DIST. ILUM 10M *RANURA MICRO SD MAX 256GB - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/G122-image-0-1757680658511.webp",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/G122-image-3-1757680658511.webp",
             "categoria": "Cámaras - Control Remoto - Energía - Cables - Soportes - Conectores"
         },
         {
@@ -3617,12 +3617,12 @@
             "categoria": "ALARMAS Y DOMOTICA"
         },
         {
-            "nombre": "WB-200 - WatherBug 200, 1 sensor de superficie estándar no supervisado (WSU)\nAcepta a 6 sensores en total (WSU y W-UC-U) que se pueden ubicar hasta 30m de distancia - Iniciar sesión",
+            "nombre": "WB-200 - SISTEMA DE DETECCION DE AGUA/HUMEDAD*ALIMENTACION 8-28 VDC* SALIDA DE RELE FORMA C (NO/NC)*CABLEADO HASTA 30 - 60 MTS DEPENDE DE LA CONEXION DE SENSORES. - Iniciar sesión",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/WB200-image-1-16-56-53.webp",
             "categoria": "ALARMAS Y DOMOTICA"
         },
         {
-            "nombre": "WB-200 - WatherBug 200, 1 sensor de superficie estándar no supervisado (WSU)\nAcepta a 6 sensores en total (WSU y W-UC-U) que se pueden ubicar hasta 30m de distancia",
+            "nombre": "WB-200 - SISTEMA DE DETECCION DE AGUA/HUMEDAD*ALIMENTACION 8-28 VDC* SALIDA DE RELE FORMA C (NO/NC)*CABLEADO HASTA 30 - 60 MTS DEPENDE DE LA CONEXION DE SENSORES.",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/winland.webp",
             "categoria": "ALARMAS Y DOMOTICA"
         },
@@ -4433,7 +4433,7 @@
         },
         {
             "nombre": "A305 - AISLADOR PARA CERCAS ELÉCTRICAS TIPO ENCARNE, COLOR AMARILLO, AISLACIÓN 12.000 VOLTIOS, PAQUETE DE 50 UNIDADES - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/1712753079728.webp",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/A305_523498.webp",
             "categoria": "PROTECCION PERIMETRAL"
         },
         {
@@ -4483,7 +4483,7 @@
         },
         {
             "nombre": "A306 - AISLADOR FINAL DE LÍNEA TIPO PERA*COLOR NEGRO* AISLADOR DE PLÁSTICO*ALTA DENSIDAD*AISLACIÓN MAYOR A 12.000 VOLTIOS*PAQUETE DE 25 UNIDADES - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/1721332346277.webp",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/A306_562115.webp",
             "categoria": "PROTECCION PERIMETRAL"
         },
         {
@@ -4493,7 +4493,7 @@
         },
         {
             "nombre": "A308 - AISLADOR PARA CERCAS ELECTRICAS TIPO ENCARNE COLOR NEGRO*AISLACION 12.000 VOLTIOS*PAQUETE DE 50 UNIDADES. - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/A308-image-0-1725140193554.webp",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/A308_344929.webp",
             "categoria": "PROTECCION PERIMETRAL"
         },
         {
@@ -4563,7 +4563,7 @@
         },
         {
             "nombre": "A320 - TESADOR PARA CABLE DE CERCA ELÉCTRICA*ALTA DENSIDAD*AISLACIÓN DE 12.000 VOLTIOS*COLOR AMARILLO (PAQ. 25 UNIDADES). - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/A320-image-0-1737250281176.webp",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/A320_125076.webp",
             "categoria": "PROTECCION PERIMETRAL"
         },
         {
@@ -4602,6 +4602,46 @@
             "categoria": "PROTECCION PERIMETRAL"
         },
         {
+            "nombre": "10204 - CARGADOR DE BATERIA INTELIGENTE 10A*VOLTAJE DE ENTRADA 127-220V*CORRIENTE DE SALIDA 12V-10 AMP*POTENCIA 200W*PROTECCION CONTRA POLARIDAD INVERSA - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/10204_199116.webp",
+            "categoria": "PROTECCION PERIMETRAL"
+        },
+        {
+            "nombre": "10204 - CARGADOR DE BATERIA INTELIGENTE 10A*VOLTAJE DE ENTRADA 127-220V*CORRIENTE DE SALIDA 12V-10 AMP*POTENCIA 200W*PROTECCION CONTRA POLARIDAD INVERSA",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/sentinela.webp",
+            "categoria": "PROTECCION PERIMETRAL"
+        },
+        {
+            "nombre": "62936 - ELECTRIFICADOR C/PLACA SOLAR 100KM 12V*ALCANCE 16.000 MTS*INCLUYE PANEL SOLAR 20W*ENERGIA ALMACENADA 8J*AUTONOMIA DE HASTA 15 DÍAS SIN LUZ SOLAR*INCLUYE BATERIA - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/62936_980079.webp",
+            "categoria": "PROTECCION PERIMETRAL"
+        },
+        {
+            "nombre": "62936 - ELECTRIFICADOR C/PLACA SOLAR 100KM 12V*ALCANCE 16.000 MTS*INCLUYE PANEL SOLAR 20W*ENERGIA ALMACENADA 8J*AUTONOMIA DE HASTA 15 DÍAS SIN LUZ SOLAR*INCLUYE BATERIA",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/sentinela.webp",
+            "categoria": "PROTECCION PERIMETRAL"
+        },
+        {
+            "nombre": "10149 - ELECTRIFICADOR CON PLACA SOLAR 50KM 12V*ALCANCE 8.600 MTS*INCLUYE PANEL SOLAR 10W*ENERGIA ALMACENADA 4J*AUTONOMIA DE HASTA 15 DÍAS SIN LUZ SOLAR*INCLUYE BATERIA - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/10149_521347.webp",
+            "categoria": "PROTECCION PERIMETRAL"
+        },
+        {
+            "nombre": "10149 - ELECTRIFICADOR CON PLACA SOLAR 50KM 12V*ALCANCE 8.600 MTS*INCLUYE PANEL SOLAR 10W*ENERGIA ALMACENADA 4J*AUTONOMIA DE HASTA 15 DÍAS SIN LUZ SOLAR*INCLUYE BATERIA",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/sentinela.webp",
+            "categoria": "PROTECCION PERIMETRAL"
+        },
+        {
+            "nombre": "10207 - CARGADOR DE BATERIA INTELIGENTE 35A*VOLTAJE DE ENTRADA 127-220V*CORRIENTE DE SALIDA 12V-35 AMP*POTENCIA 700W*PROTECCION CONTRA POLARIDAD INVERSA - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/10207_163881.webp",
+            "categoria": "PROTECCION PERIMETRAL"
+        },
+        {
+            "nombre": "10207 - CARGADOR DE BATERIA INTELIGENTE 35A*VOLTAJE DE ENTRADA 127-220V*CORRIENTE DE SALIDA 12V-35 AMP*POTENCIA 700W*PROTECCION CONTRA POLARIDAD INVERSA",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/sentinela.webp",
+            "categoria": "PROTECCION PERIMETRAL"
+        },
+        {
             "nombre": "4550021 - CERCA INDUSTRIAL ELC6012*CHOQUE 5 JOULES*TENSION DE 12.000-18.000 VOLT.*1 ZONA CABLEADA* 7 ZONAS INALAMBRICAS*COBERTURA HASTA 10.000 MTS*INCLUYE MODULO WIFI. - Iniciar sesión",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/4550021_270765.webp",
             "categoria": "PROTECCION PERIMETRAL"
@@ -4619,16 +4659,6 @@
         {
             "nombre": "4550014 - CERCA ELECTRICA ELC 6012 NET*WIFI*8 ZONAS*7 INALAMBRICAS-1 ZONA CABLEADA*PARA 7000 MTS LINEALES DE CERCA CABLEADA.",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/intelbras.webp",
-            "categoria": "PROTECCION PERIMETRAL"
-        },
-        {
-            "nombre": "62936 - ELECTRIFICADOR C/PLACA SOLAR 100KM 12V*ALCANCE 16.000 MTS*INCLUYE PANEL SOLAR 20W*ENERGIA ALMACENADA 8J*AUTONOMIA DE HASTA 15 DÍAS SIN LUZ SOLAR*INCLUYE BATERIA - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/62936_980079.webp",
-            "categoria": "PROTECCION PERIMETRAL"
-        },
-        {
-            "nombre": "62936 - ELECTRIFICADOR C/PLACA SOLAR 100KM 12V*ALCANCE 16.000 MTS*INCLUYE PANEL SOLAR 20W*ENERGIA ALMACENADA 8J*AUTONOMIA DE HASTA 15 DÍAS SIN LUZ SOLAR*INCLUYE BATERIA",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/sentinela.webp",
             "categoria": "PROTECCION PERIMETRAL"
         },
         {
@@ -4952,12 +4982,62 @@
             "categoria": "DETECCION DE INCENDIO"
         },
         {
-            "nombre": "QUARTZ02BROJ - CENTRAL DIRECCIONABLE DE 2 BUCLES & 99 PUNTOS POR BUCLE*CERTIFICACION UL-CE-EN*110 A 230 VOLT*TENSION DE SALIDA 24 VOLT*IP30*COMUNICACION USB 2.0/1.1 tipo B y R - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/QUARTZ02BROJ_849085.webp",
+            "nombre": "LYONRM08ROJ - CENTRAL DIRECCIONABLE DE 8 BUCLES Y MODULO DE COMUNICACION REMOTE, SOPORTA 199 PUNTOS POR BUCLE - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/LYONRM08ROJ-image-1-16-39-33.webp",
             "categoria": "DETECCION DE INCENDIO"
         },
         {
-            "nombre": "QUARTZ02BROJ - CENTRAL DIRECCIONABLE DE 2 BUCLES & 99 PUNTOS POR BUCLE*CERTIFICACION UL-CE-EN*110 A 230 VOLT*TENSION DE SALIDA 24 VOLT*IP30*COMUNICACION USB 2.0/1.1 tipo B y R",
+            "nombre": "LYONRM08ROJ - CENTRAL DIRECCIONABLE DE 8 BUCLES Y MODULO DE COMUNICACION REMOTE, SOPORTA 199 PUNTOS POR BUCLE",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/cofem.webp",
+            "categoria": "DETECCION DE INCENDIO"
+        },
+        {
+            "nombre": "A50SHID - DETECTOR DIRECCIONABLE,OPTICO TERMICO ANALOGICO CON AISLADOR A50 CON SONIDO. - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/A50SHID-image-0-1768832507203.webp",
+            "categoria": "DETECCION DE INCENDIO"
+        },
+        {
+            "nombre": "A50SHID - DETECTOR DIRECCIONABLE,OPTICO TERMICO ANALOGICO CON AISLADOR A50 CON SONIDO.",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/cofem.webp",
+            "categoria": "DETECCION DE INCENDIO"
+        },
+        {
+            "nombre": "A50SHILD - DETECTOR DIRECCIONABLE, OPTICO TERMICO CON AISLADOR A50 SONIDO & FLASH. - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/A50SHILD-image-0-1768911826138.webp",
+            "categoria": "DETECCION DE INCENDIO"
+        },
+        {
+            "nombre": "A50SHILD - DETECTOR DIRECCIONABLE, OPTICO TERMICO CON AISLADOR A50 SONIDO & FLASH.",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/cofem.webp",
+            "categoria": "DETECCION DE INCENDIO"
+        },
+        {
+            "nombre": "DN15M - VALVULA P/CORTE DE FUGA DE GAS*FUNCIONAMIENTO 12 VDC*CONEXION A SALIDA PGM DE PANELES DE CONTROL DE ACCESO O ALARMAS - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/1718743272801.webp",
+            "categoria": "DETECCION DE INCENDIO"
+        },
+        {
+            "nombre": "DN15M - VALVULA P/CORTE DE FUGA DE GAS*FUNCIONAMIENTO 12 VDC*CONEXION A SALIDA PGM DE PANELES DE CONTROL DE ACCESO O ALARMAS",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/sentek.webp",
+            "categoria": "DETECCION DE INCENDIO"
+        },
+        {
+            "nombre": "NFC-18URR - Cable FPLR Sistema de alarma 18AWG no blindado • Longitud: 305m • Calibre: 18AWG • Clasificacion de resistencia al fuego: FPLR • Tipo de material: Cobre sólido - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/NFC-18URR_302834.webp",
+            "categoria": "DETECCION DE INCENDIO"
+        },
+        {
+            "nombre": "NFC-18URR - Cable FPLR Sistema de alarma 18AWG no blindado • Longitud: 305m • Calibre: 18AWG • Clasificacion de resistencia al fuego: FPLR • Tipo de material: Cobre sólido",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/nexxt.webp",
+            "categoria": "DETECCION DE INCENDIO"
+        },
+        {
+            "nombre": "MSTAY - Módulo de señales*Que detecta si un contacto seco, esta en estado abierto o cerrado * En caso de anomalía el informa acerca de la alarma o avería. - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/MSTAY_703719.webp",
+            "categoria": "DETECCION DE INCENDIO"
+        },
+        {
+            "nombre": "MSTAY - Módulo de señales*Que detecta si un contacto seco, esta en estado abierto o cerrado * En caso de anomalía el informa acerca de la alarma o avería.",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/cofem.webp",
             "categoria": "DETECCION DE INCENDIO"
         },
@@ -4982,32 +5062,22 @@
             "categoria": "DETECCION DE INCENDIO"
         },
         {
-            "nombre": "ONIX02BROJ - CENTRAL DIRECCIONABLE DE 2 BUCLES & 226 PTOSxBUCLE*CERTIFICACION UL-CE-EN *PROGRAMACION DE 99 ZONAS*HISTORIAL HASTA 6601 EVENTOS*2 SALIDAS DE SIRENA PROG. - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/ONIX02BROJ_139000.webp",
+            "nombre": "SVL4 - TARJETA DE 4 RELES SUPERVISADOS PARA CENTRAL SILVER - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/SVL4-image-0-1747430678277.webp",
             "categoria": "DETECCION DE INCENDIO"
         },
         {
-            "nombre": "ONIX02BROJ - CENTRAL DIRECCIONABLE DE 2 BUCLES & 226 PTOSxBUCLE*CERTIFICACION UL-CE-EN *PROGRAMACION DE 99 ZONAS*HISTORIAL HASTA 6601 EVENTOS*2 SALIDAS DE SIRENA PROG.",
+            "nombre": "SVL4 - TARJETA DE 4 RELES SUPERVISADOS PARA CENTRAL SILVER",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/cofem.webp",
             "categoria": "DETECCION DE INCENDIO"
         },
         {
-            "nombre": "LYONRM08ROJ - CENTRAL DIRECCIONABLE DE 8 BUCLES Y MODULO DE COMUNICACION REMOTE, SOPORTA 199 PUNTOS POR BUCLE - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/LYONRM08ROJ-image-1-16-39-33.webp",
+            "nombre": "SVS4 - TARJETA DE 4 RELES SUPERVISADOS PARA CENTRAL SILVER - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/SVS4-image-0-1747430597047.webp",
             "categoria": "DETECCION DE INCENDIO"
         },
         {
-            "nombre": "LYONRM08ROJ - CENTRAL DIRECCIONABLE DE 8 BUCLES Y MODULO DE COMUNICACION REMOTE, SOPORTA 199 PUNTOS POR BUCLE",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/cofem.webp",
-            "categoria": "DETECCION DE INCENDIO"
-        },
-        {
-            "nombre": "RUBI01BROJ - CENTRAL DIRECCIONABLE  DE 1 BUCLE & 64 PUNTOS*CERTIFICACION UL-CE-EN*220 VOLT*TENSION SALIDA 24 VOLT.*IP30*PUERTO COMUNICACION  USB 2.0/1.1 tipo B y RS485 - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/RUBI01BROJ_732338.webp",
-            "categoria": "DETECCION DE INCENDIO"
-        },
-        {
-            "nombre": "RUBI01BROJ - CENTRAL DIRECCIONABLE  DE 1 BUCLE & 64 PUNTOS*CERTIFICACION UL-CE-EN*220 VOLT*TENSION SALIDA 24 VOLT.*IP30*PUERTO COMUNICACION  USB 2.0/1.1 tipo B y RS485",
+            "nombre": "SVS4 - TARJETA DE 4 RELES SUPERVISADOS PARA CENTRAL SILVER",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/cofem.webp",
             "categoria": "DETECCION DE INCENDIO"
         },
@@ -5022,62 +5092,32 @@
             "categoria": "DETECCION DE INCENDIO"
         },
         {
-            "nombre": "A50SHILD - DETECTOR DIRECCIONABLE, OPTICO TERMICO CON AISLADOR A50 SONIDO & FLASH. - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/A50SHILD-image-0-1768911826138.webp",
+            "nombre": "RUBI01BROJ - CENTRAL DIRECCIONABLE  DE 1 BUCLE & 64 PUNTOS*CERTIFICACION UL-CE-EN*220 VOLT*TENSION SALIDA 24 VOLT.*IP30*PUERTO COMUNICACION  USB 2.0/1.1 tipo B y RS485 - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/RUBI01BROJ_732338.webp",
             "categoria": "DETECCION DE INCENDIO"
         },
         {
-            "nombre": "A50SHILD - DETECTOR DIRECCIONABLE, OPTICO TERMICO CON AISLADOR A50 SONIDO & FLASH.",
+            "nombre": "RUBI01BROJ - CENTRAL DIRECCIONABLE  DE 1 BUCLE & 64 PUNTOS*CERTIFICACION UL-CE-EN*220 VOLT*TENSION SALIDA 24 VOLT.*IP30*PUERTO COMUNICACION  USB 2.0/1.1 tipo B y RS485",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/cofem.webp",
             "categoria": "DETECCION DE INCENDIO"
         },
         {
-            "nombre": "A50SHID - DETECTOR DIRECCIONABLE,OPTICO TERMICO ANALOGICO CON AISLADOR A50 CON SONIDO. - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/A50SHID-image-0-1768832507203.webp",
+            "nombre": "ONIX02BROJ - CENTRAL DIRECCIONABLE DE 2 BUCLES & 226 PTOSxBUCLE*CERTIFICACION UL-CE-EN *PROGRAMACION DE 99 ZONAS*HISTORIAL HASTA 6601 EVENTOS*2 SALIDAS DE SIRENA PROG. - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/ONIX02BROJ_139000.webp",
             "categoria": "DETECCION DE INCENDIO"
         },
         {
-            "nombre": "A50SHID - DETECTOR DIRECCIONABLE,OPTICO TERMICO ANALOGICO CON AISLADOR A50 CON SONIDO.",
+            "nombre": "ONIX02BROJ - CENTRAL DIRECCIONABLE DE 2 BUCLES & 226 PTOSxBUCLE*CERTIFICACION UL-CE-EN *PROGRAMACION DE 99 ZONAS*HISTORIAL HASTA 6601 EVENTOS*2 SALIDAS DE SIRENA PROG.",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/cofem.webp",
             "categoria": "DETECCION DE INCENDIO"
         },
         {
-            "nombre": "DN15M - VALVULA P/CORTE DE FUGA DE GAS*FUNCIONAMIENTO 12 VDC*CONEXION A SALIDA PGM DE PANELES DE CONTROL DE ACCESO O ALARMAS - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/1718743272801.webp",
+            "nombre": "QUARTZ02BROJ - CENTRAL DIRECCIONABLE DE 2 BUCLES & 99 PUNTOS POR BUCLE*CERTIFICACION UL-CE-EN*110 A 230 VOLT*TENSION DE SALIDA 24 VOLT*IP30*COMUNICACION USB 2.0/1.1 tipo B y R - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/QUARTZ02BROJ_849085.webp",
             "categoria": "DETECCION DE INCENDIO"
         },
         {
-            "nombre": "DN15M - VALVULA P/CORTE DE FUGA DE GAS*FUNCIONAMIENTO 12 VDC*CONEXION A SALIDA PGM DE PANELES DE CONTROL DE ACCESO O ALARMAS",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/sentek.webp",
-            "categoria": "DETECCION DE INCENDIO"
-        },
-        {
-            "nombre": "SVS4 - TARJETA DE 4 RELES SUPERVISADOS PARA CENTRAL SILVER - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/SVS4-image-0-1747430597047.webp",
-            "categoria": "DETECCION DE INCENDIO"
-        },
-        {
-            "nombre": "SVS4 - TARJETA DE 4 RELES SUPERVISADOS PARA CENTRAL SILVER",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/cofem.webp",
-            "categoria": "DETECCION DE INCENDIO"
-        },
-        {
-            "nombre": "MSTAY - Módulo de señales*Que detecta si un contacto seco, esta en estado abierto o cerrado * En caso de anomalía el informa acerca de la alarma o avería. - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/MSTAY_703719.webp",
-            "categoria": "DETECCION DE INCENDIO"
-        },
-        {
-            "nombre": "MSTAY - Módulo de señales*Que detecta si un contacto seco, esta en estado abierto o cerrado * En caso de anomalía el informa acerca de la alarma o avería.",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/cofem.webp",
-            "categoria": "DETECCION DE INCENDIO"
-        },
-        {
-            "nombre": "SVL4 - TARJETA DE 4 RELES SUPERVISADOS PARA CENTRAL SILVER - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/SVL4-image-0-1747430678277.webp",
-            "categoria": "DETECCION DE INCENDIO"
-        },
-        {
-            "nombre": "SVL4 - TARJETA DE 4 RELES SUPERVISADOS PARA CENTRAL SILVER",
+            "nombre": "QUARTZ02BROJ - CENTRAL DIRECCIONABLE DE 2 BUCLES & 99 PUNTOS POR BUCLE*CERTIFICACION UL-CE-EN*110 A 230 VOLT*TENSION DE SALIDA 24 VOLT*IP30*COMUNICACION USB 2.0/1.1 tipo B y R",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/cofem.webp",
             "categoria": "DETECCION DE INCENDIO"
         },
@@ -5622,12 +5662,12 @@
             "categoria": "REDES"
         },
         {
-            "nombre": "V1600GS-F - GPON OLT*1 GPON*GE+2*GE(SFP)/10GE(SFP+)/USB*SOPORTA TRIPLE-PLAY\"*C/4 PIEZAS*C++/C+++*19\"/1U*DOBLE CORRIENTE ALTERNA*ABIERTO A CUALQUIER MARCA DE ONU - Iniciar sesión",
+            "nombre": "V1600GS-F - **OLT GPON VSOL V1600GS-F*1 GPON*2 GE RJ45+1 GE SFP/10GE SFP+*1 USB-COM*1:128 SPLITTING*20KM*2.5GBPS DOWNSTREAM/1.25GBPS UPSTREAM*4K KV PROTECCIÓN*1U*FUENTE AC - Iniciar sesión",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/V1600GSF-image-0-1759758453316.webp",
             "categoria": "REDES"
         },
         {
-            "nombre": "V1600GS-F - GPON OLT*1 GPON*GE+2*GE(SFP)/10GE(SFP+)/USB*SOPORTA TRIPLE-PLAY\"*C/4 PIEZAS*C++/C+++*19\"/1U*DOBLE CORRIENTE ALTERNA*ABIERTO A CUALQUIER MARCA DE ONU",
+            "nombre": "V1600GS-F - **OLT GPON VSOL V1600GS-F*1 GPON*2 GE RJ45+1 GE SFP/10GE SFP+*1 USB-COM*1:128 SPLITTING*20KM*2.5GBPS DOWNSTREAM/1.25GBPS UPSTREAM*4K KV PROTECCIÓN*1U*FUENTE AC",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/v-sol.webp",
             "categoria": "REDES"
         },
@@ -6792,22 +6832,12 @@
             "categoria": "TELEFONIA"
         },
         {
-            "nombre": "GRP2604 - TELEFONO IP * 3 LINEAS 6 CUANTA SIP *PUERTO ETH GIGA * AUDIO HD * CONFERENCIA DE 5 VIAS *MULTILENGUAJE *INCLUYE FUENTE DE ALIMENT. - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/GRP2604-image-1-16-44-41.webp",
+            "nombre": "4616660 - MODULO DE ZONA MDZ 521 EXP, permite la conexión de hasta veinte detectores de humo y temperatura convencionales en el sistema de alarma direccionable. - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/4616660-image-0-1744399767815.webp",
             "categoria": "TELEFONIA"
         },
         {
-            "nombre": "GRP2604 - TELEFONO IP * 3 LINEAS 6 CUANTA SIP *PUERTO ETH GIGA * AUDIO HD * CONFERENCIA DE 5 VIAS *MULTILENGUAJE *INCLUYE FUENTE DE ALIMENT.",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/grandstream.webp",
-            "categoria": "TELEFONIA"
-        },
-        {
-            "nombre": "4090407 - TELEFONO TC20 ANALOGICO *TELEFONO ALAMBRICO BASICO UNIVERSAL *BLANCO *TECLADO ILUMINADO *SOPORTE PARA PARED O MESA *CABLE CONECTADO DIRECTAMENTE AL AURICULAR - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/4090407-image-0-1731620548213.webp",
-            "categoria": "TELEFONIA"
-        },
-        {
-            "nombre": "4090407 - TELEFONO TC20 ANALOGICO *TELEFONO ALAMBRICO BASICO UNIVERSAL *BLANCO *TECLADO ILUMINADO *SOPORTE PARA PARED O MESA *CABLE CONECTADO DIRECTAMENTE AL AURICULAR",
+            "nombre": "4616660 - MODULO DE ZONA MDZ 521 EXP, permite la conexión de hasta veinte detectores de humo y temperatura convencionales en el sistema de alarma direccionable.",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/intelbras.webp",
             "categoria": "TELEFONIA"
         },
@@ -6818,26 +6848,6 @@
         },
         {
             "nombre": "4610037 - MODULO DE ZONA MDZ 521 EXP, permite la conexión de hasta veinte detectores de humo y temperatura convencionales en el sistema de alarma direccionable.",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/intelbras.webp",
-            "categoria": "TELEFONIA"
-        },
-        {
-            "nombre": "4500032 - CENTRAL DE PORTERIA COLLECTIVE 12 + PORTERO ELECTRONICO*LLAMADA SIGILOSA ENTRE DEPARTAMENTOS*ACCESO VIA RFID*PARA EXTERIOR*PARA 12 DEPARTAMENTOS* - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/451718119940725.webp",
-            "categoria": "TELEFONIA"
-        },
-        {
-            "nombre": "4500032 - CENTRAL DE PORTERIA COLLECTIVE 12 + PORTERO ELECTRONICO*LLAMADA SIGILOSA ENTRE DEPARTAMENTOS*ACCESO VIA RFID*PARA EXTERIOR*PARA 12 DEPARTAMENTOS*",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/intelbras.webp",
-            "categoria": "TELEFONIA"
-        },
-        {
-            "nombre": "4616660 - MODULO DE ZONA MDZ 521 EXP, permite la conexión de hasta veinte detectores de humo y temperatura convencionales en el sistema de alarma direccionable. - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/4616660-image-0-1744399767815.webp",
-            "categoria": "TELEFONIA"
-        },
-        {
-            "nombre": "4616660 - MODULO DE ZONA MDZ 521 EXP, permite la conexión de hasta veinte detectores de humo y temperatura convencionales en el sistema de alarma direccionable.",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/intelbras.webp",
             "categoria": "TELEFONIA"
         },
@@ -6862,6 +6872,16 @@
             "categoria": "TELEFONIA"
         },
         {
+            "nombre": "GRP2604 - TELEFONO IP * 3 LINEAS 6 CUANTA SIP *PUERTO ETH GIGA * AUDIO HD * CONFERENCIA DE 5 VIAS *MULTILENGUAJE *INCLUYE FUENTE DE ALIMENT. - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/GRP2604-image-1-16-44-41.webp",
+            "categoria": "TELEFONIA"
+        },
+        {
+            "nombre": "GRP2604 - TELEFONO IP * 3 LINEAS 6 CUANTA SIP *PUERTO ETH GIGA * AUDIO HD * CONFERENCIA DE 5 VIAS *MULTILENGUAJE *INCLUYE FUENTE DE ALIMENT.",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/grandstream.webp",
+            "categoria": "TELEFONIA"
+        },
+        {
             "nombre": "4CHPROR3 - Interruptor WiFi Sonoff 4 Canales PRO R3, pro R3 es un switch de 4 vías que permite operar mediante una red inalámbrica una multitud de aparatos eléctricos. - Iniciar sesión",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/4CHPROR3-image-0-1769438010017.webp",
             "categoria": "TELEFONIA"
@@ -6882,6 +6902,26 @@
             "categoria": "TELEFONIA"
         },
         {
+            "nombre": "M5-1C-120 - INTERRUPTOR INTELIGENTE DE 1 GANG*COLOR GRIS*WIFI*Wifi IEEE 802.11 b/g/n 2,4 GHz*Temperatura de trabajo -10°C a 40°C.*Voltaje 100-240 V CA 50/60 Hz - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/M51C120-image-0-1769459183098.webp",
+            "categoria": "TELEFONIA"
+        },
+        {
+            "nombre": "M5-1C-120 - INTERRUPTOR INTELIGENTE DE 1 GANG*COLOR GRIS*WIFI*Wifi IEEE 802.11 b/g/n 2,4 GHz*Temperatura de trabajo -10°C a 40°C.*Voltaje 100-240 V CA 50/60 Hz",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/sonoff.webp",
+            "categoria": "TELEFONIA"
+        },
+        {
+            "nombre": "4500032 - CENTRAL DE PORTERIA COLLECTIVE 12 + PORTERO ELECTRONICO*LLAMADA SIGILOSA ENTRE DEPARTAMENTOS*ACCESO VIA RFID*PARA EXTERIOR*PARA 12 DEPARTAMENTOS* - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/451718119940725.webp",
+            "categoria": "TELEFONIA"
+        },
+        {
+            "nombre": "4500032 - CENTRAL DE PORTERIA COLLECTIVE 12 + PORTERO ELECTRONICO*LLAMADA SIGILOSA ENTRE DEPARTAMENTOS*ACCESO VIA RFID*PARA EXTERIOR*PARA 12 DEPARTAMENTOS*",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/intelbras.webp",
+            "categoria": "TELEFONIA"
+        },
+        {
             "nombre": "ZBM5-2C-120W - INTERRUPTOR 2 GANG ZIGBEE*COLOR BLANCO*COMPATIBLE CON Y SIN NEUTRO*Zigbee 3.0*DIMENSION 120x74x39,4mm*MATERIAL PC+CRS*REQUIERE HUB ZIGBEE - Iniciar sesión",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/ZBM52C120W-image-0-1770235037082.webp",
             "categoria": "TELEFONIA"
@@ -6892,22 +6932,22 @@
             "categoria": "TELEFONIA"
         },
         {
-            "nombre": "4503201 - CONDOMINIAL CP 352  *DE 8 A 352 EXTENSIONES *MODULAR*PERMITE LLAMADAS DISCRETAS*LLAMADAS ENTRE DEPARTAMENTO SIN COSTOS*FUNCION SIGUEME*TIMBRES DIFERENCIADOS* - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/4503201-image-1.jpg",
-            "categoria": "TELEFONIA"
-        },
-        {
-            "nombre": "4503201 - CONDOMINIAL CP 352  *DE 8 A 352 EXTENSIONES *MODULAR*PERMITE LLAMADAS DISCRETAS*LLAMADAS ENTRE DEPARTAMENTO SIN COSTOS*FUNCION SIGUEME*TIMBRES DIFERENCIADOS*",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/intelbras.webp",
-            "categoria": "TELEFONIA"
-        },
-        {
             "nombre": "ZBM5-3C-120W - INTERRUPTOR 3 GANG ZIGBEE*COLOR BLANCO*COMPATIBLE CON Y SIN NEUTRO*Zigbee 3.0*DIMENSION 120x74x39,4mm*MATERIAL PC+CRS*REQUIERE HUB ZIGBEE - Iniciar sesión",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/ZBM53C120W-image-0-1770236147910.webp",
             "categoria": "TELEFONIA"
         },
         {
             "nombre": "ZBM5-3C-120W - INTERRUPTOR 3 GANG ZIGBEE*COLOR BLANCO*COMPATIBLE CON Y SIN NEUTRO*Zigbee 3.0*DIMENSION 120x74x39,4mm*MATERIAL PC+CRS*REQUIERE HUB ZIGBEE",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/sonoff.webp",
+            "categoria": "TELEFONIA"
+        },
+        {
+            "nombre": "M5-2C-120W - INTERRUPTOR INTELIGENTE DE 2 GANG*COLOR BLANCO*WIFI*Wifi IEEE 802.11 b/g/n 2,4 GHz*Temperatura de trabajo -10°C a 40°C.*Voltaje 100-240 V CA 50/60 Hz - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/M52C120W-image-0-1769806557827.webp",
+            "categoria": "TELEFONIA"
+        },
+        {
+            "nombre": "M5-2C-120W - INTERRUPTOR INTELIGENTE DE 2 GANG*COLOR BLANCO*WIFI*Wifi IEEE 802.11 b/g/n 2,4 GHz*Temperatura de trabajo -10°C a 40°C.*Voltaje 100-240 V CA 50/60 Hz",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/sonoff.webp",
             "categoria": "TELEFONIA"
         },
@@ -6922,13 +6962,73 @@
             "categoria": "TELEFONIA"
         },
         {
-            "nombre": "M5-1C-120 - INTERRUPTOR INTELIGENTE DE 1 GANG*COLOR GRIS*WIFI*Wifi IEEE 802.11 b/g/n 2,4 GHz*Temperatura de trabajo -10°C a 40°C.*Voltaje 100-240 V CA 50/60 Hz - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/M51C120-image-0-1769459183098.webp",
+            "nombre": "4540088 - SENSOR MOVIMENTO CABLEADO IVP 5000 MW LD*DETECCION POR MICROONDAS POR INFRAROJO*SENSOR PIR QUAD-LENTE DE FRESNEL*RANGO 15 MTS*110°-PET HASTA 15 KG*12VOLT*TAMPER - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/4540088_773467.webp",
             "categoria": "TELEFONIA"
         },
         {
-            "nombre": "M5-1C-120 - INTERRUPTOR INTELIGENTE DE 1 GANG*COLOR GRIS*WIFI*Wifi IEEE 802.11 b/g/n 2,4 GHz*Temperatura de trabajo -10°C a 40°C.*Voltaje 100-240 V CA 50/60 Hz",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/sonoff.webp",
+            "nombre": "4540088 - SENSOR MOVIMENTO CABLEADO IVP 5000 MW LD*DETECCION POR MICROONDAS POR INFRAROJO*SENSOR PIR QUAD-LENTE DE FRESNEL*RANGO 15 MTS*110°-PET HASTA 15 KG*12VOLT*TAMPER",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/intelbras.webp",
+            "categoria": "TELEFONIA"
+        },
+        {
+            "nombre": "4540055 - AMT1000 SMART, PANEL MONITOREABLE Y/O AUTOMONITOREABLE DE 1 PARTICION, 24 ZONAS INALAMBRICAS Y 8 CABLEADAS. - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/4540055_816318.webp",
+            "categoria": "TELEFONIA"
+        },
+        {
+            "nombre": "4540055 - AMT1000 SMART, PANEL MONITOREABLE Y/O AUTOMONITOREABLE DE 1 PARTICION, 24 ZONAS INALAMBRICAS Y 8 CABLEADAS.",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/intelbras.webp",
+            "categoria": "TELEFONIA"
+        },
+        {
+            "nombre": "4541053 - FOTOCELULA DE 15MT EXTERNO - 30M INTERNO* 12-24 VDC ALIMENTACIÓN* SALIDA NA/NC* TIEMPO DE RESPUESTA 50 MS* IP55* LED DE DISPARO*TERMINALES TX/RX - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/4541053_637254.webp",
+            "categoria": "TELEFONIA"
+        },
+        {
+            "nombre": "4541053 - FOTOCELULA DE 15MT EXTERNO - 30M INTERNO* 12-24 VDC ALIMENTACIÓN* SALIDA NA/NC* TIEMPO DE RESPUESTA 50 MS* IP55* LED DE DISPARO*TERMINALES TX/RX",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/intelbras.webp",
+            "categoria": "TELEFONIA"
+        },
+        {
+            "nombre": "4540046 - SENSOR DE MOVIMIENTO CABLEADO PARA TECHO 360°- VOLTAJE DE FUNCIONAMIENTO 12 VDC*PIR*ALTURA DE INSTALACION 4M*DISTANCIA DE DETECCION DIAMETRO 7M*NC*LED ON-OFF* - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/4540046_561833.webp",
+            "categoria": "TELEFONIA"
+        },
+        {
+            "nombre": "4540046 - SENSOR DE MOVIMIENTO CABLEADO PARA TECHO 360°- VOLTAJE DE FUNCIONAMIENTO 12 VDC*PIR*ALTURA DE INSTALACION 4M*DISTANCIA DE DETECCION DIAMETRO 7M*NC*LED ON-OFF*",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/intelbras.webp",
+            "categoria": "TELEFONIA"
+        },
+        {
+            "nombre": "4540097 - SENSOR DE MOV. EXTERIOR INALAMBRICO IVP7000 SMART*FRECUENCIA 433 MHZ*PET HASTA 30 KG*SENSIBILIDAD AJUSTABLE*LLAVE ANTISABOTAJE*FSK-OOK*ANGULO 110° - ABS ANTI UV - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/4540097_684058.webp",
+            "categoria": "TELEFONIA"
+        },
+        {
+            "nombre": "4540097 - SENSOR DE MOV. EXTERIOR INALAMBRICO IVP7000 SMART*FRECUENCIA 433 MHZ*PET HASTA 30 KG*SENSIBILIDAD AJUSTABLE*LLAVE ANTISABOTAJE*FSK-OOK*ANGULO 110° - ABS ANTI UV",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/intelbras.webp",
+            "categoria": "TELEFONIA"
+        },
+        {
+            "nombre": "4541042 - SENSOR MAGNETICO XAS 401 SMART BLACK*INALAMBRICO*OOK-FSK*FACIL INSTALACION* BATERIA 3 VDC*FREC. 433,92 MHZ* - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/4541042_668592.webp",
+            "categoria": "TELEFONIA"
+        },
+        {
+            "nombre": "4541042 - SENSOR MAGNETICO XAS 401 SMART BLACK*INALAMBRICO*OOK-FSK*FACIL INSTALACION* BATERIA 3 VDC*FREC. 433,92 MHZ*",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/intelbras.webp",
+            "categoria": "TELEFONIA"
+        },
+        {
+            "nombre": "GXW4216V2 - GATEWAY IP *16 PUERTOS FXS *16 CUENTAS SIP *2 ETH 10/100MBPS *PROTOCOLO T.38 *CANCELACION DE ECO G.168 *DETECCION DE VOZ ACTIVA *SOPORTA TELEFONOS ANALOGICOS - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/GXW4216V2-image-1-11-11-29.webp",
+            "categoria": "TELEFONIA"
+        },
+        {
+            "nombre": "GXW4216V2 - GATEWAY IP *16 PUERTOS FXS *16 CUENTAS SIP *2 ETH 10/100MBPS *PROTOCOLO T.38 *CANCELACION DE ECO G.168 *DETECCION DE VOZ ACTIVA *SOPORTA TELEFONOS ANALOGICOS",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/grandstream.webp",
             "categoria": "TELEFONIA"
         },
         {
@@ -7132,32 +7232,12 @@
             "categoria": "RADIOCOMUNICACION"
         },
         {
-            "nombre": "AN0160H14 - ANTENA VHF 146 -174 MHZ *COMPATIBLE CON TC-508-V2 - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/AN0160H14-image-1.webp",
+            "nombre": "BC00005 - SOFTWARE DE PROGRAMACION PARA DIAGNOSTICO Y CONTROL PARA RD986SV-1 - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/BC00005-image-1.webp",
             "categoria": "RADIOCOMUNICACION"
         },
         {
-            "nombre": "AN0160H14 - ANTENA VHF 146 -174 MHZ *COMPATIBLE CON TC-508-V2",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/hytera.webp",
-            "categoria": "RADIOCOMUNICACION"
-        },
-        {
-            "nombre": "AN0410H10 - ANTENA UHF 400-420 MHZ *COMPATIBLE CON TC-320 - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/AN0410H10-image-1.webp",
-            "categoria": "RADIOCOMUNICACION"
-        },
-        {
-            "nombre": "AN0410H10 - ANTENA UHF 400-420 MHZ *COMPATIBLE CON TC-320",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/hytera.webp",
-            "categoria": "RADIOCOMUNICACION"
-        },
-        {
-            "nombre": "TC-610P-HDC-V2 - RADIO PORTABLE VHF *ANALOGICO *FRECUENCIA 136 - 174 MHZ *16 CANALES *POTENCIA 5W *PROTECCIÓN IP66 *BATERIA 2000 MAH - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/TC610PHDCV2-image-1.webp",
-            "categoria": "RADIOCOMUNICACION"
-        },
-        {
-            "nombre": "TC-610P-HDC-V2 - RADIO PORTABLE VHF *ANALOGICO *FRECUENCIA 136 - 174 MHZ *16 CANALES *POTENCIA 5W *PROTECCIÓN IP66 *BATERIA 2000 MAH",
+            "nombre": "BC00005 - SOFTWARE DE PROGRAMACION PARA DIAGNOSTICO Y CONTROL PARA RD986SV-1",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/hytera.webp",
             "categoria": "RADIOCOMUNICACION"
         },
@@ -7172,6 +7252,26 @@
             "categoria": "RADIOCOMUNICACION"
         },
         {
+            "nombre": "AN0410H10 - ANTENA UHF 400-420 MHZ *COMPATIBLE CON TC-320 - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/AN0410H10-image-1.webp",
+            "categoria": "RADIOCOMUNICACION"
+        },
+        {
+            "nombre": "AN0410H10 - ANTENA UHF 400-420 MHZ *COMPATIBLE CON TC-320",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/hytera.webp",
+            "categoria": "RADIOCOMUNICACION"
+        },
+        {
+            "nombre": "AN0160H14 - ANTENA VHF 146 -174 MHZ *COMPATIBLE CON TC-508-V2 - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/AN0160H14-image-1.webp",
+            "categoria": "RADIOCOMUNICACION"
+        },
+        {
+            "nombre": "AN0160H14 - ANTENA VHF 146 -174 MHZ *COMPATIBLE CON TC-508-V2",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/hytera.webp",
+            "categoria": "RADIOCOMUNICACION"
+        },
+        {
             "nombre": "AN0455H02 - ANTENA UHF 440-470 MHZ *COMPATIBLE CON TC-508-U1 - Iniciar sesión",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/AN0455H02-image-1.webp",
             "categoria": "RADIOCOMUNICACION"
@@ -7182,12 +7282,22 @@
             "categoria": "RADIOCOMUNICACION"
         },
         {
-            "nombre": "BC00005 - SOFTWARE DE PROGRAMACION PARA DIAGNOSTICO Y CONTROL PARA RD986SV-1 - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/BC00005-image-1.webp",
+            "nombre": "BF-H5 (5W) - RADIO PORTABLE VHF/UHF*DUAL BAND 136-174/400-520MHZ*HASTA 128 CANALES*POTENCIA  5W*CON PANTALLA*BATERIA 1800 MAH*IP57 RESISTENTE AL AGUA/POLVO* - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/BF-H55W_146218.webp",
             "categoria": "RADIOCOMUNICACION"
         },
         {
-            "nombre": "BC00005 - SOFTWARE DE PROGRAMACION PARA DIAGNOSTICO Y CONTROL PARA RD986SV-1",
+            "nombre": "BF-H5 (5W) - RADIO PORTABLE VHF/UHF*DUAL BAND 136-174/400-520MHZ*HASTA 128 CANALES*POTENCIA  5W*CON PANTALLA*BATERIA 1800 MAH*IP57 RESISTENTE AL AGUA/POLVO*",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/baofeng.webp",
+            "categoria": "RADIOCOMUNICACION"
+        },
+        {
+            "nombre": "TC-610P-HDC-V2 - RADIO PORTABLE VHF *ANALOGICO *FRECUENCIA 136 - 174 MHZ *16 CANALES *POTENCIA 5W *PROTECCIÓN IP66 *BATERIA 2000 MAH - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/TC610PHDCV2-image-1.webp",
+            "categoria": "RADIOCOMUNICACION"
+        },
+        {
+            "nombre": "TC-610P-HDC-V2 - RADIO PORTABLE VHF *ANALOGICO *FRECUENCIA 136 - 174 MHZ *16 CANALES *POTENCIA 5W *PROTECCIÓN IP66 *BATERIA 2000 MAH",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/hytera.webp",
             "categoria": "RADIOCOMUNICACION"
         },
@@ -7209,6 +7319,16 @@
         {
             "nombre": "PD686G-V1 - RADIO PORTABLE VHF *PANTALLA COLOR *DIGITAL-ANALOGICO *FRECUENCIA 136-174 MHZ *1024 CANALES 64 ZONAS *POTENCIA 5W *PROTECCION IP67 *BATERIA 1500MAH",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/hytera.webp",
+            "categoria": "RADIOCOMUNICACION"
+        },
+        {
+            "nombre": "DM-6 - BATERIA DE LITIO* PARA RADIO BF-H5* VOLTAJE DE SALIDA 7,4V* CAPACIDAD DE CARGA 2200 MAH/16,28WH* - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/DM6-image-0-1772567541438.webp",
+            "categoria": "RADIOCOMUNICACION"
+        },
+        {
+            "nombre": "DM-6 - BATERIA DE LITIO* PARA RADIO BF-H5* VOLTAJE DE SALIDA 7,4V* CAPACIDAD DE CARGA 2200 MAH/16,28WH*",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/baofeng.webp",
             "categoria": "RADIOCOMUNICACION"
         },
         {
@@ -7242,12 +7362,22 @@
             "categoria": "RADIOCOMUNICACION"
         },
         {
-            "nombre": "DM-6 - BATERIA DE LITIO* PARA RADIO BF-H5* VOLTAJE DE SALIDA 7,4V* CAPACIDAD DE CARGA 2200 MAH/16,28WH* - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/DM6-image-0-1772567541438.webp",
+            "nombre": "BF-H6 - RADIO PORTABLE VHF/UHF*DUAL BAND 136-174/400-520MHZ*HASTA 128 CANALES*POTENCIA  10W*CON PANTALLA*BATERIA 1800 MAH*IP57 RESISTENTE AL AGUA/POLVO* - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/BF-H6_550776.webp",
             "categoria": "RADIOCOMUNICACION"
         },
         {
-            "nombre": "DM-6 - BATERIA DE LITIO* PARA RADIO BF-H5* VOLTAJE DE SALIDA 7,4V* CAPACIDAD DE CARGA 2200 MAH/16,28WH*",
+            "nombre": "BF-H6 - RADIO PORTABLE VHF/UHF*DUAL BAND 136-174/400-520MHZ*HASTA 128 CANALES*POTENCIA  10W*CON PANTALLA*BATERIA 1800 MAH*IP57 RESISTENTE AL AGUA/POLVO*",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/baofeng.webp",
+            "categoria": "RADIOCOMUNICACION"
+        },
+        {
+            "nombre": "CAR-BF-A58 - CARGADOR DE BASE PARA RADIOS BAOFENG BF-A58/DM1702 - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/CARBFA58-image-0-1772744342637.webp",
+            "categoria": "RADIOCOMUNICACION"
+        },
+        {
+            "nombre": "CAR-BF-A58 - CARGADOR DE BASE PARA RADIOS BAOFENG BF-A58/DM1702",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/baofeng.webp",
             "categoria": "RADIOCOMUNICACION"
         },
@@ -7262,12 +7392,12 @@
             "categoria": "RADIOCOMUNICACION"
         },
         {
-            "nombre": "CAR-BF-A58 - CARGADOR DE BASE PARA RADIOS BAOFENG BF-A58/DM1702 - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/CARBFA58-image-0-1772744342637.webp",
+            "nombre": "BF-H5 - RADIO PORTABLE VHF/UHF*DUAL BAND 136-174/400-520MHZ*HASTA 128 CANALES*POTENCIA  10W*CON PANTALLA*BATERIA 1800 MAH*IP57 RESISTENTE AL AGUA/POLVO* - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/BFH5-image-1-11-59-56.webp",
             "categoria": "RADIOCOMUNICACION"
         },
         {
-            "nombre": "CAR-BF-A58 - CARGADOR DE BASE PARA RADIOS BAOFENG BF-A58/DM1702",
+            "nombre": "BF-H5 - RADIO PORTABLE VHF/UHF*DUAL BAND 136-174/400-520MHZ*HASTA 128 CANALES*POTENCIA  10W*CON PANTALLA*BATERIA 1800 MAH*IP57 RESISTENTE AL AGUA/POLVO*",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/baofeng.webp",
             "categoria": "RADIOCOMUNICACION"
         },
@@ -7288,36 +7418,6 @@
         },
         {
             "nombre": "B-BF-A58 - BATERIA DE LITIO* PARA RADIO BF-A58* VOLTAJE DE SALIDA 7,4V* CAPACIDAD DE CARGA 1800 MAH/13WH*",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/baofeng.webp",
-            "categoria": "RADIOCOMUNICACION"
-        },
-        {
-            "nombre": "BF-H5 - RADIO PORTABLE VHF/UHF*DUAL BAND 136-174/400-520MHZ*HASTA 128 CANALES*POTENCIA  10W*CON PANTALLA*BATERIA 1800 MAH*IP57 RESISTENTE AL AGUA/POLVO* - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/BFH5-image-1-11-59-56.webp",
-            "categoria": "RADIOCOMUNICACION"
-        },
-        {
-            "nombre": "BF-H5 - RADIO PORTABLE VHF/UHF*DUAL BAND 136-174/400-520MHZ*HASTA 128 CANALES*POTENCIA  10W*CON PANTALLA*BATERIA 1800 MAH*IP57 RESISTENTE AL AGUA/POLVO*",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/baofeng.webp",
-            "categoria": "RADIOCOMUNICACION"
-        },
-        {
-            "nombre": "BF-H6 - RADIO PORTABLE VHF/UHF*DUAL BAND 136-174/400-520MHZ*HASTA 128 CANALES*POTENCIA  10W*CON PANTALLA*BATERIA 1800 MAH*IP57 RESISTENTE AL AGUA/POLVO* - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/BF-H6_550776.webp",
-            "categoria": "RADIOCOMUNICACION"
-        },
-        {
-            "nombre": "BF-H6 - RADIO PORTABLE VHF/UHF*DUAL BAND 136-174/400-520MHZ*HASTA 128 CANALES*POTENCIA  10W*CON PANTALLA*BATERIA 1800 MAH*IP57 RESISTENTE AL AGUA/POLVO*",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/baofeng.webp",
-            "categoria": "RADIOCOMUNICACION"
-        },
-        {
-            "nombre": "BF-H5 (5W) - RADIO PORTABLE VHF/UHF*DUAL BAND 136-174/400-520MHZ*HASTA 128 CANALES*POTENCIA  5W*CON PANTALLA*BATERIA 1800 MAH*IP57 RESISTENTE AL AGUA/POLVO* - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/BF-H55W_146218.webp",
-            "categoria": "RADIOCOMUNICACION"
-        },
-        {
-            "nombre": "BF-H5 (5W) - RADIO PORTABLE VHF/UHF*DUAL BAND 136-174/400-520MHZ*HASTA 128 CANALES*POTENCIA  5W*CON PANTALLA*BATERIA 1800 MAH*IP57 RESISTENTE AL AGUA/POLVO*",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/baofeng.webp",
             "categoria": "RADIOCOMUNICACION"
         },
@@ -7473,7 +7573,7 @@
         },
         {
             "nombre": "C712 - CONECTORES RJ45 CATEGORIA 6 * DIAMETRO DE INSERCION PARA CABLE 7,6MM * PAQUETE DE 50 UNIDADES - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/C712-image-1.webp",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/C712_236251.webp",
             "categoria": "CABLEADO ESTRUCTURADO Y FO."
         },
         {
@@ -7503,7 +7603,7 @@
         },
         {
             "nombre": "U001 - TORNILLOS CON TARUGOS # 6, METALICOS, PERMITE SUJETAR PIEZAS Y DESMONTARLAS CUANDO SE REQUIERA, BOLSA DE 100 UNIDADES. - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/U001-image-1-1756843472957.webp",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/U001_128298.webp",
             "categoria": "CABLEADO ESTRUCTURADO Y FO."
         },
         {
@@ -7633,7 +7733,7 @@
         },
         {
             "nombre": "C761 - CONECTOR RJ45 CAT6* BOLSA DE 10 UNIDADES* TERMOPLASTICOS* ALTO IMPACTO* 8 CONTACTOS DE BRONCE* - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/C761-image-1.webp",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/C761_950544.webp",
             "categoria": "CABLEADO ESTRUCTURADO Y FO."
         },
         {
@@ -7723,7 +7823,7 @@
         },
         {
             "nombre": "C872 - CONECTOR RJ45 CAT5* BOLSA 10 UNIDADES* TERMOPLASTICOS* ALTO IMPACTO* 8 CONTACTOS DE BRONCE* - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/C872-image-0-1721921229203.webp",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/C872_990773.webp",
             "categoria": "CABLEADO ESTRUCTURADO Y FO."
         },
         {
@@ -9052,6 +9152,36 @@
             "categoria": "ILUMINACION Y SONIDO"
         },
         {
+            "nombre": "T-710K - PARLANTE TIPO CORNETA *POTENCIA 3W 4.5W 9W 12.5 W 25W 50W 100V *NIVEL DE PRESIÓN SONORA 99DB 1W/1M *FRECUENCIA DE RESPUESTA 90HZ - 20KHZ *PROTECCION IP66 - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/T710K-image-1.webp",
+            "categoria": "ILUMINACION Y SONIDO"
+        },
+        {
+            "nombre": "T-710K - PARLANTE TIPO CORNETA *POTENCIA 3W 4.5W 9W 12.5 W 25W 50W 100V *NIVEL DE PRESIÓN SONORA 99DB 1W/1M *FRECUENCIA DE RESPUESTA 90HZ - 20KHZ *PROTECCION IP66",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/itc.webp",
+            "categoria": "ILUMINACION Y SONIDO"
+        },
+        {
+            "nombre": "T-206A - PARLANTE DE TECHO 6\" 20W*@100V (2.5W, 5W, 10W, 20W)*@70V (1.25W, 2.5W, 5W, 10W)*70-20KHz - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/T-206A_333206.webp",
+            "categoria": "ILUMINACION Y SONIDO"
+        },
+        {
+            "nombre": "T-206A - PARLANTE DE TECHO 6\" 20W*@100V (2.5W, 5W, 10W, 20W)*@70V (1.25W, 2.5W, 5W, 10W)*70-20KHz",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/itc.webp",
+            "categoria": "ILUMINACION Y SONIDO"
+        },
+        {
+            "nombre": "T-774HW - PARLANTE DE 2 VIAS * 2,5W-5W-10W-20W A 100V * 125W-2,5W-5W-10W*20W A 70V * APORTE70V/100V/8O * RESP. DE FREC. 120-18 KHz *  COLOR NEGRO - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/T1717170647336.webp",
+            "categoria": "ILUMINACION Y SONIDO"
+        },
+        {
+            "nombre": "T-774HW - PARLANTE DE 2 VIAS * 2,5W-5W-10W-20W A 100V * 125W-2,5W-5W-10W*20W A 70V * APORTE70V/100V/8O * RESP. DE FREC. 120-18 KHz *  COLOR NEGRO",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/itc.webp",
+            "categoria": "ILUMINACION Y SONIDO"
+        },
+        {
             "nombre": "T-521UX - RECEPTOR MICROFONOS INALAMBRICOS UHF *INCLUYE 2 MICROFONOS INALAMBRICOS 1 HEADSET 1 HANDSET *2 CANALES INDEPENDIENTES - Iniciar sesión",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/T521UX-image-1.webp",
             "categoria": "ILUMINACION Y SONIDO"
@@ -9082,16 +9212,6 @@
             "categoria": "ILUMINACION Y SONIDO"
         },
         {
-            "nombre": "T-774HW - PARLANTE DE 2 VIAS * 2,5W-5W-10W-20W A 100V * 125W-2,5W-5W-10W*20W A 70V * APORTE70V/100V/8O * RESP. DE FREC. 120-18 KHz *  COLOR NEGRO - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/T1717170647336.webp",
-            "categoria": "ILUMINACION Y SONIDO"
-        },
-        {
-            "nombre": "T-774HW - PARLANTE DE 2 VIAS * 2,5W-5W-10W-20W A 100V * 125W-2,5W-5W-10W*20W A 70V * APORTE70V/100V/8O * RESP. DE FREC. 120-18 KHz *  COLOR NEGRO",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/itc.webp",
-            "categoria": "ILUMINACION Y SONIDO"
-        },
-        {
             "nombre": "DSP5311 - PARLANTE DE TECHO DE MONTAJE ( SOBRE PONER) 6,5\"  TRANSFORMADOR INCORPORADO 100V/70V 2,5W-6W-10W  CON MUKTIPLES TERMINALES - Iniciar sesión",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/DSP5311-image-1.webp",
             "categoria": "ILUMINACION Y SONIDO"
@@ -9102,33 +9222,13 @@
             "categoria": "ILUMINACION Y SONIDO"
         },
         {
-            "nombre": "28049 - 300 MAX / 160 MIN (LUMENES) * BATERIA DE LITIO 3.7V 1800 mAh * VIDA UTIL DE BAT. 500 CICLOS * AUTONOMIA DE 1:3/3 HRS * AMBITO DE ALCANCE 75 m² * PROTECCION IP20 - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/28049-image-1-16-17-36.webp",
+            "nombre": "25922 - 200 MAX / 120 MIN (LUMENES) * BATERIA DE LITIO 3.7V 1800 mAh * VIDA UTIL DE BAT. 500 CICLOS * AUTONOMIA DE 3/6 HRS * AMBITO DE ALCANCE 50 m² * PROTECCION IP20 - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/25922-image-1-15-52-15.webp",
             "categoria": "ILUMINACION Y SONIDO"
         },
         {
-            "nombre": "28049 - 300 MAX / 160 MIN (LUMENES) * BATERIA DE LITIO 3.7V 1800 mAh * VIDA UTIL DE BAT. 500 CICLOS * AUTONOMIA DE 1:3/3 HRS * AMBITO DE ALCANCE 75 m² * PROTECCION IP20",
+            "nombre": "25922 - 200 MAX / 120 MIN (LUMENES) * BATERIA DE LITIO 3.7V 1800 mAh * VIDA UTIL DE BAT. 500 CICLOS * AUTONOMIA DE 3/6 HRS * AMBITO DE ALCANCE 50 m² * PROTECCION IP20",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/segurimax.webp",
-            "categoria": "ILUMINACION Y SONIDO"
-        },
-        {
-            "nombre": "T-710K - PARLANTE TIPO CORNETA *POTENCIA 3W 4.5W 9W 12.5 W 25W 50W 100V *NIVEL DE PRESIÓN SONORA 99DB 1W/1M *FRECUENCIA DE RESPUESTA 90HZ - 20KHZ *PROTECCION IP66 - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/T710K-image-1.webp",
-            "categoria": "ILUMINACION Y SONIDO"
-        },
-        {
-            "nombre": "T-710K - PARLANTE TIPO CORNETA *POTENCIA 3W 4.5W 9W 12.5 W 25W 50W 100V *NIVEL DE PRESIÓN SONORA 99DB 1W/1M *FRECUENCIA DE RESPUESTA 90HZ - 20KHZ *PROTECCION IP66",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/itc.webp",
-            "categoria": "ILUMINACION Y SONIDO"
-        },
-        {
-            "nombre": "T-206A - PARLANTE DE TECHO 6\" 20W*@100V (2.5W, 5W, 10W, 20W)*@70V (1.25W, 2.5W, 5W, 10W)*70-20KHz - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/T-206A_333206.webp",
-            "categoria": "ILUMINACION Y SONIDO"
-        },
-        {
-            "nombre": "T-206A - PARLANTE DE TECHO 6\" 20W*@100V (2.5W, 5W, 10W, 20W)*@70V (1.25W, 2.5W, 5W, 10W)*70-20KHz",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/itc.webp",
             "categoria": "ILUMINACION Y SONIDO"
         },
         {
@@ -9162,16 +9262,6 @@
             "categoria": "ILUMINACION Y SONIDO"
         },
         {
-            "nombre": "T-208A - PARLANTE DE TECHO 8” (CIELO FALSO) *POTENCIA 3.5W, 7.5W, 15W, 30W 100V *NIVEL DE PRESIÓN SONORA 94DB 1W/1M *FRECUENCIA DE RESPUESTA 60HZ - 20KHZ - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/T208A-image-1.webp",
-            "categoria": "ILUMINACION Y SONIDO"
-        },
-        {
-            "nombre": "T-208A - PARLANTE DE TECHO 8” (CIELO FALSO) *POTENCIA 3.5W, 7.5W, 15W, 30W 100V *NIVEL DE PRESIÓN SONORA 94DB 1W/1M *FRECUENCIA DE RESPUESTA 60HZ - 20KHZ",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/itc.webp",
-            "categoria": "ILUMINACION Y SONIDO"
-        },
-        {
             "nombre": "T-108L - PARLANTE DE TECHO 8” (CIELO FALSO)  *POTENCIA 1.85W, 3.75W, 7.5W, 15W A 100V *NIVEL DE PRESIÓN SONORA 90DB 1W/1M.*FRECUENCIA DE RESPUESTA 90HZ - 20KHZ - Iniciar sesión",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/T108L-image-1.webp",
             "categoria": "ILUMINACION Y SONIDO"
@@ -9192,12 +9282,22 @@
             "categoria": "ILUMINACION Y SONIDO"
         },
         {
-            "nombre": "25922 - 200 MAX / 120 MIN (LUMENES) * BATERIA DE LITIO 3.7V 1800 mAh * VIDA UTIL DE BAT. 500 CICLOS * AUTONOMIA DE 3/6 HRS * AMBITO DE ALCANCE 50 m² * PROTECCION IP20 - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/25922-image-1-15-52-15.webp",
+            "nombre": "T-208A - PARLANTE DE TECHO 8” (CIELO FALSO) *POTENCIA 3.5W, 7.5W, 15W, 30W 100V *NIVEL DE PRESIÓN SONORA 94DB 1W/1M *FRECUENCIA DE RESPUESTA 60HZ - 20KHZ - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/T208A-image-1.webp",
             "categoria": "ILUMINACION Y SONIDO"
         },
         {
-            "nombre": "25922 - 200 MAX / 120 MIN (LUMENES) * BATERIA DE LITIO 3.7V 1800 mAh * VIDA UTIL DE BAT. 500 CICLOS * AUTONOMIA DE 3/6 HRS * AMBITO DE ALCANCE 50 m² * PROTECCION IP20",
+            "nombre": "T-208A - PARLANTE DE TECHO 8” (CIELO FALSO) *POTENCIA 3.5W, 7.5W, 15W, 30W 100V *NIVEL DE PRESIÓN SONORA 94DB 1W/1M *FRECUENCIA DE RESPUESTA 60HZ - 20KHZ",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/itc.webp",
+            "categoria": "ILUMINACION Y SONIDO"
+        },
+        {
+            "nombre": "28049 - 300 MAX / 160 MIN (LUMENES) * BATERIA DE LITIO 3.7V 1800 mAh * VIDA UTIL DE BAT. 500 CICLOS * AUTONOMIA DE 1:3/3 HRS * AMBITO DE ALCANCE 75 m² * PROTECCION IP20 - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/28049-image-1-16-17-36.webp",
+            "categoria": "ILUMINACION Y SONIDO"
+        },
+        {
+            "nombre": "28049 - 300 MAX / 160 MIN (LUMENES) * BATERIA DE LITIO 3.7V 1800 mAh * VIDA UTIL DE BAT. 500 CICLOS * AUTONOMIA DE 1:3/3 HRS * AMBITO DE ALCANCE 75 m² * PROTECCION IP20",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/segurimax.webp",
             "categoria": "ILUMINACION Y SONIDO"
         },
@@ -9212,22 +9312,22 @@
             "categoria": "ILUMINACION Y SONIDO"
         },
         {
-            "nombre": "T-B240DTB - AMPLIFICADOR MEZCLADOR- RMS240W CLASE D-MP3 (USB / SD) / TUNER,BLUETOOTH,FUNCION DE GRABADORA D ENTRADA EN MIC1 y LINEA 1 INCORPORADA, 1 ENTRADA EMC - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/TB240DTB-image-1.webp",
-            "categoria": "ILUMINACION Y SONIDO"
-        },
-        {
-            "nombre": "T-B240DTB - AMPLIFICADOR MEZCLADOR- RMS240W CLASE D-MP3 (USB / SD) / TUNER,BLUETOOTH,FUNCION DE GRABADORA D ENTRADA EN MIC1 y LINEA 1 INCORPORADA, 1 ENTRADA EMC",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/itc.webp",
-            "categoria": "ILUMINACION Y SONIDO"
-        },
-        {
             "nombre": "T-B120DTB - AMPLIFICADOR MEZCLADOR RMS CLASS-D 120W; USB / SD / TUNER y bluetooth, función incorporada de grabadora de entrada MIC1 y Line 1, entrada 1EMC, entrada 2AU - Iniciar sesión",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/TB120DTB-image-1.webp",
             "categoria": "ILUMINACION Y SONIDO"
         },
         {
             "nombre": "T-B120DTB - AMPLIFICADOR MEZCLADOR RMS CLASS-D 120W; USB / SD / TUNER y bluetooth, función incorporada de grabadora de entrada MIC1 y Line 1, entrada 1EMC, entrada 2AU",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/itc.webp",
+            "categoria": "ILUMINACION Y SONIDO"
+        },
+        {
+            "nombre": "T-B240DTB - AMPLIFICADOR MEZCLADOR- RMS240W CLASE D-MP3 (USB / SD) / TUNER,BLUETOOTH,FUNCION DE GRABADORA D ENTRADA EN MIC1 y LINEA 1 INCORPORADA, 1 ENTRADA EMC - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/TB240DTB-image-1.webp",
+            "categoria": "ILUMINACION Y SONIDO"
+        },
+        {
+            "nombre": "T-B240DTB - AMPLIFICADOR MEZCLADOR- RMS240W CLASE D-MP3 (USB / SD) / TUNER,BLUETOOTH,FUNCION DE GRABADORA D ENTRADA EN MIC1 y LINEA 1 INCORPORADA, 1 ENTRADA EMC",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/itc.webp",
             "categoria": "ILUMINACION Y SONIDO"
         },
@@ -9383,7 +9483,7 @@
         },
         {
             "nombre": "F323 - PACK DE PRECINTOS COLOR NEGRO, 50 PIEZAS DE 15CM / 50 PIEZAS DE 20CM, 100 UNIDADES POR BOLSA, MATERIAL: PLASTICO. - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/1712001306812.webp",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/F323_911933.webp",
             "categoria": "HERRAMIENTAS Y FERRETERIA"
         },
         {
@@ -9903,7 +10003,7 @@
         },
         {
             "nombre": "F324 - PACK DE PRECINTOS COLOR BLANCO, 50 PIEZAS DE 15CM / 50 PIEZAS DE 20CM, 100 UNIDADES POR BOLSA, MATERIAL: PLASTICO - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/1712001349500.webp",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/F324_638741.webp",
             "categoria": "HERRAMIENTAS Y FERRETERIA"
         },
         {
