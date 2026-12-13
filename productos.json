@@ -1,6 +1,406 @@
 {
-    "version": "12102026.08.25",
+    "version": "12132026.07.06",
     "productos": [
+        {
+            "nombre": "WI-POE65-2.5G-60W - INYECTOR POE++ 60W* 2 PIUERTOS 2,5G POE++* 802.3AF/AT/BT COMPATIBLE CAT5/CAT6+* AC IN 100-220V* - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/WI-POE65-25G-60W_837631.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "WI-POE65-2.5G-60W - INYECTOR POE++ 60W* 2 PIUERTOS 2,5G POE++* 802.3AF/AT/BT COMPATIBLE CAT5/CAT6+* AC IN 100-220V*",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/wi-tek.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "Y058 - GOMA 38*38*2MM-BOLSA DE 100 UNIDADES - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/Y058_477549.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "Y058 - GOMA 38*38*2MM-BOLSA DE 100 UNIDADES",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dimax.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "Y057 - TERMINAL DE CONEXIÓN A TIERRA 20 MM. BOLSA DE 10 UNIDADES - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/Y057_453473.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "Y057 - TERMINAL DE CONEXIÓN A TIERRA 20 MM. BOLSA DE 10 UNIDADES",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dimax.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "Y056 - CLIP DE PUESTA A TIERRA DE ACERO INOXIDABLE. BOLSA DE 50 UNIDADES - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/Y056_136701.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "Y056 - CLIP DE PUESTA A TIERRA DE ACERO INOXIDABLE. BOLSA DE 50 UNIDADES",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dimax.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "Y054 - ABRAZADERA FINAL AJUSTABLE PARA PANELES SOLARES DE 30-45 MM. BOLSA DE 10 UNIDADES - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/Y054_718150.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "Y054 - ABRAZADERA FINAL AJUSTABLE PARA PANELES SOLARES DE 30-45 MM. BOLSA DE 10 UNIDADES",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dimax.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "Y053 - ABRAZADERA INTERMEDIA AJUSTABLE PARA PANELES SOLARES DE 30-45 MM. BOLSA DE 10 UNIDADES - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/Y053_304504.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "Y053 - ABRAZADERA INTERMEDIA AJUSTABLE PARA PANELES SOLARES DE 30-45 MM. BOLSA DE 10 UNIDADES",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dimax.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "Y052 - TORNILLO AUTORROSCANTE 80MM. BOLSA DE 50 UNIDADES - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/Y052_710519.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "Y052 - TORNILLO AUTORROSCANTE 80MM. BOLSA DE 50 UNIDADES",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dimax.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "Y051 - TORNILLO DE SUSPENSIÓN M10 X 200 MM PARA VIGA DE MADERA, BOLSA DE 10 UNIDADES - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/Y051_189493.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "Y051 - TORNILLO DE SUSPENSIÓN M10 X 200 MM PARA VIGA DE MADERA, BOLSA DE 10 UNIDADES",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dimax.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "Y050 - TORNILLO DE SUSPENSIÓN M10 X 300 MM BOLSA DE 10 UNIDADES - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/Y050_457249.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "Y050 - TORNILLO DE SUSPENSIÓN M10 X 300 MM BOLSA DE 10 UNIDADES",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dimax.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "Y049 - TORNILLO DE SUSPENSIÓN M10 X 200 MM PARA VIGA DE ACERO. BOLSA DE 10 UNIDADES - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/Y049_195853.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "Y049 - TORNILLO DE SUSPENSIÓN M10 X 200 MM PARA VIGA DE ACERO. BOLSA DE 10 UNIDADES",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dimax.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "Y048 - TORNILLO DE SUSPENSIÓN M10 X 300 MM. BOLSA DE 10 UNIDADES - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/Y048_359776.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "Y048 - TORNILLO DE SUSPENSIÓN M10 X 300 MM. BOLSA DE 10 UNIDADES",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dimax.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "Y047 - TORNILLO AUTORROSCANTE M10 X 200 MM PARA VIGA DE ACERO. BOLSA DE 10 UNIDADES - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/Y047_889674.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "Y047 - TORNILLO AUTORROSCANTE M10 X 200 MM PARA VIGA DE ACERO. BOLSA DE 10 UNIDADES",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dimax.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "Y046 - TORNILLO AUTORROSCANTE M10 X 300 MM PARA VIGA DE ACERO. BOLSA DE 10 UNIDADES - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/Y046_906458.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "Y046 - TORNILLO AUTORROSCANTE M10 X 300 MM PARA VIGA DE ACERO. BOLSA DE 10 UNIDADES",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dimax.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "Y045 - SOPORTE PIE TIPO L, INCLUYE:1 UNIDAD DE PERNO M8X25 MM + ARANDELA + TUERCA DE ALUMINIO. BOLSA DE 10 UNIDADES. - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/Y045_369979.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "Y045 - SOPORTE PIE TIPO L, INCLUYE:1 UNIDAD DE PERNO M8X25 MM + ARANDELA + TUERCA DE ALUMINIO. BOLSA DE 10 UNIDADES.",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dimax.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "Y044 - KIT DE SOPORTE TIPO L INCLUYE 1 PIEZA DE CAUCHO, 1 TORNILLO AUTORROSCANTE M6.3*80 MM, 1 PERNO M8X25 MM CON ARANDELA Y TUERCA DE ALUMINIO. BOLSA DE 10 UNIDADES - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/Y044_708411.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "Y044 - KIT DE SOPORTE TIPO L INCLUYE 1 PIEZA DE CAUCHO, 1 TORNILLO AUTORROSCANTE M6.3*80 MM, 1 PERNO M8X25 MM CON ARANDELA Y TUERCA DE ALUMINIO. BOLSA DE 10 UNIDADES",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dimax.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "Y043 - ABRAZADERA INTERMEDIA - BOLSA DE 10 UNIDADES, L=40 MM, PARA PANELES DE 30 MM DE ESPESOR. - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/Y043_459396.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "Y043 - ABRAZADERA INTERMEDIA - BOLSA DE 10 UNIDADES, L=40 MM, PARA PANELES DE 30 MM DE ESPESOR.",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dimax.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "Y042 - ABRAZADERA FINAL - BOLSA DE 10 UNIDADES, L=40 MM, PARA PANELES DE ESPESOR=30 MM. - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/Y042_375430.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "Y042 - ABRAZADERA FINAL - BOLSA DE 10 UNIDADES, L=40 MM, PARA PANELES DE ESPESOR=30 MM.",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dimax.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "Y041 - EMPALME DE RIEL L=150 MM, BOLSA DE 5 UNIDADES - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/Y041_817115.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "Y041 - EMPALME DE RIEL L=150 MM, BOLSA DE 5 UNIDADES",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dimax.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "Y040 - RIEL PARA PANEL SOLAR 27 X 55 X 1,5 X 2400 MM (ANCHO X ALTO X LARGO) TIENE DOS AGUJEROS - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/Y040_199228.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "Y040 - RIEL PARA PANEL SOLAR 27 X 55 X 1,5 X 2400 MM (ANCHO X ALTO X LARGO) TIENE DOS AGUJEROS",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dimax.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "Y039 - RIEL PARA PANEL SOLAR 25 MM DE ANCHO X 50 MM DE ALTO X 1,2 X 2400 MM DE LARGO\nTIENE DOS AGUJEROS - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/Y039_458982.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "Y039 - RIEL PARA PANEL SOLAR 25 MM DE ANCHO X 50 MM DE ALTO X 1,2 X 2400 MM DE LARGO\nTIENE DOS AGUJEROS",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dimax.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "AMW50USLP - MOUSE COMPACTO INALAMBRICO BLUE TRACE*COMPATIBLE WIN/MAC/*TECNOLOGIA 2,4GHz ALCANCE AMBIDIESTRO*DISEÑO ELEGANTE Y COMODO*CHINA - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/AMW50USLP_790657.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "AMW50USLP - MOUSE COMPACTO INALAMBRICO BLUE TRACE*COMPATIBLE WIN/MAC/*TECNOLOGIA 2,4GHz ALCANCE AMBIDIESTRO*DISEÑO ELEGANTE Y COMODO*CHINA",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/targus.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "AMU80USLP - MOUSE USB OPTICO COMPACTO*3 BOTONES*CABLE DE 1.5m*DISEO ERGONOMICO AMBIDIESTRO*SENSOR OPTICO DE 1000DPI*CHINA - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/AMU80USLP_496309.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "AMU80USLP - MOUSE USB OPTICO COMPACTO*3 BOTONES*CABLE DE 1.5m*DISEO ERGONOMICO AMBIDIESTRO*SENSOR OPTICO DE 1000DPI*CHINA",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/targus.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "CVR600LP - 16” Groove Backpack, Black - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/CVR600LP_119845.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "CVR600LP - 16” Groove Backpack, Black",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/targus.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "c996 - LOCALIZADOR GPS 4G VEHICULAR OBD* CARCASA ABS IGNIFUGO* LTE 4G* SEGUIMIENTO EN TIEMPO REAL*ALERTAS, VELOCIDAD, BATERIA BAJA Y OTROS*GEOCERCA - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/C996_622707.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "c996 - LOCALIZADOR GPS 4G VEHICULAR OBD* CARCASA ABS IGNIFUGO* LTE 4G* SEGUIMIENTO EN TIEMPO REAL*ALERTAS, VELOCIDAD, BATERIA BAJA Y OTROS*GEOCERCA",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dimax.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "N135 - BATERIA DE LITIO 12,8 V-100 AH, LiFePo4 - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/N135_784294.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "N135 - BATERIA DE LITIO 12,8 V-100 AH, LiFePo4",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dimax.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "MS44GT-BK - MOUSE INALAMBRICO NEGRO - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/MS44GT-BK_902586.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "MS44GT-BK - MOUSE INALAMBRICO NEGRO",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/havit.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "KB924L-WHBK - TECLADO GAMER - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/KB924L-WHBK_824175.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "KB924L-WHBK - TECLADO GAMER",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/havit.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "TW982 PRO-BK - AURICULARES INALAMBRICOS NEGRO - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/TW982PRO-BK_244260.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "TW982 PRO-BK - AURICULARES INALAMBRICOS NEGRO",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/havit.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "KB837GCM-WHGY - COMBO MOUSE + TECLADO INALAMBRICO - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/KB837GCM-WHGY_646534.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "KB837GCM-WHGY - COMBO MOUSE + TECLADO INALAMBRICO",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/havit.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "ST7164 - SOPORTE DE CELULARES HAVIT - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/ST7164_950291.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "ST7164 - SOPORTE DE CELULARES HAVIT",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/havit.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "CB6240-BK - CABLE DE CARGA USB-C A USB-C TRANSPARENTE*PD 60W*CABLE DE 100cm - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/CB6240-BK_923922.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "CB6240-BK - CABLE DE CARGA USB-C A USB-C TRANSPARENTE*PD 60W*CABLE DE 100cm",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/havit.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "SK842BT - PARLANTE HAVIT RGB CON MICROFONO - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/SK842BT_359393.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "SK842BT - PARLANTE HAVIT RGB CON MICROFONO",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/havit.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "H683BT-BK - AUDIFONOS HAVIT NC03H*CANCELACION DE RUIDO ACTIVA - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/H683BT-BK_596963.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "H683BT-BK - AUDIFONOS HAVIT NC03H*CANCELACION DE RUIDO ACTIVA",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/havit.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "OWS928-PRP - EARBUDS ESTILO CLIP PURPURA - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/OWS928-PRP_164162.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "OWS928-PRP - EARBUDS ESTILO CLIP PURPURA",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/havit.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "OWS929-BK - EARBUDS ESTILO CLIP COLOR NEGRO - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/OWS929-BK_356248.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "OWS929-BK - EARBUDS ESTILO CLIP COLOR NEGRO",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/havit.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "OWS929-PRP - EARBUDS ESTILO CLIP COLOR PURPURA - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/OWS929-PRP_620672.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "OWS929-PRP - EARBUDS ESTILO CLIP COLOR PURPURA",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/havit.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "LS004 - BRAZO ARTICULADO PARA MICROFONOS - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/LS004_499888.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "LS004 - BRAZO ARTICULADO PARA MICROFONOS",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/havit.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "Fuxi-H3 Plus-BK - AUDIFONOS GAMER MULTIPLATAFORMAS NEGRO - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/Fuxi-H3Plus-BK_560177.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "Fuxi-H3 Plus-BK - AUDIFONOS GAMER MULTIPLATAFORMAS NEGRO",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/havit.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "Fuxi-H3 Plus-WH - AUDIFONOS GAMER MULTIPLATAFORMAS BLANCO - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/Fuxi-H3Plus-WH_628950.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "Fuxi-H3 Plus-WH - AUDIFONOS GAMER MULTIPLATAFORMAS BLANCO",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/havit.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "Fuxi-H8SE-BK - AUDIFONO GAMER MULTIPLATAFORMA NEGRO*DISEÑO DE OIDO ABIERTO - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/Fuxi-H8SE-BK_299230.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "Fuxi-H8SE-BK - AUDIFONO GAMER MULTIPLATAFORMA NEGRO*DISEÑO DE OIDO ABIERTO",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/havit.webp",
+            "categoria": "NOVEDADES"
+        },
         {
             "nombre": "H2033 Pro-GRBK - AUDIFONOS GAMER MULTIPLATAFORMAS*COLOR VERDE + NEGRO - Iniciar sesión",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/H2033PRO-GRBK_279698.webp",
@@ -519,406 +919,6 @@
         {
             "nombre": "75120A - UGREEN FINDER SLIM 2",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/ugreen.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "30445 - UGREEN Bluetooth Audio Receiver  With 3.5mm And 2RCA Adapter - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/30445_793976.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "30445 - UGREEN Bluetooth Audio Receiver  With 3.5mm And 2RCA Adapter",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/ugreen.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "N136 - MINI UPS POE/DC - CARGA RAPIDA TIPO C *BAT. INTEGRADA 10400mAh *SALIDA USDB 5V *SALIDA CC 5V, 9V, 12V - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/N136_820373.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "N136 - MINI UPS POE/DC - CARGA RAPIDA TIPO C *BAT. INTEGRADA 10400mAh *SALIDA USDB 5V *SALIDA CC 5V, 9V, 12V",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dimax.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "DHI-ASI3223A - CONTROL DE ASISTENCIA C/ REC. FACIAL *PANTALLA TOUCH 4.3\" *ILUMINACION IR/DWDR *METODO DE VERIFICACIÓN FACIAL O CONTRASEÑA *SOPORTA 2K USUARIOS, ROSTROS Y PASS - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/DHI-ASI3223A_666313.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "DHI-ASI3223A - CONTROL DE ASISTENCIA C/ REC. FACIAL *PANTALLA TOUCH 4.3\" *ILUMINACION IR/DWDR *METODO DE VERIFICACIÓN FACIAL O CONTRASEÑA *SOPORTA 2K USUARIOS, ROSTROS Y PASS",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dahua.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "Y036 - JABALINA PARA ATERRAMIENTO 1.2 M Y 1/2'' + CONECTOR, BOLSA DE 10 JABALINAS Y 10 CONECTORES - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/Y036_261162.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "Y036 - JABALINA PARA ATERRAMIENTO 1.2 M Y 1/2'' + CONECTOR, BOLSA DE 10 JABALINAS Y 10 CONECTORES",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dimax.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "Y035 - JABALINA PARA ATERRAMIENTO 2.4 M Y 3/4'' + CONECTOR, BOLSA DE 5 JABALINAS Y 5 CONECTORES - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/Y035_937872.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "Y035 - JABALINA PARA ATERRAMIENTO 2.4 M Y 3/4'' + CONECTOR, BOLSA DE 5 JABALINAS Y 5 CONECTORES",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dimax.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "IPC-HDW1430T1-A-0280B-S7 - CAMARA IP DOMO 4MP CON AUDIO *METAL/PLASTICA *SENSOR 1/3\" CMOS *LENTE 2.8MM *DIST. ILUM. 30M *WDR, 3D NR, HLC, BLC *MIC INTEGRADO *12 VDC/PoE *IP67 - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/IPC-HDW1430T1-A-0280B-S7_728923.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "IPC-HDW1430T1-A-0280B-S7 - CAMARA IP DOMO 4MP CON AUDIO *METAL/PLASTICA *SENSOR 1/3\" CMOS *LENTE 2.8MM *DIST. ILUM. 30M *WDR, 3D NR, HLC, BLC *MIC INTEGRADO *12 VDC/PoE *IP67",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dahua.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "IPC-HFW1230TC1P-0280B-S7 - CAMARA IP BALA 2MP METAL/PLASTICA *SENSOR 1/2.8\" CMOS *DWDR, 3D NR, HLC, BLC *12 VDC/PoE *IP67 *1 RJ-45 (10/100 Base-T) - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/IPC-HFW1230TC1P-0280B-S7_675714.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "IPC-HFW1230TC1P-0280B-S7 - CAMARA IP BALA 2MP METAL/PLASTICA *SENSOR 1/2.8\" CMOS *DWDR, 3D NR, HLC, BLC *12 VDC/PoE *IP67 *1 RJ-45 (10/100 Base-T)",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dahua.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "SDT4E425-4F-MB-AGQ-PV1-LA - CAMARA IP PT 4+4MP AOV TIOC 4G WIZCOLOR *TECNOLOGIA XINGHAN *ZOOM OPTICO 25X *IR Y LUZ CALIDA MAX 100M *ANPR *AUDIO BIDIRECCIONAL *1 RJ45 *IP67 - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/SDT4E425-4F-MB-AGQ-PV1-LA_582038.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "SDT4E425-4F-MB-AGQ-PV1-LA - CAMARA IP PT 4+4MP AOV TIOC 4G WIZCOLOR *TECNOLOGIA XINGHAN *ZOOM OPTICO 25X *IR Y LUZ CALIDA MAX 100M *ANPR *AUDIO BIDIRECCIONAL *1 RJ45 *IP67",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dahua.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "DHI-ICS-A070E-B2D - ESTACION DE RECARGA  AUTO ELECTRICO 7 KW, 220 VAC, CON DISPLAY, TIPO 2, 4G - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/DHI-ICS-A070E-B2D_709251.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "DHI-ICS-A070E-B2D - ESTACION DE RECARGA  AUTO ELECTRICO 7 KW, 220 VAC, CON DISPLAY, TIPO 2, 4G",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dahua.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "DHI-ICS-A070E-B1D - ESTACION DE RECARGA  AUTO ELECTRICO 7 KW, 220 VAC, CON DISPLAY, TIPO 2 - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/DHI-ICS-A070E-B1D_161768.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "DHI-ICS-A070E-B1D - ESTACION DE RECARGA  AUTO ELECTRICO 7 KW, 220 VAC, CON DISPLAY, TIPO 2",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dahua.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "DHI-LM34-E330C - MONITOR DE 34\" CURVO *RESOLUICON 3440X1440 *TASA DE REFRESO 180Hz *2 HDMI 2.0, 2 DP1.4, 1 AUDIO SALIDA *350 NITS ILUMINACION - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/DHI-LM34-E330C_739376.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "DHI-LM34-E330C - MONITOR DE 34\" CURVO *RESOLUICON 3440X1440 *TASA DE REFRESO 180Hz *2 HDMI 2.0, 2 DP1.4, 1 AUDIO SALIDA *350 NITS ILUMINACION",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dahua.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "DH-XVR5104HS-4KL-I3/T(L) - GRABADOR PENTAHIBRIDO DE 4CH 4K **CON AUDIO BIDIRECCIONAL *SOPORTA 8CH IP HASTA 8MP *REC. FACIAL *PROTEC. PERIMETRAL *ACUPICK *SMD PLUS *1 HDD HASTA 16TB - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/DH-XVR5104HS-4KL-I3TL_812513.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "DH-XVR5104HS-4KL-I3/T(L) - GRABADOR PENTAHIBRIDO DE 4CH 4K **CON AUDIO BIDIRECCIONAL *SOPORTA 8CH IP HASTA 8MP *REC. FACIAL *PROTEC. PERIMETRAL *ACUPICK *SMD PLUS *1 HDD HASTA 16TB",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dahua.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "35524B - UGREEN NEXODE POWER BANK 20,000mAh 130W*PANTALLA TFT SMART A COLOR*MULTI PUERTOS 3EN1*CERTIFICADA PARA VIAJAR EN AVION EN CABINA*13 CAPAS DE PROTECCION - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/35524B_794950.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "35524B - UGREEN NEXODE POWER BANK 20,000mAh 130W*PANTALLA TFT SMART A COLOR*MULTI PUERTOS 3EN1*CERTIFICADA PARA VIAJAR EN AVION EN CABINA*13 CAPAS DE PROTECCION",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/ugreen.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "95424B - POWER BANK UGREEN 20000mAh 20W*PUERTOS 1 USB-C / 2 USB-A*CERTIFICADO CCC* - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/95424B_799334.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "95424B - POWER BANK UGREEN 20000mAh 20W*PUERTOS 1 USB-C / 2 USB-A*CERTIFICADO CCC*",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/ugreen.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "65636B - UGREEN NEXODE PRO 160W CON PANTALLA*TECNOLOGIA GaN PD 160W DE ALTA POTENCIA*ESTACION MULTIPUERTOS 5EN1 PANTALLA TACTIL*ENCHUFE PLEGABLE*PROTECCION MULTIPLE - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/65636B_239797.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "65636B - UGREEN NEXODE PRO 160W CON PANTALLA*TECNOLOGIA GaN PD 160W DE ALTA POTENCIA*ESTACION MULTIPUERTOS 5EN1 PANTALLA TACTIL*ENCHUFE PLEGABLE*PROTECCION MULTIPLE",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/ugreen.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "H393 - CERRADURA SMART NEGRO RECONOCIMIENTO FACIAL - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/H393_943742.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "H393 - CERRADURA SMART NEGRO RECONOCIMIENTO FACIAL",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dimax.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "H391 - CERRADURA INTELIGENTE TARJETA/HUELLA/CODIGO/APP/LLAVE - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/H391_689117.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "H391 - CERRADURA INTELIGENTE TARJETA/HUELLA/CODIGO/APP/LLAVE",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dimax.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "H390 - CERRADURA SMART TARJETA/HUELLA/CODIGO/APP - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/H390_256954.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "H390 - CERRADURA SMART TARJETA/HUELLA/CODIGO/APP",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dimax.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "H389 - CERRADURA BLUETOOTH TARJETA/HUELLA/CODIGO/APP - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/H389_778353.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "H389 - CERRADURA BLUETOOTH TARJETA/HUELLA/CODIGO/APP",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dimax.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "H388 - CERRADURA WIFI INTELIGENTE - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/H388_788596.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "H388 - CERRADURA WIFI INTELIGENTE",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dimax.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "H387 - CERRADURA INTELIGENTE CON CIERRE TRASERO - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/H387_287925.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "H387 - CERRADURA INTELIGENTE CON CIERRE TRASERO",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dimax.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "H386 - CERRADURA SMART CON CIERRE TRASERO - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/H386_499851.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "H386 - CERRADURA SMART CON CIERRE TRASERO",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dimax.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "H384 - CERRADURA SMART WIFI/BLUETOOTH - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/H384_647722.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "H384 - CERRADURA SMART WIFI/BLUETOOTH",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dimax.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "79495 - POTENCIA 1050W - VELOCIDAD SIN CARGA 0-3000R/MIN - FRECUENCIA DE IMPACTO 0-48000BPM CON INTERRUPTOR DE FUNCION DE IMPACTO APROBADO POR CE/GS - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/79495_936652.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "79495 - POTENCIA 1050W - VELOCIDAD SIN CARGA 0-3000R/MIN - FRECUENCIA DE IMPACTO 0-48000BPM CON INTERRUPTOR DE FUNCION DE IMPACTO APROBADO POR CE/GS",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/tolsen.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "85449 - SERVIDOR NAS UGREEN 4 BAHIAS DH4300 PLUS BUNDLE* - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/85449-image-0-1783348976276.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "85449 - SERVIDOR NAS UGREEN 4 BAHIAS DH4300 PLUS BUNDLE*",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/ugreen.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "25242 - DXP2800*Intel N100 Quad-core CPU, 8GB DDR5 RAM, 2.5GbE, 4K HDMI - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/25242-image-0-1780757610879.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "25242 - DXP2800*Intel N100 Quad-core CPU, 8GB DDR5 RAM, 2.5GbE, 4K HDMI",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/ugreen.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "EVO-X1 32GB-1TB - GMKTEC EVO-X1 AMD RYZEN AI 9 HX 370*32GB LPDDR5X 7500MHz/1TB SSD*WIN 11 PRO*BLACK - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/EVO-X132GB-1TB_316465.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "EVO-X1 32GB-1TB - GMKTEC EVO-X1 AMD RYZEN AI 9 HX 370*32GB LPDDR5X 7500MHz/1TB SSD*WIN 11 PRO*BLACK",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/gmktec.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "M5S-16GB-256GB - GMKTEC M5S MINI PC AMD RYZEN 3 5400U*16GB RAM/256GB SSD*WIN 11 PRO*BLACK - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/M5S-16GB-256GB_277490.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "M5S-16GB-256GB - GMKTEC M5S MINI PC AMD RYZEN 3 5400U*16GB RAM/256GB SSD*WIN 11 PRO*BLACK",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/gmktec.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "K11-32GB-1TB - MINI PC GAMER AMD RYZEN 9 8945HS*32GB RAM DDR4/1TB SSD*WIN 11 PRO*SILVER - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/K11-32GB-1TB_855952.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "K11-32GB-1TB - MINI PC GAMER AMD RYZEN 9 8945HS*32GB RAM DDR4/1TB SSD*WIN 11 PRO*SILVER",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/gmktec.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "G5S-8GB-128GB - GMKTEC G5S INTEL N5095*8GB RAM DDR4/128GB SSD*WIN 11 PRO*NEGRO - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/G5S-8GB-128GB_591500.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "G5S-8GB-128GB - GMKTEC G5S INTEL N5095*8GB RAM DDR4/128GB SSD*WIN 11 PRO*NEGRO",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/gmktec.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "4610099 - CENTRAL ALARMA DE INCENDIO CONVENCIONAL, es de un modelo convencional de 24 lazos, 20 dispositivos por lazo. - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/4610099_172182.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "4610099 - CENTRAL ALARMA DE INCENDIO CONVENCIONAL, es de un modelo convencional de 24 lazos, 20 dispositivos por lazo.",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/intelbras.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "PH0041 - CABLE DROP FRP 1 HILO CON MENSAJERO ACERO 1,0 MM* G657A2* LSZH* REFUERZO TRIPLE ACERADO* SPAM 100M* CARRETE 1KM* - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/PH0041_947030.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "PH0041 - CABLE DROP FRP 1 HILO CON MENSAJERO ACERO 1,0 MM* G657A2* LSZH* REFUERZO TRIPLE ACERADO* SPAM 100M* CARRETE 1KM*",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/fiberhome.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "PH0040 - CABLE DROP FRP 1 HILO CON MENSAJERO ACERO 1,0 MM* G657A2* LSZH* REFUERZO FRP* SPAM 100M* CARRETE 1KM* - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/PH0040_107124.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "PH0040 - CABLE DROP FRP 1 HILO CON MENSAJERO ACERO 1,0 MM* G657A2* LSZH* REFUERZO FRP* SPAM 100M* CARRETE 1KM*",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/fiberhome.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "DHI-ICS-A070E-H1D - ESTACION DE RECARGA AUTO ELECT. 7 KW SIN DISPLAY, 7 KW, TIPO 2 - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/DHI-ICS-A070E-H1D_353275.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "DHI-ICS-A070E-H1D - ESTACION DE RECARGA AUTO ELECT. 7 KW SIN DISPLAY, 7 KW, TIPO 2",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dahua.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "PFM350-900-A - UPS INTERACTIVO DE 1500VA/900W *VOLTAJE 220V *VOLTAJE IN 150–275 VAC/4.3 A *2 BATERIAS 12V9A *MATERIAL METALICO/PLASTICO - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/PFM350-900-A_532963.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "PFM350-900-A - UPS INTERACTIVO DE 1500VA/900W *VOLTAJE 220V *VOLTAJE IN 150–275 VAC/4.3 A *2 BATERIAS 12V9A *MATERIAL METALICO/PLASTICO",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dahua.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "DH-XVR5116H-4KL-I3/T - GRABADOR PENTAHIBRIDO 16CH 4K *AUDIO BIDIRECCIONAL *REC. FACIAL. DETEC. PERIMETRAL *ACUPICK *SMD PLUS *1 HDD HASTA 16TB *1 RS485 *1 HDMI, 1VGA - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/DH-XVR5116H-4KL-I3T_485013.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "DH-XVR5116H-4KL-I3/T - GRABADOR PENTAHIBRIDO 16CH 4K *AUDIO BIDIRECCIONAL *REC. FACIAL. DETEC. PERIMETRAL *ACUPICK *SMD PLUS *1 HDD HASTA 16TB *1 RS485 *1 HDMI, 1VGA",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dahua.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "AW160NXT02 - Placa de pared con iconos de identi cación, 1 gang, para conectores tipo keystone • Tamaño: 2 puertos • Certificación UL - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/AW160NXT02_668321.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "AW160NXT02 - Placa de pared con iconos de identi cación, 1 gang, para conectores tipo keystone • Tamaño: 2 puertos • Certificación UL",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/nexxt.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "PCGKJC6TYRJBL - Keystone Jack RJ45 Cat6 • Blindaje: S/FTP • Configuración: 110 Type • Puertos: 1 • Color: azul - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/PCGKJC6TYRJBL_611456.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "PCGKJC6TYRJBL - Keystone Jack RJ45 Cat6 • Blindaje: S/FTP • Configuración: 110 Type • Puertos: 1 • Color: azul",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/nexxt.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "AB361NXT13 - Patch Cord UTP multifilar Categoria 6 • Pares: 4P • Calibre: 24AWG • Blindaje: U/UTP • Longitud: 2m • Color azul • Certificación UL - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/AB361NXT13_662013.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "AB361NXT13 - Patch Cord UTP multifilar Categoria 6 • Pares: 4P • Calibre: 24AWG • Blindaje: U/UTP • Longitud: 2m • Color azul • Certificación UL",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/nexxt.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "AB361NXT02 - Patch Cord UTP multifilar Categoria 6 • Pares: 4P • Calibre: 24AWG • Blindaje: U/UTP • Longitud: 1m • Color azul • Certificación UL - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/AB361NXT02_586781.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "AB361NXT02 - Patch Cord UTP multifilar Categoria 6 • Pares: 4P • Calibre: 24AWG • Blindaje: U/UTP • Longitud: 1m • Color azul • Certificación UL",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/nexxt.webp",
             "categoria": "NOVEDADES"
         },
         {
@@ -2627,26 +2627,6 @@
             "categoria": "VIDEOVIGILANCIA"
         },
         {
-            "nombre": "F06253 - BRAZO DE ACCIONAMIENTO 5/8\" x 1500MM *PASO 60 *BV DUO TSI *COMPATIBLE CON F01586-G *+ ACCESORIOS DE INSTALACIÓN - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/F06253-im1719239159373.webp",
-            "categoria": "CONTROL DE ACCESO"
-        },
-        {
-            "nombre": "F06253 - BRAZO DE ACCIONAMIENTO 5/8\" x 1500MM *PASO 60 *BV DUO TSI *COMPATIBLE CON F01586-G *+ ACCESORIOS DE INSTALACIÓN",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/garen.webp",
-            "categoria": "CONTROL DE ACCESO"
-        },
-        {
-            "nombre": "A01899 - CENTRAL TSI PRO MAX PARA AUTOMATIZADORES *LLAVE SELECTORA 127/220VAC *LED DE PROGRAMACIÓN *SALIDA PARA MODULO 8 FUNCIONES *CONECTOR PARA SETUP/CONFIG *511 POSIC - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/A01899-image-0-1743625505197.webp",
-            "categoria": "CONTROL DE ACCESO"
-        },
-        {
-            "nombre": "A01899 - CENTRAL TSI PRO MAX PARA AUTOMATIZADORES *LLAVE SELECTORA 127/220VAC *LED DE PROGRAMACIÓN *SALIDA PARA MODULO 8 FUNCIONES *CONECTOR PARA SETUP/CONFIG *511 POSIC",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/garen.webp",
-            "categoria": "CONTROL DE ACCESO"
-        },
-        {
             "nombre": "CMP200-R - BARRERA VEHICULAR DE DOBLE DIRECCIÓN DER O IZQ *BRAZO TELESCÓPICO DE 4.5 METROS TIEMPO DE APERTURA 3 SEG. *GABINETE CON LUZ LED INDICADOR DE ESTADO - Iniciar sesión",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/CMP200R-image-1-17-22-10.webp",
             "categoria": "CONTROL DE ACCESO"
@@ -3017,12 +2997,12 @@
             "categoria": "CONTROL DE ACCESO"
         },
         {
-            "nombre": "F01587-G - MOTOR LEVADIZO BV DUO TSI 1/4 HP *CENTRAL TSI *MOTOR TSI TRIFASICO - Iniciar sesión",
+            "nombre": "F01587-G - MOTOR LEVADIZO BV DUO TSI 1/4 HP *CENTRAL TSI *MOTOR TSI TRIFASICO *2 CONTROLES - Iniciar sesión",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/F01587G-image-0-1725047894108.webp",
             "categoria": "CONTROL DE ACCESO"
         },
         {
-            "nombre": "F01587-G - MOTOR LEVADIZO BV DUO TSI 1/4 HP *CENTRAL TSI *MOTOR TSI TRIFASICO",
+            "nombre": "F01587-G - MOTOR LEVADIZO BV DUO TSI 1/4 HP *CENTRAL TSI *MOTOR TSI TRIFASICO *2 CONTROLES",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/garen.webp",
             "categoria": "CONTROL DE ACCESO"
         },
@@ -3484,6 +3464,26 @@
         {
             "nombre": "DHI-ASI1212F-D - CONTROL DE ACCESO *3.000 HUELLAS *30.000 TARJETAS *30.000 PASSWORDS *150.000 REGISTROS *APERTURA REMOTA DESDE APP *TCP/IP *E&S DE ALARMA *BOTON DE APERTURA",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dahua.webp",
+            "categoria": "CONTROL DE ACCESO"
+        },
+        {
+            "nombre": "FR1200 - LECTOR DE HUELLA DIGITAL + LECTOR RFID 125 KHZ *COMUNICACION:RS845 * GRADO PROTECCION IP65 - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/F1720562081828.webp",
+            "categoria": "CONTROL DE ACCESO"
+        },
+        {
+            "nombre": "FR1200 - LECTOR DE HUELLA DIGITAL + LECTOR RFID 125 KHZ *COMUNICACION:RS845 * GRADO PROTECCION IP65",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/zkteco.webp",
+            "categoria": "CONTROL DE ACCESO"
+        },
+        {
+            "nombre": "C00191N - CAPACITOR 15UF X 250V *COMPATIBLE CON TODOS LOS MOTORES GAREN - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/C00191N-image-1.webp",
+            "categoria": "CONTROL DE ACCESO"
+        },
+        {
+            "nombre": "C00191N - CAPACITOR 15UF X 250V *COMPATIBLE CON TODOS LOS MOTORES GAREN",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/garen.webp",
             "categoria": "CONTROL DE ACCESO"
         },
         {
