@@ -1,5 +1,5 @@
 {
-    "version": "12222026.01.06",
+    "version": "12252026.00.06",
     "productos": [
         {
             "nombre": "4520058 - VIDEO PORTERO ALLO WT7 LITE*PANTALLA 7\" - 16:09* ALIMENTACION 100-240 VDC*WiFi 2,4 GHz*ANGULO 70° DE VISION*APERTURA CONTACTO NA-C*ALIMENTACION CERRADURA 12V-1A - Iniciar sesión",
@@ -6872,16 +6872,6 @@
             "categoria": "TELEFONIA"
         },
         {
-            "nombre": "GRP2604 - TELEFONO IP * 3 LINEAS 6 CUANTA SIP *PUERTO ETH GIGA * AUDIO HD * CONFERENCIA DE 5 VIAS *MULTILENGUAJE *INCLUYE FUENTE DE ALIMENT. - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/GRP2604-image-1-16-44-41.webp",
-            "categoria": "TELEFONIA"
-        },
-        {
-            "nombre": "GRP2604 - TELEFONO IP * 3 LINEAS 6 CUANTA SIP *PUERTO ETH GIGA * AUDIO HD * CONFERENCIA DE 5 VIAS *MULTILENGUAJE *INCLUYE FUENTE DE ALIMENT.",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/grandstream.webp",
-            "categoria": "TELEFONIA"
-        },
-        {
             "nombre": "4CHPROR3 - Interruptor WiFi Sonoff 4 Canales PRO R3, pro R3 es un switch de 4 vías que permite operar mediante una red inalámbrica una multitud de aparatos eléctricos. - Iniciar sesión",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/4CHPROR3-image-0-1769438010017.webp",
             "categoria": "TELEFONIA"
@@ -6889,6 +6879,16 @@
         {
             "nombre": "4CHPROR3 - Interruptor WiFi Sonoff 4 Canales PRO R3, pro R3 es un switch de 4 vías que permite operar mediante una red inalámbrica una multitud de aparatos eléctricos.",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/sonoff.webp",
+            "categoria": "TELEFONIA"
+        },
+        {
+            "nombre": "GRP2604 - TELEFONO IP * 3 LINEAS 6 CUANTA SIP *PUERTO ETH GIGA * AUDIO HD * CONFERENCIA DE 5 VIAS *MULTILENGUAJE *INCLUYE FUENTE DE ALIMENT. - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/GRP2604-image-1-16-44-41.webp",
+            "categoria": "TELEFONIA"
+        },
+        {
+            "nombre": "GRP2604 - TELEFONO IP * 3 LINEAS 6 CUANTA SIP *PUERTO ETH GIGA * AUDIO HD * CONFERENCIA DE 5 VIAS *MULTILENGUAJE *INCLUYE FUENTE DE ALIMENT.",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/grandstream.webp",
             "categoria": "TELEFONIA"
         },
         {
@@ -6902,16 +6902,6 @@
             "categoria": "TELEFONIA"
         },
         {
-            "nombre": "M5-1C-120 - INTERRUPTOR INTELIGENTE DE 1 GANG*COLOR GRIS*WIFI*Wifi IEEE 802.11 b/g/n 2,4 GHz*Temperatura de trabajo -10°C a 40°C.*Voltaje 100-240 V CA 50/60 Hz - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/M51C120-image-0-1769459183098.webp",
-            "categoria": "TELEFONIA"
-        },
-        {
-            "nombre": "M5-1C-120 - INTERRUPTOR INTELIGENTE DE 1 GANG*COLOR GRIS*WIFI*Wifi IEEE 802.11 b/g/n 2,4 GHz*Temperatura de trabajo -10°C a 40°C.*Voltaje 100-240 V CA 50/60 Hz",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/sonoff.webp",
-            "categoria": "TELEFONIA"
-        },
-        {
             "nombre": "4500032 - CENTRAL DE PORTERIA COLLECTIVE 12 + PORTERO ELECTRONICO*LLAMADA SIGILOSA ENTRE DEPARTAMENTOS*ACCESO VIA RFID*PARA EXTERIOR*PARA 12 DEPARTAMENTOS* - Iniciar sesión",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/451718119940725.webp",
             "categoria": "TELEFONIA"
@@ -6919,6 +6909,16 @@
         {
             "nombre": "4500032 - CENTRAL DE PORTERIA COLLECTIVE 12 + PORTERO ELECTRONICO*LLAMADA SIGILOSA ENTRE DEPARTAMENTOS*ACCESO VIA RFID*PARA EXTERIOR*PARA 12 DEPARTAMENTOS*",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/intelbras.webp",
+            "categoria": "TELEFONIA"
+        },
+        {
+            "nombre": "M5-1C-120 - INTERRUPTOR INTELIGENTE DE 1 GANG*COLOR GRIS*WIFI*Wifi IEEE 802.11 b/g/n 2,4 GHz*Temperatura de trabajo -10°C a 40°C.*Voltaje 100-240 V CA 50/60 Hz - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/M51C120-image-0-1769459183098.webp",
+            "categoria": "TELEFONIA"
+        },
+        {
+            "nombre": "M5-1C-120 - INTERRUPTOR INTELIGENTE DE 1 GANG*COLOR GRIS*WIFI*Wifi IEEE 802.11 b/g/n 2,4 GHz*Temperatura de trabajo -10°C a 40°C.*Voltaje 100-240 V CA 50/60 Hz",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/sonoff.webp",
             "categoria": "TELEFONIA"
         },
         {
@@ -6952,22 +6952,12 @@
             "categoria": "TELEFONIA"
         },
         {
-            "nombre": "4540056 - SENSOR INALAMBRICO IVP 8000 PET G2 - C/BATERIA*COMPATIBLE SOLO CON LA LINEA 8000*FRECUENCIA 915-928 MHZ*BATERIA CR123A*ANGULO DE DETECCION 90°-12 MTS*PET 20 KG - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/4540056_176326.webp",
+            "nombre": "4600162 - MEMORIA MICRO SD 32GB*DISEÑADA PARA TRABAJAR EN CAMARAS DE SEGURIDAD-VEHICULOS*GRABACION CONTINUA 24/7*DURABILIDAD 5VECES MAYOR*COLABORACION CON WESTERN DIGITAL - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/4600162_702070.webp",
             "categoria": "TELEFONIA"
         },
         {
-            "nombre": "4540056 - SENSOR INALAMBRICO IVP 8000 PET G2 - C/BATERIA*COMPATIBLE SOLO CON LA LINEA 8000*FRECUENCIA 915-928 MHZ*BATERIA CR123A*ANGULO DE DETECCION 90°-12 MTS*PET 20 KG",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/intelbras.webp",
-            "categoria": "TELEFONIA"
-        },
-        {
-            "nombre": "4540088 - SENSOR MOVIMENTO CABLEADO IVP 5000 MW LD*DETECCION POR MICROONDAS POR INFRAROJO*SENSOR PIR QUAD-LENTE DE FRESNEL*RANGO 15 MTS*110°-PET HASTA 15 KG*12VOLT*TAMPER - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/4540088_773467.webp",
-            "categoria": "TELEFONIA"
-        },
-        {
-            "nombre": "4540088 - SENSOR MOVIMENTO CABLEADO IVP 5000 MW LD*DETECCION POR MICROONDAS POR INFRAROJO*SENSOR PIR QUAD-LENTE DE FRESNEL*RANGO 15 MTS*110°-PET HASTA 15 KG*12VOLT*TAMPER",
+            "nombre": "4600162 - MEMORIA MICRO SD 32GB*DISEÑADA PARA TRABAJAR EN CAMARAS DE SEGURIDAD-VEHICULOS*GRABACION CONTINUA 24/7*DURABILIDAD 5VECES MAYOR*COLABORACION CON WESTERN DIGITAL",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/intelbras.webp",
             "categoria": "TELEFONIA"
         },
@@ -6978,16 +6968,6 @@
         },
         {
             "nombre": "4540055 - AMT1000 SMART, PANEL MONITOREABLE Y/O AUTOMONITOREABLE DE 1 PARTICION, 24 ZONAS INALAMBRICAS Y 8 CABLEADAS.",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/intelbras.webp",
-            "categoria": "TELEFONIA"
-        },
-        {
-            "nombre": "4541053 - FOTOCELULA DE 15MT EXTERNO - 30M INTERNO* 12-24 VDC ALIMENTACIÓN* SALIDA NA/NC* TIEMPO DE RESPUESTA 50 MS* IP55* LED DE DISPARO*TERMINALES TX/RX - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/4541053_637254.webp",
-            "categoria": "TELEFONIA"
-        },
-        {
-            "nombre": "4541053 - FOTOCELULA DE 15MT EXTERNO - 30M INTERNO* 12-24 VDC ALIMENTACIÓN* SALIDA NA/NC* TIEMPO DE RESPUESTA 50 MS* IP55* LED DE DISPARO*TERMINALES TX/RX",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/intelbras.webp",
             "categoria": "TELEFONIA"
         },
@@ -7019,6 +6999,26 @@
         {
             "nombre": "4541042 - SENSOR MAGNETICO XAS 401 SMART BLACK*INALAMBRICO*OOK-FSK*FACIL INSTALACION* BATERIA 3 VDC*FREC. 433,92 MHZ*",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/intelbras.webp",
+            "categoria": "TELEFONIA"
+        },
+        {
+            "nombre": "4541015 - SENSOR DE BARRERA IVA 3110 X*DOBLE HAZ INFRARROJO*TAMPER ANTIVIOLACION*HASTA 110 MTS EXTERNO - 310 METROS INTERNO*DC 12-24V - AC 11-18V*IP54*RELE NA/NO - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/4541015_832200.webp",
+            "categoria": "TELEFONIA"
+        },
+        {
+            "nombre": "4541015 - SENSOR DE BARRERA IVA 3110 X*DOBLE HAZ INFRARROJO*TAMPER ANTIVIOLACION*HASTA 110 MTS EXTERNO - 310 METROS INTERNO*DC 12-24V - AC 11-18V*IP54*RELE NA/NO",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/intelbras.webp",
+            "categoria": "TELEFONIA"
+        },
+        {
+            "nombre": "SNZB-03P - SENSOR DE MOVIMIENTO INALAMBRICO ZIGBEE*BATERIA CR2477*Zigbee 3.0*RANGO DE DETECCION 6 m-110°*MATERIAL PC*TEMPERATURA DE TRABAJO -10C A 60C*REQUIERE HUB ZIGBEE - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/SNZB03P-image-0-1770155174631.webp",
+            "categoria": "TELEFONIA"
+        },
+        {
+            "nombre": "SNZB-03P - SENSOR DE MOVIMIENTO INALAMBRICO ZIGBEE*BATERIA CR2477*Zigbee 3.0*RANGO DE DETECCION 6 m-110°*MATERIAL PC*TEMPERATURA DE TRABAJO -10C A 60C*REQUIERE HUB ZIGBEE",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/sonoff.webp",
             "categoria": "TELEFONIA"
         },
         {
@@ -7232,32 +7232,22 @@
             "categoria": "RADIOCOMUNICACION"
         },
         {
-            "nombre": "BC00005 - SOFTWARE DE PROGRAMACION PARA DIAGNOSTICO Y CONTROL PARA RD986SV-1 - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/BC00005-image-1.webp",
-            "categoria": "RADIOCOMUNICACION"
-        },
-        {
-            "nombre": "BC00005 - SOFTWARE DE PROGRAMACION PARA DIAGNOSTICO Y CONTROL PARA RD986SV-1",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/hytera.webp",
-            "categoria": "RADIOCOMUNICACION"
-        },
-        {
-            "nombre": "PC21 - CABLE DE PROGRAMACION RS232 *COMPATIBLE CON TM-628H - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/PC21-image-1.webp",
-            "categoria": "RADIOCOMUNICACION"
-        },
-        {
-            "nombre": "PC21 - CABLE DE PROGRAMACION RS232 *COMPATIBLE CON TM-628H",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/hytera.webp",
-            "categoria": "RADIOCOMUNICACION"
-        },
-        {
             "nombre": "AN0410H10 - ANTENA UHF 400-420 MHZ *COMPATIBLE CON TC-320 - Iniciar sesión",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/AN0410H10-image-1.webp",
             "categoria": "RADIOCOMUNICACION"
         },
         {
             "nombre": "AN0410H10 - ANTENA UHF 400-420 MHZ *COMPATIBLE CON TC-320",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/hytera.webp",
+            "categoria": "RADIOCOMUNICACION"
+        },
+        {
+            "nombre": "BC00005 - SOFTWARE DE PROGRAMACION PARA DIAGNOSTICO Y CONTROL PARA RD986SV-1 - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/BC00005-image-1.webp",
+            "categoria": "RADIOCOMUNICACION"
+        },
+        {
+            "nombre": "BC00005 - SOFTWARE DE PROGRAMACION PARA DIAGNOSTICO Y CONTROL PARA RD986SV-1",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/hytera.webp",
             "categoria": "RADIOCOMUNICACION"
         },
@@ -7282,16 +7272,6 @@
             "categoria": "RADIOCOMUNICACION"
         },
         {
-            "nombre": "BF-H5 (5W) - RADIO PORTABLE VHF/UHF*DUAL BAND 136-174/400-520MHZ*HASTA 128 CANALES*POTENCIA  5W*CON PANTALLA*BATERIA 1800 MAH*IP57 RESISTENTE AL AGUA/POLVO* - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/BF-H55W_146218.webp",
-            "categoria": "RADIOCOMUNICACION"
-        },
-        {
-            "nombre": "BF-H5 (5W) - RADIO PORTABLE VHF/UHF*DUAL BAND 136-174/400-520MHZ*HASTA 128 CANALES*POTENCIA  5W*CON PANTALLA*BATERIA 1800 MAH*IP57 RESISTENTE AL AGUA/POLVO*",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/baofeng.webp",
-            "categoria": "RADIOCOMUNICACION"
-        },
-        {
             "nombre": "TC-610P-HDC-V2 - RADIO PORTABLE VHF *ANALOGICO *FRECUENCIA 136 - 174 MHZ *16 CANALES *POTENCIA 5W *PROTECCIÓN IP66 *BATERIA 2000 MAH - Iniciar sesión",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/TC610PHDCV2-image-1.webp",
             "categoria": "RADIOCOMUNICACION"
@@ -7299,6 +7279,16 @@
         {
             "nombre": "TC-610P-HDC-V2 - RADIO PORTABLE VHF *ANALOGICO *FRECUENCIA 136 - 174 MHZ *16 CANALES *POTENCIA 5W *PROTECCIÓN IP66 *BATERIA 2000 MAH",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/hytera.webp",
+            "categoria": "RADIOCOMUNICACION"
+        },
+        {
+            "nombre": "BF-H5 (5W) - RADIO PORTABLE VHF/UHF*DUAL BAND 136-174/400-520MHZ*HASTA 128 CANALES*POTENCIA  5W*CON PANTALLA*BATERIA 1800 MAH*IP57 RESISTENTE AL AGUA/POLVO* - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/BF-H55W_146218.webp",
+            "categoria": "RADIOCOMUNICACION"
+        },
+        {
+            "nombre": "BF-H5 (5W) - RADIO PORTABLE VHF/UHF*DUAL BAND 136-174/400-520MHZ*HASTA 128 CANALES*POTENCIA  5W*CON PANTALLA*BATERIA 1800 MAH*IP57 RESISTENTE AL AGUA/POLVO*",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/baofeng.webp",
             "categoria": "RADIOCOMUNICACION"
         },
         {
@@ -8962,16 +8952,6 @@
             "categoria": "ILUMINACION Y SONIDO"
         },
         {
-            "nombre": "T-B60DTB - AMPLIFICADOR MEZCLADOR RMS CLASS-D 6W; USB / SD / TUNER y bluetooth, función incorporada de grabadora de entrada MIC1 y Line 1, entrada 1EMC, entrada 2AU - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/TB60DTB-image-1.webp",
-            "categoria": "ILUMINACION Y SONIDO"
-        },
-        {
-            "nombre": "T-B60DTB - AMPLIFICADOR MEZCLADOR RMS CLASS-D 6W; USB / SD / TUNER y bluetooth, función incorporada de grabadora de entrada MIC1 y Line 1, entrada 1EMC, entrada 2AU",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/itc.webp",
-            "categoria": "ILUMINACION Y SONIDO"
-        },
-        {
             "nombre": "E001 - CORRIENTE NOMINAL: 6A, FUENTE DE ALIMENTACIÓN: 220-240V/AC FRECUENCIA: 50/60 HZ, LUZ AMBIENTAL <10LUX. ENCENDIDO >40LUX. APAGADO, IP44 - Iniciar sesión",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/E001-image-1.webp",
             "categoria": "ILUMINACION Y SONIDO"
@@ -9142,42 +9122,22 @@
             "categoria": "ILUMINACION Y SONIDO"
         },
         {
-            "nombre": "T-710E - PARLANTE TIPO CORNETA * POTENCIA  NOMINAL 10W * POTENCIA MAX 20W * NIVEL DE PRESIÓN SONORA 102DB 1W/1M * FRECUENCIA DE RESPUESTA 250HZ - 18KHZ * PROTECCION IP66 - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/T710E-image-1.webp",
+            "nombre": "DS1908 - SISTEMA DE INTERCOMUNICADOR DOBLE VIA  3W - DC 12V(FUENTE INCLUIDO) - CONTROL DE VOLUMEN PARA AMBOS ALTAVOCES-TAMAÑO 155X95X45 mm - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/DS1908-image-1-14-25-53.webp",
             "categoria": "ILUMINACION Y SONIDO"
         },
         {
-            "nombre": "T-710E - PARLANTE TIPO CORNETA * POTENCIA  NOMINAL 10W * POTENCIA MAX 20W * NIVEL DE PRESIÓN SONORA 102DB 1W/1M * FRECUENCIA DE RESPUESTA 250HZ - 18KHZ * PROTECCION IP66",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/itc.webp",
+            "nombre": "DS1908 - SISTEMA DE INTERCOMUNICADOR DOBLE VIA  3W - DC 12V(FUENTE INCLUIDO) - CONTROL DE VOLUMEN PARA AMBOS ALTAVOCES-TAMAÑO 155X95X45 mm",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dsppa.webp",
             "categoria": "ILUMINACION Y SONIDO"
         },
         {
-            "nombre": "T-710K - PARLANTE TIPO CORNETA *POTENCIA 3W 4.5W 9W 12.5 W 25W 50W 100V *NIVEL DE PRESIÓN SONORA 99DB 1W/1M *FRECUENCIA DE RESPUESTA 90HZ - 20KHZ *PROTECCION IP66 - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/T710K-image-1.webp",
+            "nombre": "T-673F - CONTROL DE VOLUMEN 30W CON RELAY *SEÑAL DE CONTROL 70/100V *11 NIVELESE DE VOLUMEN - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/T673F-image-1.webp",
             "categoria": "ILUMINACION Y SONIDO"
         },
         {
-            "nombre": "T-710K - PARLANTE TIPO CORNETA *POTENCIA 3W 4.5W 9W 12.5 W 25W 50W 100V *NIVEL DE PRESIÓN SONORA 99DB 1W/1M *FRECUENCIA DE RESPUESTA 90HZ - 20KHZ *PROTECCION IP66",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/itc.webp",
-            "categoria": "ILUMINACION Y SONIDO"
-        },
-        {
-            "nombre": "T-206A - PARLANTE DE TECHO 6\" 20W*@100V (2.5W, 5W, 10W, 20W)*@70V (1.25W, 2.5W, 5W, 10W)*70-20KHz - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/T-206A_333206.webp",
-            "categoria": "ILUMINACION Y SONIDO"
-        },
-        {
-            "nombre": "T-206A - PARLANTE DE TECHO 6\" 20W*@100V (2.5W, 5W, 10W, 20W)*@70V (1.25W, 2.5W, 5W, 10W)*70-20KHz",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/itc.webp",
-            "categoria": "ILUMINACION Y SONIDO"
-        },
-        {
-            "nombre": "T-774HW - PARLANTE DE 2 VIAS * 2,5W-5W-10W-20W A 100V * 125W-2,5W-5W-10W*20W A 70V * APORTE70V/100V/8O * RESP. DE FREC. 120-18 KHz *  COLOR NEGRO - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/T1717170647336.webp",
-            "categoria": "ILUMINACION Y SONIDO"
-        },
-        {
-            "nombre": "T-774HW - PARLANTE DE 2 VIAS * 2,5W-5W-10W-20W A 100V * 125W-2,5W-5W-10W*20W A 70V * APORTE70V/100V/8O * RESP. DE FREC. 120-18 KHz *  COLOR NEGRO",
+            "nombre": "T-673F - CONTROL DE VOLUMEN 30W CON RELAY *SEÑAL DE CONTROL 70/100V *11 NIVELESE DE VOLUMEN",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/itc.webp",
             "categoria": "ILUMINACION Y SONIDO"
         },
@@ -9192,26 +9152,6 @@
             "categoria": "ILUMINACION Y SONIDO"
         },
         {
-            "nombre": "T-673F - CONTROL DE VOLUMEN 30W CON RELAY *SEÑAL DE CONTROL 70/100V *11 NIVELESE DE VOLUMEN - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/T673F-image-1.webp",
-            "categoria": "ILUMINACION Y SONIDO"
-        },
-        {
-            "nombre": "T-673F - CONTROL DE VOLUMEN 30W CON RELAY *SEÑAL DE CONTROL 70/100V *11 NIVELESE DE VOLUMEN",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/itc.webp",
-            "categoria": "ILUMINACION Y SONIDO"
-        },
-        {
-            "nombre": "DS1908 - SISTEMA DE INTERCOMUNICADOR DOBLE VIA  3W - DC 12V(FUENTE INCLUIDO) - CONTROL DE VOLUMEN PARA AMBOS ALTAVOCES-TAMAÑO 155X95X45 mm - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/DS1908-image-1-14-25-53.webp",
-            "categoria": "ILUMINACION Y SONIDO"
-        },
-        {
-            "nombre": "DS1908 - SISTEMA DE INTERCOMUNICADOR DOBLE VIA  3W - DC 12V(FUENTE INCLUIDO) - CONTROL DE VOLUMEN PARA AMBOS ALTAVOCES-TAMAÑO 155X95X45 mm",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dsppa.webp",
-            "categoria": "ILUMINACION Y SONIDO"
-        },
-        {
             "nombre": "DSP5311 - PARLANTE DE TECHO DE MONTAJE ( SOBRE PONER) 6,5\"  TRANSFORMADOR INCORPORADO 100V/70V 2,5W-6W-10W  CON MUKTIPLES TERMINALES - Iniciar sesión",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/DSP5311-image-1.webp",
             "categoria": "ILUMINACION Y SONIDO"
@@ -9222,6 +9162,16 @@
             "categoria": "ILUMINACION Y SONIDO"
         },
         {
+            "nombre": "T-774HW - PARLANTE DE 2 VIAS * 2,5W-5W-10W-20W A 100V * 125W-2,5W-5W-10W*20W A 70V * APORTE70V/100V/8O * RESP. DE FREC. 120-18 KHz *  COLOR NEGRO - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/T1717170647336.webp",
+            "categoria": "ILUMINACION Y SONIDO"
+        },
+        {
+            "nombre": "T-774HW - PARLANTE DE 2 VIAS * 2,5W-5W-10W-20W A 100V * 125W-2,5W-5W-10W*20W A 70V * APORTE70V/100V/8O * RESP. DE FREC. 120-18 KHz *  COLOR NEGRO",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/itc.webp",
+            "categoria": "ILUMINACION Y SONIDO"
+        },
+        {
             "nombre": "25922 - 200 MAX / 120 MIN (LUMENES) * BATERIA DE LITIO 3.7V 1800 mAh * VIDA UTIL DE BAT. 500 CICLOS * AUTONOMIA DE 3/6 HRS * AMBITO DE ALCANCE 50 m² * PROTECCION IP20 - Iniciar sesión",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/25922-image-1-15-52-15.webp",
             "categoria": "ILUMINACION Y SONIDO"
@@ -9229,6 +9179,16 @@
         {
             "nombre": "25922 - 200 MAX / 120 MIN (LUMENES) * BATERIA DE LITIO 3.7V 1800 mAh * VIDA UTIL DE BAT. 500 CICLOS * AUTONOMIA DE 3/6 HRS * AMBITO DE ALCANCE 50 m² * PROTECCION IP20",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/segurimax.webp",
+            "categoria": "ILUMINACION Y SONIDO"
+        },
+        {
+            "nombre": "T-710K - PARLANTE TIPO CORNETA *POTENCIA 3W 4.5W 9W 12.5 W 25W 50W 100V *NIVEL DE PRESIÓN SONORA 99DB 1W/1M *FRECUENCIA DE RESPUESTA 90HZ - 20KHZ *PROTECCION IP66 - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/T710K-image-1.webp",
+            "categoria": "ILUMINACION Y SONIDO"
+        },
+        {
+            "nombre": "T-710K - PARLANTE TIPO CORNETA *POTENCIA 3W 4.5W 9W 12.5 W 25W 50W 100V *NIVEL DE PRESIÓN SONORA 99DB 1W/1M *FRECUENCIA DE RESPUESTA 90HZ - 20KHZ *PROTECCION IP66",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/itc.webp",
             "categoria": "ILUMINACION Y SONIDO"
         },
         {
@@ -9248,6 +9208,16 @@
         },
         {
             "nombre": "ITC-MIC - MICROFONO INALAMBRICO PARA  ATRIL",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/itc.webp",
+            "categoria": "ILUMINACION Y SONIDO"
+        },
+        {
+            "nombre": "T-206A - PARLANTE DE TECHO 6\" 20W*@100V (2.5W, 5W, 10W, 20W)*@70V (1.25W, 2.5W, 5W, 10W)*70-20KHz - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/T-206A_333206.webp",
+            "categoria": "ILUMINACION Y SONIDO"
+        },
+        {
+            "nombre": "T-206A - PARLANTE DE TECHO 6\" 20W*@100V (2.5W, 5W, 10W, 20W)*@70V (1.25W, 2.5W, 5W, 10W)*70-20KHz",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/itc.webp",
             "categoria": "ILUMINACION Y SONIDO"
         },
@@ -9359,16 +9329,6 @@
         {
             "nombre": "MP60UB - MINI AMPLIFICADOR  POTENCIA NOMINAL 60W, 35W SALIDA DE ALTAVOZ 100v o 70v 4-16 OHMIOS REPRODUCTOR MP3 RADIO FM BLUETOOTH 2 ENTRADA DE MIC 1 ENTRADA EMC",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dsppa.webp",
-            "categoria": "ILUMINACION Y SONIDO"
-        },
-        {
-            "nombre": "DS-W-P15B-MINI - RANGO DE DETECCIÓN 12 MTS, ANGULO DE DETECCIÓN 180 GRADOS , VOLTAJE 220-240V/AC - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/DSWP15BMINI-image-1.webp",
-            "categoria": "ILUMINACION Y SONIDO"
-        },
-        {
-            "nombre": "DS-W-P15B-MINI - RANGO DE DETECCIÓN 12 MTS, ANGULO DE DETECCIÓN 180 GRADOS , VOLTAJE 220-240V/AC",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dimax.webp",
             "categoria": "ILUMINACION Y SONIDO"
         },
         {
@@ -10692,16 +10652,6 @@
             "categoria": "COMPUTO"
         },
         {
-            "nombre": "46U01UP#ABA_HP_4A9AW/RFB - HP ELITEBOOK 830 G8 NOTEBOOK*PANTALLA TOUCHSCREEN 13,3\" 1080P*CORE i7 11va GEN*32GB RAM DDR4/512GB SSD*WINDOWS 11 PRO*WEB CAM*REFURBISHED GRADO A - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/46U01UPABAHP4A9AWRFB-image-0-1765203859065.webp",
-            "categoria": "COMPUTO"
-        },
-        {
-            "nombre": "46U01UP#ABA_HP_4A9AW/RFB - HP ELITEBOOK 830 G8 NOTEBOOK*PANTALLA TOUCHSCREEN 13,3\" 1080P*CORE i7 11va GEN*32GB RAM DDR4/512GB SSD*WINDOWS 11 PRO*WEB CAM*REFURBISHED GRADO A",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/hp.webp",
-            "categoria": "COMPUTO"
-        },
-        {
             "nombre": "CCK02258 - PROYECTOR YABER K300S LASER TRIPLE RGB*RESOLUCION NATIVA 1080P CON SOPORTE 4K*1000 ANSI LUMENES*TECNOLOGIA NOVAGLOW*PROYECCION HASTA 100\"PARLANTE JBL 15W - Iniciar sesión",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/CCK02258-image-0-1751407212473.webp",
             "categoria": "COMPUTO"
@@ -11162,13 +11112,23 @@
             "categoria": "COMPUTO"
         },
         {
-            "nombre": "C2H4R9-N - AMAZON ALEXA ECHO POP 1 Gen - NEGRO*SONIDO HIFI*PARLANTE DE PROYECCION FRONTAL DE 1,95\"WIFI DOBLE BANDA 2,4-5GHz*BLUETOOTH LOW ENERGY MESH Y MATTER*EERO INTEGRA - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/C2H4R9N-image-0-1742932562210.webp",
+            "nombre": "Fuxi-H3-BK - AUDIFONOS GAMER INALAMBRICOS NEGRO*MICROFONO DESMONTABLE*BATERIA DE 23HR EN MODO 2,4GHz/26HRS EN MODO BLUETOOTH*CONEXION USB/AUX*183 GRAMOS ULTRA LIGERO* - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/FUXIH3BK-image-1-12-21-26.webp",
             "categoria": "COMPUTO"
         },
         {
-            "nombre": "C2H4R9-N - AMAZON ALEXA ECHO POP 1 Gen - NEGRO*SONIDO HIFI*PARLANTE DE PROYECCION FRONTAL DE 1,95\"WIFI DOBLE BANDA 2,4-5GHz*BLUETOOTH LOW ENERGY MESH Y MATTER*EERO INTEGRA",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/amazon.webp",
+            "nombre": "Fuxi-H3-BK - AUDIFONOS GAMER INALAMBRICOS NEGRO*MICROFONO DESMONTABLE*BATERIA DE 23HR EN MODO 2,4GHz/26HRS EN MODO BLUETOOTH*CONEXION USB/AUX*183 GRAMOS ULTRA LIGERO*",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/havit.webp",
+            "categoria": "COMPUTO"
+        },
+        {
+            "nombre": "TS-264-8G-US - Procesador Intel® Celeron® N5095 de cuatro núcleos y cuatro hilos, con potencia de hasta 2,9 GHz, 8 GB RAM - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/TS2648GUS-image-1-10-0-1.webp",
+            "categoria": "COMPUTO"
+        },
+        {
+            "nombre": "TS-264-8G-US - Procesador Intel® Celeron® N5095 de cuatro núcleos y cuatro hilos, con potencia de hasta 2,9 GHz, 8 GB RAM",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/qnap.webp",
             "categoria": "COMPUTO"
         },
         {
