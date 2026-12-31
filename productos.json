@@ -1,6 +1,136 @@
 {
-    "version": "12282026.00.10",
+    "version": "12312026.00.40",
     "productos": [
+        {
+            "nombre": "15093-8 - SILLA ERGONOMICA CHRONO ALL BLACK*CON REVESTIMIENTO MALLA DT3 Vintex-C*REPOSA CABEZAS CON AJUSTE DE ALTURA Y ROTACION*BRAZOS 5D+*SOPORTE LUMBAR AWS* RECLINABL - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/15093-8_579976.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "15093-8 - SILLA ERGONOMICA CHRONO ALL BLACK*CON REVESTIMIENTO MALLA DT3 Vintex-C*REPOSA CABEZAS CON AJUSTE DE ALTURA Y ROTACION*BRAZOS 5D+*SOPORTE LUMBAR AWS* RECLINABL",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dt3.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "JUEGO DE CONECTOR LR5 - JUEGO DE CONECTOR LR5 PARA PANEL SOLAR LONGI - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/JUEGODECONECTORLR5_179739.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "JUEGO DE CONECTOR LR5 - JUEGO DE CONECTOR LR5 PARA PANEL SOLAR LONGI",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/longi.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "LR8-66HGD-620M - PANEL SOLAR BIFACIAL 620W LONGI LR5 - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/LR8-66HGD-620M_817362.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "LR8-66HGD-620M - PANEL SOLAR BIFACIAL 620W LONGI LR5",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/longi.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "SATURN-S1200 - MOLINETE DOBLE (CENTRAL) TIPO SWING BIDIRECCIONAL *PUERTA ACRILICO *ACERO SPCC LAMINADO EN FRÍO *LEDS INDICADORES *SENSORES ANTI-PINCH *GRADO PROTECCIÓNIPX4 - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/SATURN-S1200_558639.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "SATURN-S1200 - MOLINETE DOBLE (CENTRAL) TIPO SWING BIDIRECCIONAL *PUERTA ACRILICO *ACERO SPCC LAMINADO EN FRÍO *LEDS INDICADORES *SENSORES ANTI-PINCH *GRADO PROTECCIÓNIPX4",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/zkteco.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "Y034 - HERRAMIENTA PONCHADORA DE IMPACTO CON PUNTA 110 PARA COLOCAR EL CABLE EN EL TERMINAL O CORTAR EL EXTREMO DEL CABLE DESPUÉS DE LA TERMINACIÓN - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/Y034_321915.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "Y034 - HERRAMIENTA PONCHADORA DE IMPACTO CON PUNTA 110 PARA COLOCAR EL CABLE EN EL TERMINAL O CORTAR EL EXTREMO DEL CABLE DESPUÉS DE LA TERMINACIÓN",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dimax.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "Y033 - PELACABLES DE PLASTICO CON HOJA DE ACERO INOXIDABLE, COLOR AMARILLO, IDEAL PARA CABLES DE RED - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/Y033_379395.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "Y033 - PELACABLES DE PLASTICO CON HOJA DE ACERO INOXIDABLE, COLOR AMARILLO, IDEAL PARA CABLES DE RED",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dimax.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "HKGOPLAY3BLKAM - HARMAN KARDON GO+ PLAY 3 NEGRO*160W RMS DE POTENCIA*DISEÑO ELEGANTE MATERIALES PREMIUM*CALIBRA SU SONIDO AUTOMATICAMENTE CADA QUE SE PRENDE*8HR DE BATERIA* - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/HKGOPLAY3BLKAM_995743.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "HKGOPLAY3BLKAM - HARMAN KARDON GO+ PLAY 3 NEGRO*160W RMS DE POTENCIA*DISEÑO ELEGANTE MATERIALES PREMIUM*CALIBRA SU SONIDO AUTOMATICAMENTE CADA QUE SE PRENDE*8HR DE BATERIA*",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/harman.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "WD60EFPX - DISCO DURO RED PLUS 6TB 3.5\"*RECOMENDADO PARA SISTEMAS NAS*SATA*5400RPM/CACHE 256MB*OPTIMIZADOS PARA RAID CON HASTA 8 BAHIAS - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/WD60EFPX_750065.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "WD60EFPX - DISCO DURO RED PLUS 6TB 3.5\"*RECOMENDADO PARA SISTEMAS NAS*SATA*5400RPM/CACHE 256MB*OPTIMIZADOS PARA RAID CON HASTA 8 BAHIAS",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/western.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "WD40EFZZ - DISCO DURO RED PLUS NAS 4TB 3.5\"*SATA 5400RPM*PARA SISTEMAS NAS*SOPORTA RAID HASTA 8 BAHIAS - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/WD40EFZZ_978927.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "WD40EFZZ - DISCO DURO RED PLUS NAS 4TB 3.5\"*SATA 5400RPM*PARA SISTEMAS NAS*SOPORTA RAID HASTA 8 BAHIAS",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/western.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "4611060 - CENTRAL DE INCENDIOS DIRECCIONABLE CIE 1060* 1 LAZO* HASTA 60 DISPOSITIVOS*CONF. WIFI DESDE APP O SOFTWARE* ALIMENTACION 120-220 VOLT* BATERIAS 2X12V-1.2A - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/4611060_684644.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "4611060 - CENTRAL DE INCENDIOS DIRECCIONABLE CIE 1060* 1 LAZO* HASTA 60 DISPOSITIVOS*CONF. WIFI DESDE APP O SOFTWARE* ALIMENTACION 120-220 VOLT* BATERIAS 2X12V-1.2A",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/intelbras.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "4610059 - PROGRAMADOR DE DIRECCIONES PDE 1000* COMPATIBLE CON DISPOSITIVOS DIRECCIONALES DE INTELBRAS* PANTALLA LCD* TECLADO NUMERICO* 4 PILAS AA* - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/4610059_623689.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "4610059 - PROGRAMADOR DE DIRECCIONES PDE 1000* COMPATIBLE CON DISPOSITIVOS DIRECCIONALES DE INTELBRAS* PANTALLA LCD* TECLADO NUMERICO* 4 PILAS AA*",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/intelbras.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "4610123 - FUENTE AUXILIAR PARA CENTRALES DE INCENDIO FNA 520 - C/BATERIA*ENTRADA AC 110-240 VDC* SALIDA 24VDC - 1,1 AMP*RESPALDO INTERNO 24 VDC* ALCANCE HASTA 1500 MTS - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/4610123_868975.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "4610123 - FUENTE AUXILIAR PARA CENTRALES DE INCENDIO FNA 520 - C/BATERIA*ENTRADA AC 110-240 VDC* SALIDA 24VDC - 1,1 AMP*RESPALDO INTERNO 24 VDC* ALCANCE HASTA 1500 MTS",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/intelbras.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "4520004 - VIDEO PORTERO C/AURICULAR IVR 7* PANTALLA DE 7\" LCD* CAMARA EXTERIOR 100° DE ANGULO*PERMITE APERTURA DE CERRADURA* ALIMENTACION 120-220 VOLT* - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/4520004_377964.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "4520004 - VIDEO PORTERO C/AURICULAR IVR 7* PANTALLA DE 7\" LCD* CAMARA EXTERIOR 100° DE ANGULO*PERMITE APERTURA DE CERRADURA* ALIMENTACION 120-220 VOLT*",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/intelbras.webp",
+            "categoria": "NOVEDADES"
+        },
         {
             "nombre": "4520058 - VIDEO PORTERO ALLO WT7 LITE*PANTALLA 7\" - 16:09* ALIMENTACION 100-240 VDC*WiFi 2,4 GHz*ANGULO 70° DE VISION*APERTURA CONTACTO NA-C*ALIMENTACION CERRADURA 12V-1A - Iniciar sesión",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/4520058_499713.webp",
@@ -729,196 +859,6 @@
         {
             "nombre": "Houyi-M2 Pro-BK - MOUSE GAMER TRI MODO NEGRO",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/havit.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "BV200-SUNGLASSES - GAFAS DE SOL INTELIGENTES - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/BV200-SUNGLASSES_715153.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "BV200-SUNGLASSES - GAFAS DE SOL INTELIGENTES",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/blackview.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "BV200-PHOTOCHROMIC - GAFAS INTELIGENTES FOTOCROMATICAS - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/BV200-PHOTOCHROMIC_845512.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "BV200-PHOTOCHROMIC - GAFAS INTELIGENTES FOTOCROMATICAS",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/blackview.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "WI-IOTBOX02 V3 - GABINETE PARA EXTERIOR* IP55* MATERIAL SPCC 1,2MM GROSOR* INCLUYE KIT DE MONTAJE EN PARED Y POSTE* 2 RIELES DIN 35MM* 4 CONECTORE M25* 600X400X265MM - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/WI-IOTBOX02V3_360197.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "WI-IOTBOX02 V3 - GABINETE PARA EXTERIOR* IP55* MATERIAL SPCC 1,2MM GROSOR* INCLUYE KIT DE MONTAJE EN PARED Y POSTE* 2 RIELES DIN 35MM* 4 CONECTORE M25* 600X400X265MM",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/wi-tek.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "WI-IOTBOX01 V3 - GABINETE PARA EXTERIOR* IP55* MATERIAL SPCC 1,2MM GROSOR* INCLUYE KIT DE MONTAJE EN PARED Y POSTE* 2 RIELES DIN 35MM* 4 CONECTORE M25* 400X300X220MM - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/WI-IOTBOX01V3_384494.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "WI-IOTBOX01 V3 - GABINETE PARA EXTERIOR* IP55* MATERIAL SPCC 1,2MM GROSOR* INCLUYE KIT DE MONTAJE EN PARED Y POSTE* 2 RIELES DIN 35MM* 4 CONECTORE M25* 400X300X220MM",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/wi-tek.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "WI-CPE511H-KIT V2 - CPE INALAMBRICO N300* PTP/PTMP* FREC. 5GHZ* 2 PUERTOS 10/100* DISTANCIA 1 KM PARA CCTV* EMPAREJAMIENTO RAPIDO* IP65* ONVIF* CLOUD MANAGEMENT* 2 UND* - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/WI-CPE511H-KITV2_503926.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "WI-CPE511H-KIT V2 - CPE INALAMBRICO N300* PTP/PTMP* FREC. 5GHZ* 2 PUERTOS 10/100* DISTANCIA 1 KM PARA CCTV* EMPAREJAMIENTO RAPIDO* IP65* ONVIF* CLOUD MANAGEMENT* 2 UND*",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/wi-tek.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "T5-3C-120 - INTERRUPTOR TACTIL INTELIGENTE 3 GANG*BORDE LUMINOSO*TX ULTIMATE*100-240V 5A*WIFI IEEE 802.11 b/g/n 2.4 GHz*MATERIAL PC+CRS*APP EWELINK - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/T5-3C-120_399945.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "T5-3C-120 - INTERRUPTOR TACTIL INTELIGENTE 3 GANG*BORDE LUMINOSO*TX ULTIMATE*100-240V 5A*WIFI IEEE 802.11 b/g/n 2.4 GHz*MATERIAL PC+CRS*APP EWELINK",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/sonoff.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "T5-2C-120 - INTERRUPTOR TACTIL INTELIGENTE 2 GANG*BORDE LUMINOSO*TX ULTIMATE*100-240V 5A*WIFI IEEE 802.11 b/g/n 2.4 GHz*MATERIAL PC+CRS*APP EWELINK - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/T5-2C-120_143117.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "T5-2C-120 - INTERRUPTOR TACTIL INTELIGENTE 2 GANG*BORDE LUMINOSO*TX ULTIMATE*100-240V 5A*WIFI IEEE 802.11 b/g/n 2.4 GHz*MATERIAL PC+CRS*APP EWELINK",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/sonoff.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "T5-1C-120 - INTERRUPTOR TACTIL INTELIGENTE 1 GANG*BORDE LUMINOSO*TX ULTIMATE*100-240V 5A*WIFI IEEE 802.11 b/g/n 2.4 GHz*MATERIAL PC+CRS*APP EWELINK - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/T5-1C-120_881494.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "T5-1C-120 - INTERRUPTOR TACTIL INTELIGENTE 1 GANG*BORDE LUMINOSO*TX ULTIMATE*100-240V 5A*WIFI IEEE 802.11 b/g/n 2.4 GHz*MATERIAL PC+CRS*APP EWELINK",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/sonoff.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "BRIDGE-M - HUB BRIDGE-M WIFI-ZIGBEE-MATTER*VOLTAJE 5V-1A*TIPO C*CONEXION ETHERNET*WIFI IEE 802.11*ZIGBEE IEEE802.15.4*CONEXIÓN EWELIN REMOTE*FUNCIONALIDAD MATTER - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/BRIDGE-M_233134.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "BRIDGE-M - HUB BRIDGE-M WIFI-ZIGBEE-MATTER*VOLTAJE 5V-1A*TIPO C*CONEXION ETHERNET*WIFI IEE 802.11*ZIGBEE IEEE802.15.4*CONEXIÓN EWELIN REMOTE*FUNCIONALIDAD MATTER",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/sonoff.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "BASIC-ZB1GSP - INTERRUPTOR INTELIGENTE DIN ZIGBEE DE 32A*ZIGBEE*VOLTAJE 100-240V 32A MAX*DIMENSION 84x66,5x18 mm*CARRIL DIN*REQUIERE HUB ZIGBEE - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/BASIC-ZB1GSP_680582.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "BASIC-ZB1GSP - INTERRUPTOR INTELIGENTE DIN ZIGBEE DE 32A*ZIGBEE*VOLTAJE 100-240V 32A MAX*DIMENSION 84x66,5x18 mm*CARRIL DIN*REQUIERE HUB ZIGBEE",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/sonoff.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "BASIC-1GSP - INTERRUTOR INTELIGENTE DIN WIFI DE 32A**WIFI-MATTER*VOLTAJE 100-240V 32A MAX*DIMENSION 84x66,5x18 mm*CARRIL DIN*CARGA MAXIMA 7680W* - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/BASIC-1GSP_682332.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "BASIC-1GSP - INTERRUTOR INTELIGENTE DIN WIFI DE 32A**WIFI-MATTER*VOLTAJE 100-240V 32A MAX*DIMENSION 84x66,5x18 mm*CARRIL DIN*CARGA MAXIMA 7680W*",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/sonoff.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "H385 - CERRADURA INTELIGENTE WIFI/BLUETOOTH - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/H385_439564.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "H385 - CERRADURA INTELIGENTE WIFI/BLUETOOTH",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dimax.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "ODA630-33V-MHDRZ - PANEL SOLAR BIFACIL 630W OSDA MC4 - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/ODA630-33V-MHDRZ_728609.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "ODA630-33V-MHDRZ - PANEL SOLAR BIFACIL 630W OSDA MC4",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/osda.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "CBK0004 - PROYECTOR YABER K2S PRO 1000 ANSI LUM - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/CBK0004_395160.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "CBK0004 - PROYECTOR YABER K2S PRO 1000 ANSI LUM",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/yaber.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "CBK01379 - PROYECTOR YABER L2 - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/CBK01379_798517.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "CBK01379 - PROYECTOR YABER L2",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/yaber.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "JBLPBWIRELESSMICAM - JBL Wirelessmic-Partybox acc-Black - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/JBLPBWIRELESSMICAM_520972.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "JBLPBWIRELESSMICAM - JBL Wirelessmic-Partybox acc-Black",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/jbl.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "JBLPARTYBOX520AM - JBL Partybox 520 Party Speaker Black - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/JBLPARTYBOX520AM_375519.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "JBLPARTYBOX520AM - JBL Partybox 520 Party Speaker Black",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/jbl.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "JBLPB330WHTAM - JBL Partybox 330 Party Speaker - White - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/JBLPB330WHTAM_601652.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "JBLPB330WHTAM - JBL Partybox 330 Party Speaker - White",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/jbl.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "HKSOUNDSTK5BAM - HARMAN KARDON SOUNDSTICKS 5 190W RMS*SONIDO 2.1 CANALES DE 3 VIAS*EFECTO DE LUCES RGB INTEGRADO*HDMI ARC*BT V55.4*SISTEMA AURACAST*CONTROL POR APP* - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/HKSOUNDSTK5BAM_575969.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "HKSOUNDSTK5BAM - HARMAN KARDON SOUNDSTICKS 5 190W RMS*SONIDO 2.1 CANALES DE 3 VIAS*EFECTO DE LUCES RGB INTEGRADO*HDMI ARC*BT V55.4*SISTEMA AURACAST*CONTROL POR APP*",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/harman.webp",
             "categoria": "NOVEDADES"
         },
         {
