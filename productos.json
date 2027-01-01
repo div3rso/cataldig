@@ -1,6 +1,66 @@
 {
-    "version": "12312026.00.40",
+    "version": "01012027.00.55",
     "productos": [
+        {
+            "nombre": "MS44GT-BKBL - MOUSE INALAMBRICO NEGRO+AZUL - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/MS44GT-BKBL_283332.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "MS44GT-BKBL - MOUSE INALAMBRICO NEGRO+AZUL",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/havit.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "CC2051-BK - CARGADOR DE VEHICULO 72W - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/CC2051-BK_297989.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "CC2051-BK - CARGADOR DE VEHICULO 72W",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/havit.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "HOUYI-M3 PRO-BK - MOUSE GAMER GAMENOTE - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/HOUYI-M3PRO-BK_663339.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "HOUYI-M3 PRO-BK - MOUSE GAMER GAMENOTE",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/havit.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "IPC-S3EN-3V0W-0280B-imou - CAMARA WIFI BULLET 3 DE 3MP FULL COLOR *IMOU SENSE *DETEC. HUMANOS Y VEHICULOS *IP67 *AUDIO DOBLE VIA *SLOT MICRO SD HASTA 256GB *PLASTICA/METAL - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/IPC-S3EN-3V0W-0280B-imou_368248.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "IPC-S3EN-3V0W-0280B-imou - CAMARA WIFI BULLET 3 DE 3MP FULL COLOR *IMOU SENSE *DETEC. HUMANOS Y VEHICULOS *IP67 *AUDIO DOBLE VIA *SLOT MICRO SD HASTA 256GB *PLASTICA/METAL",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/imou.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "14553-8 - SILLA DT3 Glacius FT Black - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/14553-8_183521.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "14553-8 - SILLA DT3 Glacius FT Black",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dt3.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "14772-1 - SILLA ERGONOMICA ATRIA COOL BLACK*AJUSTE PERFECTO Y ERGONOMICO*RESISTE HASTA 120Kg*REPOSABRAZOS 3D-REPOSACABEZAS 4D-SOPORTE LUMBAR 2D*RECLINACION 125°* - Iniciar sesión",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/14772-1_999486.webp",
+            "categoria": "NOVEDADES"
+        },
+        {
+            "nombre": "14772-1 - SILLA ERGONOMICA ATRIA COOL BLACK*AJUSTE PERFECTO Y ERGONOMICO*RESISTE HASTA 120Kg*REPOSABRAZOS 3D-REPOSACABEZAS 4D-SOPORTE LUMBAR 2D*RECLINACION 125°*",
+            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/dt3.webp",
+            "categoria": "NOVEDADES"
+        },
         {
             "nombre": "15093-8 - SILLA ERGONOMICA CHRONO ALL BLACK*CON REVESTIMIENTO MALLA DT3 Vintex-C*REPOSA CABEZAS CON AJUSTE DE ALTURA Y ROTACION*BRAZOS 5D+*SOPORTE LUMBAR AWS* RECLINABL - Iniciar sesión",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/15093-8_579976.webp",
@@ -798,66 +858,6 @@
         },
         {
             "nombre": "CB6387-BKGY - CABLE DE CARGA CON SOPORTE PLEGABLE*USB-C A USB-C*PD60W*1,2M DE LONGITUD",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/havit.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "Houyi-M2C-BK - MOUSE GAMER CABLEADO RGB NEGRO - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/HOUYI-M2C-BK_688498.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "Houyi-M2C-BK - MOUSE GAMER CABLEADO RGB NEGRO",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/havit.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "TW982 PRO-PINK - AURICULARES INALAMBRICOS ROSA - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/TW982PRO-PINK_889738.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "TW982 PRO-PINK - AURICULARES INALAMBRICOS ROSA",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/havit.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "SK923BT - PARLANTE PORTATIL CON CLIP IPX7 - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/SK923BT_413956.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "SK923BT - PARLANTE PORTATIL CON CLIP IPX7",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/havit.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "H701BT-BK - AUDIFONOS HAVIT SPACE H1*CANCELACION DE RUIDO ACTIVA - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/H701BT-BK_349139.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "H701BT-BK - AUDIFONOS HAVIT SPACE H1*CANCELACION DE RUIDO ACTIVA",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/havit.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "H701BT-PK - AUDIFONOS HAVIT COLOR ROSA - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/H701BT-PK_571031.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "H701BT-PK - AUDIFONOS HAVIT COLOR ROSA",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/havit.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "Houyi-M2 Pro-BK - MOUSE GAMER TRI MODO NEGRO - Iniciar sesión",
-            "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/img/small/HOUYI-M2PRO-BK_164669.webp",
-            "categoria": "NOVEDADES"
-        },
-        {
-            "nombre": "Houyi-M2 Pro-BK - MOUSE GAMER TRI MODO NEGRO",
             "imagen": "https://images-digicorp.nyc3.cdn.digitaloceanspaces.com/filesDigicorp/BO/brands/havit.webp",
             "categoria": "NOVEDADES"
         },
